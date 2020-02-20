@@ -7,4 +7,16 @@ public class LevelLoader : MonoBehaviour
     {
         SceneManager.LoadScene(level);
     }
+
+    public void LoadLevel(int levelIndex)
+    {
+        SceneManager.LoadScene(levelIndex);
+    }
+
+    public void QuitGame()
+    {
+        Debug.Log("Application closed.");
+
+        Application.Quit();
+    }
 }
