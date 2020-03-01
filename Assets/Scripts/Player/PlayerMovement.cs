@@ -6,17 +6,24 @@ public class PlayerMovement : MonoBehaviour
 
     private PlayerAnimationController leadingMemberAnimController;
     private PlayerInputs playerMovementController;
+    private Rigidbody2D rb;
     private Vector2 moveData;
 
     private void Awake()
+    {
+        SetupPartyLeadingMember();
+        SetupPlayerMovementControls();
+    }
+
+    private void SetupPartyLeadingMember()
     {
         for (int i = 1; i < transform.childCount; i++)
         {
             transform.GetChild(i).gameObject.GetComponent<SpriteRenderer>().enabled = false;
         }
 
+        rb = GetComponent<Rigidbody2D>();
         leadingMemberAnimController = transform.GetChild(0).gameObject.GetComponent<PlayerAnimationController>();
-        SetupPlayerMovementControls();
     }
 
     private void Update()
@@ -27,7 +34,7 @@ public class PlayerMovement : MonoBehaviour
     private void MovePlayer()
     {
         leadingMemberAnimController.SetParameters(moveData);
-        transform.Translate(moveData * playerMovementSpeed * Time.deltaTime);
+        rb.velocity = moveData * playerMovementSpeed;
     }
 
     private void SetupPlayerMovementControls()

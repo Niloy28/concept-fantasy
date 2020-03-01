@@ -716,6 +716,27 @@ TextureImporter:
   - first:
       213: 27932078920060940
     second: Mist Village Overworld Tileset_120
+  - first:
+      213: 2876839069604292371
+    second: Mist Village Overworld Tileset_117
+  - first:
+      213: 3436923330936237663
+    second: Mist Village Overworld Tileset_118
+  - first:
+      213: 1184597069794424709
+    second: Mist Village Overworld Tileset_119
+  - first:
+      213: -8786653643114602181
+    second: Mist Village Overworld Tileset_120
+  - first:
+      213: -8303848730406086411
+    second: Mist Village Overworld Tileset_121
+  - first:
+      213: -1268121236605429960
+    second: Mist Village Overworld Tileset_122
+  - first:
+      213: -3062253647108214738
+    second: Mist Village Overworld Tileset_123
   externalObjects: {}
   serializedVersion: 10
   mipmaps:
@@ -899,7 +920,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_4
       rect:
         serializedVersion: 2
-        x: 96
+        x: 64
         y: 48
         width: 16
         height: 16
@@ -920,7 +941,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_5
       rect:
         serializedVersion: 2
-        x: 112
+        x: 80
         y: 48
         width: 16
         height: 16
@@ -941,7 +962,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_6
       rect:
         serializedVersion: 2
-        x: 128
+        x: 96
         y: 48
         width: 16
         height: 16
@@ -962,7 +983,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_7
       rect:
         serializedVersion: 2
-        x: 144
+        x: 112
         y: 48
         width: 16
         height: 16
@@ -983,7 +1004,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_8
       rect:
         serializedVersion: 2
-        x: 160
+        x: 128
         y: 48
         width: 16
         height: 16
@@ -1004,7 +1025,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_9
       rect:
         serializedVersion: 2
-        x: 176
+        x: 144
         y: 48
         width: 16
         height: 16
@@ -1025,7 +1046,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_10
       rect:
         serializedVersion: 2
-        x: 192
+        x: 160
         y: 48
         width: 16
         height: 16
@@ -1046,7 +1067,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_11
       rect:
         serializedVersion: 2
-        x: 208
+        x: 176
         y: 48
         width: 16
         height: 16
@@ -1067,7 +1088,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_12
       rect:
         serializedVersion: 2
-        x: 224
+        x: 192
         y: 48
         width: 16
         height: 16
@@ -1088,7 +1109,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_13
       rect:
         serializedVersion: 2
-        x: 240
+        x: 208
         y: 48
         width: 16
         height: 16
@@ -1109,7 +1130,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_14
       rect:
         serializedVersion: 2
-        x: 256
+        x: 224
         y: 48
         width: 16
         height: 16
@@ -1130,7 +1151,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_15
       rect:
         serializedVersion: 2
-        x: 272
+        x: 240
         y: 48
         width: 16
         height: 16
@@ -1151,7 +1172,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_16
       rect:
         serializedVersion: 2
-        x: 288
+        x: 256
         y: 48
         width: 16
         height: 16
@@ -1172,7 +1193,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_17
       rect:
         serializedVersion: 2
-        x: 304
+        x: 272
         y: 48
         width: 16
         height: 16
@@ -1193,7 +1214,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_18
       rect:
         serializedVersion: 2
-        x: 320
+        x: 288
         y: 48
         width: 16
         height: 16
@@ -1214,7 +1235,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_19
       rect:
         serializedVersion: 2
-        x: 336
+        x: 304
         y: 48
         width: 16
         height: 16
@@ -1235,7 +1256,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_20
       rect:
         serializedVersion: 2
-        x: 352
+        x: 320
         y: 48
         width: 16
         height: 16
@@ -1256,7 +1277,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_21
       rect:
         serializedVersion: 2
-        x: 368
+        x: 336
         y: 48
         width: 16
         height: 16
@@ -1277,7 +1298,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_22
       rect:
         serializedVersion: 2
-        x: 384
+        x: 352
         y: 48
         width: 16
         height: 16
@@ -1298,7 +1319,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_23
       rect:
         serializedVersion: 2
-        x: 400
+        x: 368
         y: 48
         width: 16
         height: 16
@@ -1319,7 +1340,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_24
       rect:
         serializedVersion: 2
-        x: 416
+        x: 384
         y: 48
         width: 16
         height: 16
@@ -1340,7 +1361,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_25
       rect:
         serializedVersion: 2
-        x: 432
+        x: 400
         y: 48
         width: 16
         height: 16
@@ -1361,7 +1382,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_26
       rect:
         serializedVersion: 2
-        x: 464
+        x: 416
         y: 48
         width: 16
         height: 16
@@ -1382,7 +1403,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_27
       rect:
         serializedVersion: 2
-        x: 480
+        x: 432
         y: 48
         width: 16
         height: 16
@@ -1403,8 +1424,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_28
       rect:
         serializedVersion: 2
-        x: 0
-        y: 32
+        x: 448
+        y: 48
         width: 16
         height: 16
       alignment: 0
@@ -1424,8 +1445,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_29
       rect:
         serializedVersion: 2
-        x: 16
-        y: 32
+        x: 464
+        y: 48
         width: 16
         height: 16
       alignment: 0
@@ -1445,8 +1466,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_30
       rect:
         serializedVersion: 2
-        x: 32
-        y: 32
+        x: 480
+        y: 48
         width: 16
         height: 16
       alignment: 0
@@ -1466,7 +1487,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_31
       rect:
         serializedVersion: 2
-        x: 48
+        x: 0
         y: 32
         width: 16
         height: 16
@@ -1487,7 +1508,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_32
       rect:
         serializedVersion: 2
-        x: 64
+        x: 16
         y: 32
         width: 16
         height: 16
@@ -1508,7 +1529,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_33
       rect:
         serializedVersion: 2
-        x: 80
+        x: 32
         y: 32
         width: 16
         height: 16
@@ -1529,7 +1550,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_34
       rect:
         serializedVersion: 2
-        x: 96
+        x: 48
         y: 32
         width: 16
         height: 16
@@ -1550,7 +1571,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_35
       rect:
         serializedVersion: 2
-        x: 112
+        x: 64
         y: 32
         width: 16
         height: 16
@@ -1571,7 +1592,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_36
       rect:
         serializedVersion: 2
-        x: 128
+        x: 80
         y: 32
         width: 16
         height: 16
@@ -1592,7 +1613,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_37
       rect:
         serializedVersion: 2
-        x: 144
+        x: 96
         y: 32
         width: 16
         height: 16
@@ -1613,7 +1634,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_38
       rect:
         serializedVersion: 2
-        x: 160
+        x: 112
         y: 32
         width: 16
         height: 16
@@ -1634,7 +1655,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_39
       rect:
         serializedVersion: 2
-        x: 176
+        x: 128
         y: 32
         width: 16
         height: 16
@@ -1655,7 +1676,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_40
       rect:
         serializedVersion: 2
-        x: 192
+        x: 144
         y: 32
         width: 16
         height: 16
@@ -1676,7 +1697,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_41
       rect:
         serializedVersion: 2
-        x: 208
+        x: 160
         y: 32
         width: 16
         height: 16
@@ -1697,7 +1718,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_42
       rect:
         serializedVersion: 2
-        x: 224
+        x: 176
         y: 32
         width: 16
         height: 16
@@ -1718,7 +1739,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_43
       rect:
         serializedVersion: 2
-        x: 240
+        x: 192
         y: 32
         width: 16
         height: 16
@@ -1739,7 +1760,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_44
       rect:
         serializedVersion: 2
-        x: 256
+        x: 208
         y: 32
         width: 16
         height: 16
@@ -1760,7 +1781,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_45
       rect:
         serializedVersion: 2
-        x: 272
+        x: 224
         y: 32
         width: 16
         height: 16
@@ -1781,7 +1802,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_46
       rect:
         serializedVersion: 2
-        x: 288
+        x: 240
         y: 32
         width: 16
         height: 16
@@ -1802,7 +1823,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_47
       rect:
         serializedVersion: 2
-        x: 304
+        x: 256
         y: 32
         width: 16
         height: 16
@@ -1823,7 +1844,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_48
       rect:
         serializedVersion: 2
-        x: 320
+        x: 272
         y: 32
         width: 16
         height: 16
@@ -1844,7 +1865,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_49
       rect:
         serializedVersion: 2
-        x: 336
+        x: 288
         y: 32
         width: 16
         height: 16
@@ -1865,7 +1886,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_50
       rect:
         serializedVersion: 2
-        x: 352
+        x: 304
         y: 32
         width: 16
         height: 16
@@ -1886,7 +1907,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_51
       rect:
         serializedVersion: 2
-        x: 368
+        x: 320
         y: 32
         width: 16
         height: 16
@@ -1907,7 +1928,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_52
       rect:
         serializedVersion: 2
-        x: 384
+        x: 336
         y: 32
         width: 16
         height: 16
@@ -1928,7 +1949,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_53
       rect:
         serializedVersion: 2
-        x: 400
+        x: 352
         y: 32
         width: 16
         height: 16
@@ -1949,7 +1970,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_54
       rect:
         serializedVersion: 2
-        x: 416
+        x: 368
         y: 32
         width: 16
         height: 16
@@ -1970,7 +1991,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_55
       rect:
         serializedVersion: 2
-        x: 432
+        x: 384
         y: 32
         width: 16
         height: 16
@@ -1991,7 +2012,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_56
       rect:
         serializedVersion: 2
-        x: 448
+        x: 400
         y: 32
         width: 16
         height: 16
@@ -2012,7 +2033,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_57
       rect:
         serializedVersion: 2
-        x: 464
+        x: 416
         y: 32
         width: 16
         height: 16
@@ -2033,7 +2054,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_58
       rect:
         serializedVersion: 2
-        x: 480
+        x: 432
         y: 32
         width: 16
         height: 16
@@ -2054,8 +2075,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_59
       rect:
         serializedVersion: 2
-        x: 0
-        y: 16
+        x: 448
+        y: 32
         width: 16
         height: 16
       alignment: 0
@@ -2075,8 +2096,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_60
       rect:
         serializedVersion: 2
-        x: 16
-        y: 16
+        x: 464
+        y: 32
         width: 16
         height: 16
       alignment: 0
@@ -2096,8 +2117,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_61
       rect:
         serializedVersion: 2
-        x: 32
-        y: 16
+        x: 480
+        y: 32
         width: 16
         height: 16
       alignment: 0
@@ -2117,7 +2138,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_62
       rect:
         serializedVersion: 2
-        x: 48
+        x: 0
         y: 16
         width: 16
         height: 16
@@ -2138,7 +2159,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_63
       rect:
         serializedVersion: 2
-        x: 64
+        x: 16
         y: 16
         width: 16
         height: 16
@@ -2159,7 +2180,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_64
       rect:
         serializedVersion: 2
-        x: 80
+        x: 32
         y: 16
         width: 16
         height: 16
@@ -2180,7 +2201,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_65
       rect:
         serializedVersion: 2
-        x: 96
+        x: 48
         y: 16
         width: 16
         height: 16
@@ -2201,7 +2222,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_66
       rect:
         serializedVersion: 2
-        x: 112
+        x: 64
         y: 16
         width: 16
         height: 16
@@ -2222,7 +2243,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_67
       rect:
         serializedVersion: 2
-        x: 128
+        x: 80
         y: 16
         width: 16
         height: 16
@@ -2243,7 +2264,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_68
       rect:
         serializedVersion: 2
-        x: 144
+        x: 96
         y: 16
         width: 16
         height: 16
@@ -2264,7 +2285,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_69
       rect:
         serializedVersion: 2
-        x: 160
+        x: 112
         y: 16
         width: 16
         height: 16
@@ -2285,7 +2306,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_70
       rect:
         serializedVersion: 2
-        x: 176
+        x: 128
         y: 16
         width: 16
         height: 16
@@ -2306,7 +2327,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_71
       rect:
         serializedVersion: 2
-        x: 192
+        x: 144
         y: 16
         width: 16
         height: 16
@@ -2327,7 +2348,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_72
       rect:
         serializedVersion: 2
-        x: 208
+        x: 160
         y: 16
         width: 16
         height: 16
@@ -2348,7 +2369,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_73
       rect:
         serializedVersion: 2
-        x: 224
+        x: 176
         y: 16
         width: 16
         height: 16
@@ -2369,7 +2390,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_74
       rect:
         serializedVersion: 2
-        x: 240
+        x: 192
         y: 16
         width: 16
         height: 16
@@ -2390,7 +2411,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_75
       rect:
         serializedVersion: 2
-        x: 256
+        x: 208
         y: 16
         width: 16
         height: 16
@@ -2411,7 +2432,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_76
       rect:
         serializedVersion: 2
-        x: 272
+        x: 224
         y: 16
         width: 16
         height: 16
@@ -2432,7 +2453,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_77
       rect:
         serializedVersion: 2
-        x: 288
+        x: 240
         y: 16
         width: 16
         height: 16
@@ -2453,7 +2474,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_78
       rect:
         serializedVersion: 2
-        x: 304
+        x: 256
         y: 16
         width: 16
         height: 16
@@ -2474,7 +2495,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_79
       rect:
         serializedVersion: 2
-        x: 320
+        x: 272
         y: 16
         width: 16
         height: 16
@@ -2495,7 +2516,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_80
       rect:
         serializedVersion: 2
-        x: 336
+        x: 288
         y: 16
         width: 16
         height: 16
@@ -2516,7 +2537,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_81
       rect:
         serializedVersion: 2
-        x: 352
+        x: 304
         y: 16
         width: 16
         height: 16
@@ -2537,7 +2558,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_82
       rect:
         serializedVersion: 2
-        x: 368
+        x: 320
         y: 16
         width: 16
         height: 16
@@ -2558,7 +2579,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_83
       rect:
         serializedVersion: 2
-        x: 384
+        x: 336
         y: 16
         width: 16
         height: 16
@@ -2579,7 +2600,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_84
       rect:
         serializedVersion: 2
-        x: 400
+        x: 352
         y: 16
         width: 16
         height: 16
@@ -2600,7 +2621,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_85
       rect:
         serializedVersion: 2
-        x: 416
+        x: 368
         y: 16
         width: 16
         height: 16
@@ -2621,7 +2642,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_86
       rect:
         serializedVersion: 2
-        x: 432
+        x: 384
         y: 16
         width: 16
         height: 16
@@ -2642,7 +2663,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_87
       rect:
         serializedVersion: 2
-        x: 448
+        x: 400
         y: 16
         width: 16
         height: 16
@@ -2663,7 +2684,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_88
       rect:
         serializedVersion: 2
-        x: 464
+        x: 416
         y: 16
         width: 16
         height: 16
@@ -2684,7 +2705,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_89
       rect:
         serializedVersion: 2
-        x: 480
+        x: 432
         y: 16
         width: 16
         height: 16
@@ -2705,8 +2726,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_90
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
+        x: 448
+        y: 16
         width: 16
         height: 16
       alignment: 0
@@ -2726,8 +2747,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_91
       rect:
         serializedVersion: 2
-        x: 16
-        y: 0
+        x: 464
+        y: 16
         width: 16
         height: 16
       alignment: 0
@@ -2747,8 +2768,8 @@ TextureImporter:
       name: Mist Village Overworld Tileset_92
       rect:
         serializedVersion: 2
-        x: 32
-        y: 0
+        x: 480
+        y: 16
         width: 16
         height: 16
       alignment: 0
@@ -2768,7 +2789,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_93
       rect:
         serializedVersion: 2
-        x: 48
+        x: 0
         y: 0
         width: 16
         height: 16
@@ -2789,7 +2810,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_94
       rect:
         serializedVersion: 2
-        x: 64
+        x: 16
         y: 0
         width: 16
         height: 16
@@ -2810,7 +2831,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_95
       rect:
         serializedVersion: 2
-        x: 80
+        x: 32
         y: 0
         width: 16
         height: 16
@@ -2831,7 +2852,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_96
       rect:
         serializedVersion: 2
-        x: 96
+        x: 48
         y: 0
         width: 16
         height: 16
@@ -2852,7 +2873,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_97
       rect:
         serializedVersion: 2
-        x: 112
+        x: 64
         y: 0
         width: 16
         height: 16
@@ -2873,7 +2894,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_98
       rect:
         serializedVersion: 2
-        x: 128
+        x: 80
         y: 0
         width: 16
         height: 16
@@ -2894,7 +2915,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_99
       rect:
         serializedVersion: 2
-        x: 144
+        x: 96
         y: 0
         width: 16
         height: 16
@@ -2915,7 +2936,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_100
       rect:
         serializedVersion: 2
-        x: 160
+        x: 112
         y: 0
         width: 16
         height: 16
@@ -2936,7 +2957,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_101
       rect:
         serializedVersion: 2
-        x: 176
+        x: 128
         y: 0
         width: 16
         height: 16
@@ -2957,7 +2978,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_102
       rect:
         serializedVersion: 2
-        x: 192
+        x: 144
         y: 0
         width: 16
         height: 16
@@ -2978,7 +2999,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_103
       rect:
         serializedVersion: 2
-        x: 208
+        x: 160
         y: 0
         width: 16
         height: 16
@@ -2999,7 +3020,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_104
       rect:
         serializedVersion: 2
-        x: 224
+        x: 176
         y: 0
         width: 16
         height: 16
@@ -3020,7 +3041,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_105
       rect:
         serializedVersion: 2
-        x: 240
+        x: 192
         y: 0
         width: 16
         height: 16
@@ -3041,7 +3062,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_106
       rect:
         serializedVersion: 2
-        x: 256
+        x: 208
         y: 0
         width: 16
         height: 16
@@ -3062,7 +3083,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_107
       rect:
         serializedVersion: 2
-        x: 272
+        x: 224
         y: 0
         width: 16
         height: 16
@@ -3083,7 +3104,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_108
       rect:
         serializedVersion: 2
-        x: 288
+        x: 240
         y: 0
         width: 16
         height: 16
@@ -3104,7 +3125,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_109
       rect:
         serializedVersion: 2
-        x: 304
+        x: 256
         y: 0
         width: 16
         height: 16
@@ -3125,7 +3146,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_110
       rect:
         serializedVersion: 2
-        x: 320
+        x: 272
         y: 0
         width: 16
         height: 16
@@ -3146,7 +3167,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_111
       rect:
         serializedVersion: 2
-        x: 336
+        x: 288
         y: 0
         width: 16
         height: 16
@@ -3167,7 +3188,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_112
       rect:
         serializedVersion: 2
-        x: 352
+        x: 304
         y: 0
         width: 16
         height: 16
@@ -3188,7 +3209,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_113
       rect:
         serializedVersion: 2
-        x: 368
+        x: 320
         y: 0
         width: 16
         height: 16
@@ -3209,7 +3230,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_114
       rect:
         serializedVersion: 2
-        x: 384
+        x: 336
         y: 0
         width: 16
         height: 16
@@ -3230,7 +3251,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_115
       rect:
         serializedVersion: 2
-        x: 400
+        x: 352
         y: 0
         width: 16
         height: 16
@@ -3251,7 +3272,7 @@ TextureImporter:
       name: Mist Village Overworld Tileset_116
       rect:
         serializedVersion: 2
-        x: 416
+        x: 368
         y: 0
         width: 16
         height: 16
@@ -3272,6 +3293,69 @@ TextureImporter:
       name: Mist Village Overworld Tileset_117
       rect:
         serializedVersion: 2
+        x: 384
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317aab344e59ce720800000000000000
+      internalID: 2876839069604292371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_118
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5ee4b45f8762bf20800000000000000
+      internalID: 3436923330936237663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_119
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587b01b32c8807010800000000000000
+      internalID: 1184597069794424709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_120
+      rect:
+        serializedVersion: 2
         x: 432
         y: 0
         width: 16
@@ -3283,14 +3367,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a6d0513a9445f7740800000000000000
-      internalID: 5151929173980548458
+      spriteID: b3123c5b0198f0680800000000000000
+      internalID: -8786653643114602181
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Mist Village Overworld Tileset_118
+      name: Mist Village Overworld Tileset_121
       rect:
         serializedVersion: 2
         x: 448
@@ -3304,14 +3388,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3c1c9ed80be571b20800000000000000
-      internalID: 3105054580483408323
+      spriteID: 5f8119b439dc2cc80800000000000000
+      internalID: -8303848730406086411
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Mist Village Overworld Tileset_119
+      name: Mist Village Overworld Tileset_122
       rect:
         serializedVersion: 2
         x: 464
@@ -3325,14 +3409,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 891b23686b707ff00800000000000000
-      internalID: 1150396710333362584
+      spriteID: 8371100447ab66ee0800000000000000
+      internalID: -1268121236605429960
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Mist Village Overworld Tileset_120
+      name: Mist Village Overworld Tileset_123
       rect:
         serializedVersion: 2
         x: 480
@@ -3346,8 +3430,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c005ed9e31c336000800000000000000
-      internalID: 27932078920060940
+      spriteID: e2078ff4880b085d0800000000000000
+      internalID: -3062253647108214738
       vertices: []
       indices: 
       edges: []

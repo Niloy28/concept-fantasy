@@ -17,11 +17,7 @@ public class PlayerAnimationController : MonoBehaviour
         /*
          * The diagonal movements will play the up or down animation.
          */
-        if (xData != 0 || yData != 0)
-        {
-            animator.SetBool("isMovingVertically", yData != 0);
-        }
-
+        animator.SetBool("isMovingVertically", yData != 0);
         animator.SetBool("isMoving", xData != 0 || yData != 0);
         animator.SetFloat("xSpeed", xData);
         animator.SetFloat("ySpeed", yData);
