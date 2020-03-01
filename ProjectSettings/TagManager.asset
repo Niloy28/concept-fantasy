@@ -13,11 +13,11 @@ TagManager:
   - UI
   - 
   - 
+  - Foreground
   - 
   - 
   - 
-  - 
-  - 
+  - Background
   - 
   - 
   - 
@@ -43,6 +43,9 @@ TagManager:
     locked: 0
   - name: Background
     uniqueID: 468733073
+    locked: 0
+  - name: Foreground
+    uniqueID: 1095451499
     locked: 0
   - name: HUD
     uniqueID: 126553221

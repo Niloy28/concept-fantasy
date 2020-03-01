@@ -1,0 +1,3370 @@
+fileFormatVersion: 2
+guid: eca007e86f4314146bd59dd9859b1fcd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1372198943057430282
+    second: Mist Village Overworld Tileset_0
+  - first:
+      213: 4947474964814269962
+    second: Mist Village Overworld Tileset_1
+  - first:
+      213: -502374303285405722
+    second: Mist Village Overworld Tileset_2
+  - first:
+      213: 6935496018161306722
+    second: Mist Village Overworld Tileset_3
+  - first:
+      213: 8532828313453678676
+    second: Mist Village Overworld Tileset_4
+  - first:
+      213: -4465958035824042708
+    second: Mist Village Overworld Tileset_5
+  - first:
+      213: -1448669625408191269
+    second: Mist Village Overworld Tileset_6
+  - first:
+      213: 577238437533632892
+    second: Mist Village Overworld Tileset_7
+  - first:
+      213: 187245307448045568
+    second: Mist Village Overworld Tileset_8
+  - first:
+      213: 979968160913367230
+    second: Mist Village Overworld Tileset_9
+  - first:
+      213: -6288543466036490609
+    second: Mist Village Overworld Tileset_10
+  - first:
+      213: 3161710649240877157
+    second: Mist Village Overworld Tileset_11
+  - first:
+      213: 713977970498121005
+    second: Mist Village Overworld Tileset_12
+  - first:
+      213: -8608688556028095434
+    second: Mist Village Overworld Tileset_13
+  - first:
+      213: -4696815530014670666
+    second: Mist Village Overworld Tileset_14
+  - first:
+      213: -1523872699211841248
+    second: Mist Village Overworld Tileset_15
+  - first:
+      213: -7904887427803201348
+    second: Mist Village Overworld Tileset_16
+  - first:
+      213: -3194290260050740554
+    second: Mist Village Overworld Tileset_17
+  - first:
+      213: 1583607265443496366
+    second: Mist Village Overworld Tileset_18
+  - first:
+      213: 1326473704050655530
+    second: Mist Village Overworld Tileset_19
+  - first:
+      213: 8465951061017193990
+    second: Mist Village Overworld Tileset_20
+  - first:
+      213: -2716284434689978708
+    second: Mist Village Overworld Tileset_21
+  - first:
+      213: 6531650361153353869
+    second: Mist Village Overworld Tileset_22
+  - first:
+      213: 6006210470272648198
+    second: Mist Village Overworld Tileset_23
+  - first:
+      213: -5790065854467922608
+    second: Mist Village Overworld Tileset_24
+  - first:
+      213: 4931336946289044153
+    second: Mist Village Overworld Tileset_25
+  - first:
+      213: -4402089558736019730
+    second: Mist Village Overworld Tileset_26
+  - first:
+      213: -4305145689103625746
+    second: Mist Village Overworld Tileset_27
+  - first:
+      213: 188015653307784312
+    second: Mist Village Overworld Tileset_28
+  - first:
+      213: 860796178005692777
+    second: Mist Village Overworld Tileset_29
+  - first:
+      213: 1316434582740223285
+    second: Mist Village Overworld Tileset_30
+  - first:
+      213: 3671575061659132430
+    second: Mist Village Overworld Tileset_31
+  - first:
+      213: -3406206266106240728
+    second: Mist Village Overworld Tileset_32
+  - first:
+      213: 327010785955218577
+    second: Mist Village Overworld Tileset_33
+  - first:
+      213: -3711787333968702184
+    second: Mist Village Overworld Tileset_34
+  - first:
+      213: -6485509347354103281
+    second: Mist Village Overworld Tileset_35
+  - first:
+      213: -2607066860830165091
+    second: Mist Village Overworld Tileset_36
+  - first:
+      213: 6426163140267952598
+    second: Mist Village Overworld Tileset_37
+  - first:
+      213: -6395479041951305477
+    second: Mist Village Overworld Tileset_38
+  - first:
+      213: -8108552442521561299
+    second: Mist Village Overworld Tileset_39
+  - first:
+      213: -2942112516300997999
+    second: Mist Village Overworld Tileset_40
+  - first:
+      213: 7162403432461055778
+    second: Mist Village Overworld Tileset_41
+  - first:
+      213: 1914088019467307474
+    second: Mist Village Overworld Tileset_42
+  - first:
+      213: 1926143488545357966
+    second: Mist Village Overworld Tileset_43
+  - first:
+      213: -6907277150383396544
+    second: Mist Village Overworld Tileset_44
+  - first:
+      213: 4194103425099396169
+    second: Mist Village Overworld Tileset_45
+  - first:
+      213: -7829672036216732422
+    second: Mist Village Overworld Tileset_46
+  - first:
+      213: -4879724667682616016
+    second: Mist Village Overworld Tileset_47
+  - first:
+      213: 2111837698967948411
+    second: Mist Village Overworld Tileset_48
+  - first:
+      213: -6308300817170082189
+    second: Mist Village Overworld Tileset_49
+  - first:
+      213: 5680207688797245582
+    second: Mist Village Overworld Tileset_50
+  - first:
+      213: -1276705893032548650
+    second: Mist Village Overworld Tileset_51
+  - first:
+      213: -5262489683338866005
+    second: Mist Village Overworld Tileset_52
+  - first:
+      213: 2582887310687967050
+    second: Mist Village Overworld Tileset_53
+  - first:
+      213: 2720158187062499780
+    second: Mist Village Overworld Tileset_54
+  - first:
+      213: 7772617529404000670
+    second: Mist Village Overworld Tileset_55
+  - first:
+      213: 5940674541486111505
+    second: Mist Village Overworld Tileset_56
+  - first:
+      213: -4762385034396832769
+    second: Mist Village Overworld Tileset_57
+  - first:
+      213: -8123847948569577397
+    second: Mist Village Overworld Tileset_58
+  - first:
+      213: 9163767746558597965
+    second: Mist Village Overworld Tileset_59
+  - first:
+      213: 7344387089396857668
+    second: Mist Village Overworld Tileset_60
+  - first:
+      213: 4646943527108026150
+    second: Mist Village Overworld Tileset_61
+  - first:
+      213: -2559744611544663678
+    second: Mist Village Overworld Tileset_62
+  - first:
+      213: 6343821913949310611
+    second: Mist Village Overworld Tileset_63
+  - first:
+      213: -5498640251972891562
+    second: Mist Village Overworld Tileset_64
+  - first:
+      213: -1469936369591834119
+    second: Mist Village Overworld Tileset_65
+  - first:
+      213: 2287938991024150769
+    second: Mist Village Overworld Tileset_66
+  - first:
+      213: -5935807423875806035
+    second: Mist Village Overworld Tileset_67
+  - first:
+      213: 3720994860641429831
+    second: Mist Village Overworld Tileset_68
+  - first:
+      213: 8152964000825124751
+    second: Mist Village Overworld Tileset_69
+  - first:
+      213: -5919537361282368079
+    second: Mist Village Overworld Tileset_70
+  - first:
+      213: 1773775518899756347
+    second: Mist Village Overworld Tileset_71
+  - first:
+      213: -5483175449481437051
+    second: Mist Village Overworld Tileset_72
+  - first:
+      213: -7101126139550298697
+    second: Mist Village Overworld Tileset_73
+  - first:
+      213: 7426239731702818102
+    second: Mist Village Overworld Tileset_74
+  - first:
+      213: -3792972329693815019
+    second: Mist Village Overworld Tileset_75
+  - first:
+      213: 7361634958013608442
+    second: Mist Village Overworld Tileset_76
+  - first:
+      213: -534908954919943079
+    second: Mist Village Overworld Tileset_77
+  - first:
+      213: -7676672504327784661
+    second: Mist Village Overworld Tileset_78
+  - first:
+      213: -2100346926873335296
+    second: Mist Village Overworld Tileset_79
+  - first:
+      213: -2263191382046752575
+    second: Mist Village Overworld Tileset_80
+  - first:
+      213: -9046724406480504457
+    second: Mist Village Overworld Tileset_81
+  - first:
+      213: -2137114435783041195
+    second: Mist Village Overworld Tileset_82
+  - first:
+      213: 350415146724435669
+    second: Mist Village Overworld Tileset_83
+  - first:
+      213: -9171968431638581117
+    second: Mist Village Overworld Tileset_84
+  - first:
+      213: 684749420664429211
+    second: Mist Village Overworld Tileset_85
+  - first:
+      213: 5460542732139703032
+    second: Mist Village Overworld Tileset_86
+  - first:
+      213: -5017153255665892727
+    second: Mist Village Overworld Tileset_87
+  - first:
+      213: -2550556061255087506
+    second: Mist Village Overworld Tileset_88
+  - first:
+      213: 3598953007188472392
+    second: Mist Village Overworld Tileset_89
+  - first:
+      213: 615423554558295281
+    second: Mist Village Overworld Tileset_90
+  - first:
+      213: 7208403051810350825
+    second: Mist Village Overworld Tileset_91
+  - first:
+      213: 4330763065066769825
+    second: Mist Village Overworld Tileset_92
+  - first:
+      213: -4072530349708741570
+    second: Mist Village Overworld Tileset_93
+  - first:
+      213: 1411865467358055831
+    second: Mist Village Overworld Tileset_94
+  - first:
+      213: -216902432592115818
+    second: Mist Village Overworld Tileset_95
+  - first:
+      213: -39436230962321508
+    second: Mist Village Overworld Tileset_96
+  - first:
+      213: 5062939052068328299
+    second: Mist Village Overworld Tileset_97
+  - first:
+      213: -7173689834110905268
+    second: Mist Village Overworld Tileset_98
+  - first:
+      213: -1045307913646867491
+    second: Mist Village Overworld Tileset_99
+  - first:
+      213: -1577451987332105772
+    second: Mist Village Overworld Tileset_0
+  - first:
+      213: -8626332763689723824
+    second: Mist Village Overworld Tileset_1
+  - first:
+      213: -193267045050943559
+    second: Mist Village Overworld Tileset_2
+  - first:
+      213: 969973722520178140
+    second: Mist Village Overworld Tileset_3
+  - first:
+      213: -2999550437304471908
+    second: Mist Village Overworld Tileset_4
+  - first:
+      213: 3371205069555350476
+    second: Mist Village Overworld Tileset_5
+  - first:
+      213: 5003387801889020416
+    second: Mist Village Overworld Tileset_6
+  - first:
+      213: -6649026968228523802
+    second: Mist Village Overworld Tileset_7
+  - first:
+      213: -6304638394886709791
+    second: Mist Village Overworld Tileset_8
+  - first:
+      213: -3957171794084204443
+    second: Mist Village Overworld Tileset_9
+  - first:
+      213: -7027943988024900367
+    second: Mist Village Overworld Tileset_10
+  - first:
+      213: 4825621788289270011
+    second: Mist Village Overworld Tileset_11
+  - first:
+      213: -3439144785318216647
+    second: Mist Village Overworld Tileset_12
+  - first:
+      213: -7052597452061885958
+    second: Mist Village Overworld Tileset_13
+  - first:
+      213: -4453632473599915446
+    second: Mist Village Overworld Tileset_14
+  - first:
+      213: -6581473349209430591
+    second: Mist Village Overworld Tileset_15
+  - first:
+      213: -7134451475418078274
+    second: Mist Village Overworld Tileset_16
+  - first:
+      213: 4176409870654790030
+    second: Mist Village Overworld Tileset_17
+  - first:
+      213: 6465295701734070071
+    second: Mist Village Overworld Tileset_18
+  - first:
+      213: -3136249027085286525
+    second: Mist Village Overworld Tileset_19
+  - first:
+      213: 6461288155603410360
+    second: Mist Village Overworld Tileset_20
+  - first:
+      213: 4105919380426004079
+    second: Mist Village Overworld Tileset_21
+  - first:
+      213: 5356625772232957516
+    second: Mist Village Overworld Tileset_22
+  - first:
+      213: 3363056131014860414
+    second: Mist Village Overworld Tileset_23
+  - first:
+      213: -3784583870839431328
+    second: Mist Village Overworld Tileset_24
+  - first:
+      213: -470937789104564925
+    second: Mist Village Overworld Tileset_25
+  - first:
+      213: -7346222243532380034
+    second: Mist Village Overworld Tileset_26
+  - first:
+      213: -2726211863695195184
+    second: Mist Village Overworld Tileset_27
+  - first:
+      213: 2894234601500115339
+    second: Mist Village Overworld Tileset_28
+  - first:
+      213: 2259791056995348843
+    second: Mist Village Overworld Tileset_29
+  - first:
+      213: -1511154193593074551
+    second: Mist Village Overworld Tileset_30
+  - first:
+      213: -5316027422681809607
+    second: Mist Village Overworld Tileset_31
+  - first:
+      213: 3682791068837496823
+    second: Mist Village Overworld Tileset_32
+  - first:
+      213: 2027947381118492750
+    second: Mist Village Overworld Tileset_33
+  - first:
+      213: -4945460452977420889
+    second: Mist Village Overworld Tileset_34
+  - first:
+      213: 2804328121705265549
+    second: Mist Village Overworld Tileset_35
+  - first:
+      213: 5455518648278771258
+    second: Mist Village Overworld Tileset_36
+  - first:
+      213: 5892593788669110914
+    second: Mist Village Overworld Tileset_37
+  - first:
+      213: 707088020953267235
+    second: Mist Village Overworld Tileset_38
+  - first:
+      213: 1030024026090073506
+    second: Mist Village Overworld Tileset_39
+  - first:
+      213: -3208030305946564143
+    second: Mist Village Overworld Tileset_40
+  - first:
+      213: -7346512509152452002
+    second: Mist Village Overworld Tileset_41
+  - first:
+      213: -4003219342855557353
+    second: Mist Village Overworld Tileset_42
+  - first:
+      213: -8350227484420295405
+    second: Mist Village Overworld Tileset_43
+  - first:
+      213: 2284159843967648305
+    second: Mist Village Overworld Tileset_44
+  - first:
+      213: -2560543455201304682
+    second: Mist Village Overworld Tileset_45
+  - first:
+      213: -5068962567777266766
+    second: Mist Village Overworld Tileset_46
+  - first:
+      213: -4934414661096619170
+    second: Mist Village Overworld Tileset_47
+  - first:
+      213: 3295888418987892245
+    second: Mist Village Overworld Tileset_48
+  - first:
+      213: -6614195511232367418
+    second: Mist Village Overworld Tileset_49
+  - first:
+      213: 1781091283809404563
+    second: Mist Village Overworld Tileset_50
+  - first:
+      213: 5302621267363582524
+    second: Mist Village Overworld Tileset_51
+  - first:
+      213: -730436805678868123
+    second: Mist Village Overworld Tileset_52
+  - first:
+      213: -7781473987502082571
+    second: Mist Village Overworld Tileset_53
+  - first:
+      213: -654273326979440264
+    second: Mist Village Overworld Tileset_54
+  - first:
+      213: 7029720404946359811
+    second: Mist Village Overworld Tileset_55
+  - first:
+      213: 2327072129409186602
+    second: Mist Village Overworld Tileset_56
+  - first:
+      213: -2088785113449175631
+    second: Mist Village Overworld Tileset_57
+  - first:
+      213: 2985484425028828776
+    second: Mist Village Overworld Tileset_58
+  - first:
+      213: 2995842155185076922
+    second: Mist Village Overworld Tileset_59
+  - first:
+      213: -177120125227412569
+    second: Mist Village Overworld Tileset_60
+  - first:
+      213: -8371118280036651064
+    second: Mist Village Overworld Tileset_61
+  - first:
+      213: 7820219792477517693
+    second: Mist Village Overworld Tileset_62
+  - first:
+      213: 6598858017441565619
+    second: Mist Village Overworld Tileset_63
+  - first:
+      213: -8530917126522839460
+    second: Mist Village Overworld Tileset_64
+  - first:
+      213: 7117271203392083614
+    second: Mist Village Overworld Tileset_65
+  - first:
+      213: 438230536215473874
+    second: Mist Village Overworld Tileset_66
+  - first:
+      213: -8959685002345461485
+    second: Mist Village Overworld Tileset_67
+  - first:
+      213: 811292874496583610
+    second: Mist Village Overworld Tileset_68
+  - first:
+      213: 7438733659496610067
+    second: Mist Village Overworld Tileset_69
+  - first:
+      213: -7941087789632013969
+    second: Mist Village Overworld Tileset_70
+  - first:
+      213: -1710023097540903688
+    second: Mist Village Overworld Tileset_71
+  - first:
+      213: 322189213720280676
+    second: Mist Village Overworld Tileset_72
+  - first:
+      213: -6427424900583381575
+    second: Mist Village Overworld Tileset_73
+  - first:
+      213: -1067531364474299271
+    second: Mist Village Overworld Tileset_74
+  - first:
+      213: 5407790934133219409
+    second: Mist Village Overworld Tileset_75
+  - first:
+      213: -8751307420362174090
+    second: Mist Village Overworld Tileset_76
+  - first:
+      213: -4785491936713093159
+    second: Mist Village Overworld Tileset_77
+  - first:
+      213: -3104226569487537001
+    second: Mist Village Overworld Tileset_78
+  - first:
+      213: -3371355286624196458
+    second: Mist Village Overworld Tileset_79
+  - first:
+      213: 3384796735693102041
+    second: Mist Village Overworld Tileset_80
+  - first:
+      213: 3076207322483535696
+    second: Mist Village Overworld Tileset_81
+  - first:
+      213: -1127909703008738888
+    second: Mist Village Overworld Tileset_82
+  - first:
+      213: -7925502757239674481
+    second: Mist Village Overworld Tileset_83
+  - first:
+      213: 5890228715067680458
+    second: Mist Village Overworld Tileset_84
+  - first:
+      213: 1634886401548076018
+    second: Mist Village Overworld Tileset_85
+  - first:
+      213: 7300556529844286842
+    second: Mist Village Overworld Tileset_86
+  - first:
+      213: 6623124180412832913
+    second: Mist Village Overworld Tileset_87
+  - first:
+      213: -8950337130208695479
+    second: Mist Village Overworld Tileset_88
+  - first:
+      213: 573966283436653656
+    second: Mist Village Overworld Tileset_89
+  - first:
+      213: -1004607242732780756
+    second: Mist Village Overworld Tileset_90
+  - first:
+      213: 8234492341371600058
+    second: Mist Village Overworld Tileset_91
+  - first:
+      213: 8170329641895584362
+    second: Mist Village Overworld Tileset_92
+  - first:
+      213: 5442879634328417323
+    second: Mist Village Overworld Tileset_93
+  - first:
+      213: 1338128001891218546
+    second: Mist Village Overworld Tileset_94
+  - first:
+      213: -1410047840312464213
+    second: Mist Village Overworld Tileset_95
+  - first:
+      213: -4314297944722351101
+    second: Mist Village Overworld Tileset_96
+  - first:
+      213: -6601298406853991547
+    second: Mist Village Overworld Tileset_97
+  - first:
+      213: 853797371422246915
+    second: Mist Village Overworld Tileset_98
+  - first:
+      213: 6291831176606978507
+    second: Mist Village Overworld Tileset_100
+  - first:
+      213: 6215761405211679932
+    second: Mist Village Overworld Tileset_101
+  - first:
+      213: -7070797914499008726
+    second: Mist Village Overworld Tileset_102
+  - first:
+      213: -1327444937926253798
+    second: Mist Village Overworld Tileset_103
+  - first:
+      213: 3859239917745906822
+    second: Mist Village Overworld Tileset_104
+  - first:
+      213: 4694083637060260552
+    second: Mist Village Overworld Tileset_105
+  - first:
+      213: -6061306137067429981
+    second: Mist Village Overworld Tileset_106
+  - first:
+      213: 2845931474149698909
+    second: Mist Village Overworld Tileset_107
+  - first:
+      213: -4930384393008652173
+    second: Mist Village Overworld Tileset_108
+  - first:
+      213: 3934985579691908434
+    second: Mist Village Overworld Tileset_109
+  - first:
+      213: 4916852828107159603
+    second: Mist Village Overworld Tileset_99
+  - first:
+      213: -3566116547266370945
+    second: Mist Village Overworld Tileset_100
+  - first:
+      213: -8593329221155371635
+    second: Mist Village Overworld Tileset_101
+  - first:
+      213: 3713923817895882139
+    second: Mist Village Overworld Tileset_102
+  - first:
+      213: -5709173984662241448
+    second: Mist Village Overworld Tileset_103
+  - first:
+      213: 8447978579468274111
+    second: Mist Village Overworld Tileset_104
+  - first:
+      213: -5988977840288375883
+    second: Mist Village Overworld Tileset_105
+  - first:
+      213: -1726570303903102608
+    second: Mist Village Overworld Tileset_106
+  - first:
+      213: 3543709382912313491
+    second: Mist Village Overworld Tileset_107
+  - first:
+      213: -6342502268703467471
+    second: Mist Village Overworld Tileset_108
+  - first:
+      213: -3526034023509558541
+    second: Mist Village Overworld Tileset_109
+  - first:
+      213: 3203932902577409415
+    second: Mist Village Overworld Tileset_110
+  - first:
+      213: 2920950548139060614
+    second: Mist Village Overworld Tileset_111
+  - first:
+      213: 1090695928264596471
+    second: Mist Village Overworld Tileset_112
+  - first:
+      213: -2756398635488185461
+    second: Mist Village Overworld Tileset_113
+  - first:
+      213: -6758942780178435943
+    second: Mist Village Overworld Tileset_114
+  - first:
+      213: -6543495570783747643
+    second: Mist Village Overworld Tileset_115
+  - first:
+      213: -8236371043425444655
+    second: Mist Village Overworld Tileset_116
+  - first:
+      213: -3246289450029356039
+    second: Mist Village Overworld Tileset_110
+  - first:
+      213: 1754648202752741451
+    second: Mist Village Overworld Tileset_111
+  - first:
+      213: -8414601388021996676
+    second: Mist Village Overworld Tileset_112
+  - first:
+      213: 959594118867721034
+    second: Mist Village Overworld Tileset_113
+  - first:
+      213: 319602376563994991
+    second: Mist Village Overworld Tileset_114
+  - first:
+      213: -2067486675156921036
+    second: Mist Village Overworld Tileset_115
+  - first:
+      213: 4358526407028991647
+    second: Mist Village Overworld Tileset_116
+  - first:
+      213: 5151929173980548458
+    second: Mist Village Overworld Tileset_117
+  - first:
+      213: 3105054580483408323
+    second: Mist Village Overworld Tileset_118
+  - first:
+      213: 1150396710333362584
+    second: Mist Village Overworld Tileset_119
+  - first:
+      213: 27932078920060940
+    second: Mist Village Overworld Tileset_120
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d9f5d476c3cb1ae0800000000000000
+      internalID: -1577451987332105772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 058d5f14e0c194880800000000000000
+      internalID: -8626332763689723824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7f2f085a0615df0800000000000000
+      internalID: -193267045050943559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdd474426f9067d00800000000000000
+      internalID: 969973722520178140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_4
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e699205c47f56d0800000000000000
+      internalID: -2999550437304471908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccbb7db362de8ce20800000000000000
+      internalID: 3371205069555350476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a1e1d52ba9f6540800000000000000
+      internalID: 5003387801889020416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e01fb05339e9b3a0800000000000000
+      internalID: -6649026968228523802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_8
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ed1d7388cc6188a0800000000000000
+      internalID: -6304638394886709791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_9
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5607a62283d4519c0800000000000000
+      internalID: -3957171794084204443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f40f64bd2ab77e90800000000000000
+      internalID: -7027943988024900367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_11
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf00e5ff27d08f240800000000000000
+      internalID: 4825621788289270011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_12
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c78f30a04b540d0800000000000000
+      internalID: -3439144785318216647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_13
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af9b60ecbf3202e90800000000000000
+      internalID: -7052597452061885958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4acee29cd48132c0800000000000000
+      internalID: -4453632473599915446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_15
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c5eba9ebd8e9a4a0800000000000000
+      internalID: -6581473349209430591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_16
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb3a17cde265dfc90800000000000000
+      internalID: -7134451475418078274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_17
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8950d856a695f930800000000000000
+      internalID: 4176409870654790030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_18
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73718b5af2859b950800000000000000
+      internalID: 6465295701734070071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_19
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383ca6d502ec974d0800000000000000
+      internalID: -3136249027085286525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_20
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd1e2a185b1ba950800000000000000
+      internalID: 6461288155603410360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_21
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f661fa22ce72bf830800000000000000
+      internalID: 4105919380426004079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_22
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4ed5ac52ce865a40800000000000000
+      internalID: 5356625772232957516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_23
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7e17d0abb9fbae20800000000000000
+      internalID: 3363056131014860414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_24
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06f51f365057a7bc0800000000000000
+      internalID: -3784583870839431328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_25
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3455d117394e679f0800000000000000
+      internalID: -470937789104564925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_26
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e78ed2d9ac9fc0a90800000000000000
+      internalID: -7346222243532380034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_27
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d30ef901cc8a2ad0800000000000000
+      internalID: -2726211863695195184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b810f0729036a2820800000000000000
+      internalID: 2894234601500115339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_29
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b61ffc25ef36c5f10800000000000000
+      internalID: 2259791056995348843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_30
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98cfa02744d470be0800000000000000
+      internalID: -1511154193593074551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_31
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93db0de793da936b0800000000000000
+      internalID: -5316027422681809607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_32
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f74a0007f6eb1330800000000000000
+      internalID: 3682791068837496823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_33
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4060ca0667b42c10800000000000000
+      internalID: 2027947381118492750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_34
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a5d9819be13e5bb0800000000000000
+      internalID: -4945460452977420889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_35
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8971e79199fae620800000000000000
+      internalID: 2804328121705265549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_36
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a36ec285e45e5bb40800000000000000
+      internalID: 5455518648278771258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_37
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28aab4b94d2b6c150800000000000000
+      internalID: 5892593788669110914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_38
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c7ad90fc410d900800000000000000
+      internalID: 707088020953267235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_39
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad6739f4616b4e00800000000000000
+      internalID: 1030024026090073506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_40
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d90e510f69ca73d0800000000000000
+      internalID: -3208030305946564143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_41
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e522102ebc1fb0a90800000000000000
+      internalID: -7346512509152452002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_42
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71f2f17b735b178c0800000000000000
+      internalID: -4003219342855557353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_43
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 315bc6528580e1c80800000000000000
+      internalID: -8350227484420295405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_44
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13247eda647f2bf10800000000000000
+      internalID: 2284159843967648305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_45
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f56c83b4f177cd0800000000000000
+      internalID: -2560543455201304682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_46
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b352efa66d67a9b0800000000000000
+      internalID: -5068962567777266766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_47
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e534bd66200758bb0800000000000000
+      internalID: -4934414661096619170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_48
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ed8110e095dbd20800000000000000
+      internalID: 3295888418987892245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_49
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4f20ed938a534a0800000000000000
+      internalID: -6614195511232367418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_50
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39601040615b7b810800000000000000
+      internalID: 1781091283809404563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_51
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3253abb2f1b69940800000000000000
+      internalID: 5302621267363582524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_52
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 569d3a26897fcd5f0800000000000000
+      internalID: -730436805678868123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_53
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f5fef9e2a6a20490800000000000000
+      internalID: -7781473987502082571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_54
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871a06720ed8be6f0800000000000000
+      internalID: -654273326979440264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_55
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 306942796759e8160800000000000000
+      internalID: 7029720404946359811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_56
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2b7528b5cb6b4020800000000000000
+      internalID: 2327072129409186602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_57
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b5ecb491052303e0800000000000000
+      internalID: -2088785113449175631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_58
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86efd4c44429e6920800000000000000
+      internalID: 2985484425028828776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aba72f6419e539920800000000000000
+      internalID: 2995842155185076922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_60
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a35f3d3f2eba8df0800000000000000
+      internalID: -177120125227412569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_61
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cfe2a1c640d3db80800000000000000
+      internalID: -8371118280036651064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_62
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d77f91cc770078c60800000000000000
+      internalID: 7820219792477517693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_63
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bbc7d4976ad39b50800000000000000
+      internalID: 6598858017441565619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_64
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5e5f4972181c9980800000000000000
+      internalID: -8530917126522839460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_65
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e965d485370a5c260800000000000000
+      internalID: 7117271203392083614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_66
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2de2ad0d958e41600800000000000000
+      internalID: 438230536215473874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_67
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 319cdc7f5fdc8a380800000000000000
+      internalID: -8959685002345461485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_68
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab7ac29229a424b00800000000000000
+      internalID: 811292874496583610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_69
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3197909e9d0bb3760800000000000000
+      internalID: 7438733659496610067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_70
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f69bac0aab69bc190800000000000000
+      internalID: -7941087789632013969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_71
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc7c598d07c448e0800000000000000
+      internalID: -1710023097540903688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_72
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e72420265a87400800000000000000
+      internalID: 322189213720280676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_73
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b52a3c5b133dc6a0800000000000000
+      internalID: -6427424900583381575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_74
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97cdbe941ed5f21f0800000000000000
+      internalID: -1067531364474299271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_75
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 150a690f3355c0b40800000000000000
+      internalID: 5407790934133219409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_76
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6719211844c1d8680800000000000000
+      internalID: -8751307420362174090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_77
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df48bc2074869db0800000000000000
+      internalID: -4785491936713093159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_78
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79cad57c1629be4d0800000000000000
+      internalID: -3104226569487537001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_79
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6982121aa3a8631d0800000000000000
+      internalID: -3371355286624196458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_80
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9db93eb92b639fe20800000000000000
+      internalID: 3384796735693102041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_81
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f2618e242e0ba20800000000000000
+      internalID: 3076207322483535696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_82
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b1a27dd91cd850f0800000000000000
+      internalID: -1127909703008738888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_83
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89a950cb35f20290800000000000000
+      internalID: -7925502757239674481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_84
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac62a6ffecb4eb150800000000000000
+      internalID: 5890228715067680458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_85
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f3c36c258840b610800000000000000
+      internalID: 1634886401548076018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_86
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75f600eb79c05560800000000000000
+      internalID: 7300556529844286842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_87
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c9ecce9501aeb50800000000000000
+      internalID: 6623124180412832913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_88
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94bebed0dc30ac380800000000000000
+      internalID: -8950337130208695479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_89
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85cfa453b4327f700800000000000000
+      internalID: 573966283436653656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c23c02e090bee02f0800000000000000
+      internalID: -1004607242732780756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_91
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abcf021082bc64270800000000000000
+      internalID: 8234492341371600058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_92
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62e7036587d26170800000000000000
+      internalID: 8170329641895584362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_93
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b247a57903ef88b40800000000000000
+      internalID: 5442879634328417323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_94
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 274bab8f35cf19210800000000000000
+      internalID: 1338128001891218546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_95
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac6ed1c5f08e6ce0800000000000000
+      internalID: -1410047840312464213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_96
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c50ad90e88024c0800000000000000
+      internalID: -4314297944722351101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_97
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 583ad1bf21a7364a0800000000000000
+      internalID: -6601298406853991547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_98
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30809c98f2c49db00800000000000000
+      internalID: 853797371422246915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_99
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 338b338b89b2c3440800000000000000
+      internalID: 4916852828107159603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_100
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f72ab84f4eb928ec0800000000000000
+      internalID: -3566116547266370945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_101
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d85cc0f4a9c5eb880800000000000000
+      internalID: -8593329221155371635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_102
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9deb8009028a8330800000000000000
+      internalID: 3713923817895882139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_103
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85f3e4b6280f4c0b0800000000000000
+      internalID: -5709173984662241448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_104
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb9c05b32cf3d3570800000000000000
+      internalID: 8447978579468274111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_105
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bbdced9260e2eca0800000000000000
+      internalID: -5988977840288375883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_106
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0790e14d47df908e0800000000000000
+      internalID: -1726570303903102608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_107
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39805bb88e8cd2130800000000000000
+      internalID: 3543709382912313491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_108
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13812d66ac7eaf7a0800000000000000
+      internalID: -6342502268703467471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_109
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fa75c2ccb2011fc0800000000000000
+      internalID: -3526034023509558541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_110
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fbe6ecd1fcd2f2d0800000000000000
+      internalID: -3246289450029356039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_111
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b40dade6e33c95810800000000000000
+      internalID: 1754648202752741451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_112
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c73a07cbe94593b80800000000000000
+      internalID: -8414601388021996676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_113
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b1aa754c9215d00800000000000000
+      internalID: 959594118867721034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_114
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f61b77c0ba47f6400800000000000000
+      internalID: 319602376563994991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_115
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4351b6da2dfce43e0800000000000000
+      internalID: -2067486675156921036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_116
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f966f1bbca89c7c30800000000000000
+      internalID: 4358526407028991647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_117
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d0513a9445f7740800000000000000
+      internalID: 5151929173980548458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_118
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c1c9ed80be571b20800000000000000
+      internalID: 3105054580483408323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_119
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 891b23686b707ff00800000000000000
+      internalID: 1150396710333362584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mist Village Overworld Tileset_120
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c005ed9e31c336000800000000000000
+      internalID: 27932078920060940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
