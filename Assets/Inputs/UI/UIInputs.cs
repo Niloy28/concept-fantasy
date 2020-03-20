@@ -41,6 +41,14 @@ public class @UIInputs : IInputActionCollection, IDisposable
                     ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """"
+                },
+                {
+                    ""name"": ""OpenInGame"",
+                    ""type"": ""Button"",
+                    ""id"": ""a12eff81-7797-427d-9812-92732d65aec4"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """"
                 }
             ],
             ""bindings"": [
@@ -164,6 +172,28 @@ public class @UIInputs : IInputActionCollection, IDisposable
                     ""action"": ""Back"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""67186079-ed28-46a6-af91-6c2bff8cc960"",
+                    ""path"": ""<Gamepad>/select"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Gamepad"",
+                    ""action"": ""OpenInGame"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""5eddf6e3-6920-4ab2-9181-46b3e9fad1f8"",
+                    ""path"": ""<Keyboard>/space"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Keyboard"",
+                    ""action"": ""OpenInGame"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -198,6 +228,7 @@ public class @UIInputs : IInputActionCollection, IDisposable
         m_Menu_Navigate = m_Menu.FindAction("Navigate", throwIfNotFound: true);
         m_Menu_Select = m_Menu.FindAction("Select", throwIfNotFound: true);
         m_Menu_Back = m_Menu.FindAction("Back", throwIfNotFound: true);
+        m_Menu_OpenInGame = m_Menu.FindAction("OpenInGame", throwIfNotFound: true);
     }
 
     public void Dispose()
@@ -250,6 +281,7 @@ public class @UIInputs : IInputActionCollection, IDisposable
     private readonly InputAction m_Menu_Navigate;
     private readonly InputAction m_Menu_Select;
     private readonly InputAction m_Menu_Back;
+    private readonly InputAction m_Menu_OpenInGame;
     public struct MenuActions
     {
         private @UIInputs m_Wrapper;
@@ -257,6 +289,7 @@ public class @UIInputs : IInputActionCollection, IDisposable
         public InputAction @Navigate => m_Wrapper.m_Menu_Navigate;
         public InputAction @Select => m_Wrapper.m_Menu_Select;
         public InputAction @Back => m_Wrapper.m_Menu_Back;
+        public InputAction @OpenInGame => m_Wrapper.m_Menu_OpenInGame;
         public InputActionMap Get() { return m_Wrapper.m_Menu; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
@@ -275,6 +308,9 @@ public class @UIInputs : IInputActionCollection, IDisposable
                 @Back.started -= m_Wrapper.m_MenuActionsCallbackInterface.OnBack;
                 @Back.performed -= m_Wrapper.m_MenuActionsCallbackInterface.OnBack;
                 @Back.canceled -= m_Wrapper.m_MenuActionsCallbackInterface.OnBack;
+                @OpenInGame.started -= m_Wrapper.m_MenuActionsCallbackInterface.OnOpenInGame;
+                @OpenInGame.performed -= m_Wrapper.m_MenuActionsCallbackInterface.OnOpenInGame;
+                @OpenInGame.canceled -= m_Wrapper.m_MenuActionsCallbackInterface.OnOpenInGame;
             }
             m_Wrapper.m_MenuActionsCallbackInterface = instance;
             if (instance != null)
@@ -288,6 +324,9 @@ public class @UIInputs : IInputActionCollection, IDisposable
                 @Back.started += instance.OnBack;
                 @Back.performed += instance.OnBack;
                 @Back.canceled += instance.OnBack;
+                @OpenInGame.started += instance.OnOpenInGame;
+                @OpenInGame.performed += instance.OnOpenInGame;
+                @OpenInGame.canceled += instance.OnOpenInGame;
             }
         }
     }
@@ -315,5 +354,6 @@ public class @UIInputs : IInputActionCollection, IDisposable
         void OnNavigate(InputAction.CallbackContext context);
         void OnSelect(InputAction.CallbackContext context);
         void OnBack(InputAction.CallbackContext context);
+        void OnOpenInGame(InputAction.CallbackContext context);
     }
 }
