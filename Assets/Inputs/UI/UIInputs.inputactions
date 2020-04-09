@@ -2,7 +2,7 @@
     "name": "UIInputs",
     "maps": [
         {
-            "name": "Menu",
+            "name": "GlobalMenu",
             "id": "de6593c5-cfd2-43e6-9267-57f5728aa5b9",
             "actions": [
                 {
@@ -25,14 +25,6 @@
                     "name": "Back",
                     "type": "Button",
                     "id": "42cce769-6b3d-457d-914d-4f648393e02c",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": ""
-                },
-                {
-                    "name": "OpenInGame",
-                    "type": "Button",
-                    "id": "a12eff81-7797-427d-9812-92732d65aec4",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": ""
@@ -159,10 +151,61 @@
                     "action": "Back",
                     "isComposite": false,
                     "isPartOfComposite": false
-                },
+                }
+            ]
+        },
+        {
+            "name": "BattleMenu",
+            "id": "d73a3ad9-d1ee-43f7-af41-8aa257c94e90",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Button",
+                    "id": "a1d872de-8e81-4e56-964f-2a531e2ca570",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": ""
+                }
+            ],
+            "bindings": [
                 {
                     "name": "",
-                    "id": "67186079-ed28-46a6-af91-6c2bff8cc960",
+                    "id": "45f9d0fa-f64b-4458-9a81-926052c18fe4",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "OverworldMenu",
+            "id": "7d0c2089-6a0c-4aa7-bd24-ad2f0ff885a4",
+            "actions": [
+                {
+                    "name": "OpenPauseMenu",
+                    "type": "Button",
+                    "id": "283f066d-d332-4590-8ab4-f0572f13dbac",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": ""
+                },
+                {
+                    "name": "OpenInGame",
+                    "type": "Button",
+                    "id": "e5866003-ef75-4159-844e-9c608248a7a5",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": ""
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "bf0e5def-6029-455f-8f95-c28c66121fdb",
                     "path": "<Gamepad>/select",
                     "interactions": "",
                     "processors": "",
@@ -173,12 +216,34 @@
                 },
                 {
                     "name": "",
-                    "id": "5eddf6e3-6920-4ab2-9181-46b3e9fad1f8",
+                    "id": "35f55139-e80b-4f41-ad5e-29a24a97c8e8",
                     "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard",
                     "action": "OpenInGame",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a65e3006-a577-4d05-8321-16ac6e66a45f",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard",
+                    "action": "OpenPauseMenu",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "25f6b446-08da-44bb-9554-9f4e62324696",
+                    "path": "<Gamepad>/start",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "OpenPauseMenu",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

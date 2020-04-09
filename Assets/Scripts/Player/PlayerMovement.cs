@@ -4,6 +4,7 @@ public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private float playerMovementSpeed = 5f;
 
+    private bool isMovementAllowed = true;
     private PlayerAnimationController leadingMemberAnimController;
     private PlayerInputs playerMovementController;
     private Rigidbody2D rb;
@@ -28,7 +29,10 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        MovePlayer();
+        if (isMovementAllowed)
+        {
+            MovePlayer();
+        }
     }
 
     private void MovePlayer()
@@ -43,6 +47,18 @@ public class PlayerMovement : MonoBehaviour
 
         playerMovementController.Overworld.Movement.performed += ctx => moveData = ctx.ReadValue<Vector2>();
         playerMovementController.Overworld.Movement.canceled += _ => moveData = Vector2.zero;
+    }
+
+    public void DisablePlayerMovement()
+    {
+        isMovementAllowed = false;
+        rb.velocity = Vector2.zero;
+        leadingMemberAnimController.StopAnimation();
+    }
+
+    public void EnablePlayerMovement()
+    {
+        isMovementAllowed = true;
     }
 
     private void OnEnable()

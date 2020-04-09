@@ -22,4 +22,12 @@ public class PlayerAnimationController : MonoBehaviour
         animator.SetFloat("xSpeed", xData);
         animator.SetFloat("ySpeed", yData);
     }
+
+    public void StopAnimation()
+    {
+        animator.SetBool("isMovingVertically", false);
+        animator.SetBool("isMoving", false);
+        animator.SetFloat("xSpeed", 0.0f);
+        animator.SetFloat("ySpeed", 0.0f);
+    }
 }

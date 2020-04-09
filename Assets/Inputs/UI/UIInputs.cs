@@ -15,7 +15,7 @@ public class @UIInputs : IInputActionCollection, IDisposable
     ""name"": ""UIInputs"",
     ""maps"": [
         {
-            ""name"": ""Menu"",
+            ""name"": ""GlobalMenu"",
             ""id"": ""de6593c5-cfd2-43e6-9267-57f5728aa5b9"",
             ""actions"": [
                 {
@@ -38,14 +38,6 @@ public class @UIInputs : IInputActionCollection, IDisposable
                     ""name"": ""Back"",
                     ""type"": ""Button"",
                     ""id"": ""42cce769-6b3d-457d-914d-4f648393e02c"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """"
-                },
-                {
-                    ""name"": ""OpenInGame"",
-                    ""type"": ""Button"",
-                    ""id"": ""a12eff81-7797-427d-9812-92732d65aec4"",
                     ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """"
@@ -172,10 +164,61 @@ public class @UIInputs : IInputActionCollection, IDisposable
                     ""action"": ""Back"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
-                },
+                }
+            ]
+        },
+        {
+            ""name"": ""BattleMenu"",
+            ""id"": ""d73a3ad9-d1ee-43f7-af41-8aa257c94e90"",
+            ""actions"": [
+                {
+                    ""name"": ""New action"",
+                    ""type"": ""Button"",
+                    ""id"": ""a1d872de-8e81-4e56-964f-2a531e2ca570"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """"
+                }
+            ],
+            ""bindings"": [
                 {
                     ""name"": """",
-                    ""id"": ""67186079-ed28-46a6-af91-6c2bff8cc960"",
+                    ""id"": ""45f9d0fa-f64b-4458-9a81-926052c18fe4"",
+                    ""path"": """",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""New action"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                }
+            ]
+        },
+        {
+            ""name"": ""OverworldMenu"",
+            ""id"": ""7d0c2089-6a0c-4aa7-bd24-ad2f0ff885a4"",
+            ""actions"": [
+                {
+                    ""name"": ""OpenPauseMenu"",
+                    ""type"": ""Button"",
+                    ""id"": ""283f066d-d332-4590-8ab4-f0572f13dbac"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """"
+                },
+                {
+                    ""name"": ""OpenInGame"",
+                    ""type"": ""Button"",
+                    ""id"": ""e5866003-ef75-4159-844e-9c608248a7a5"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """"
+                }
+            ],
+            ""bindings"": [
+                {
+                    ""name"": """",
+                    ""id"": ""bf0e5def-6029-455f-8f95-c28c66121fdb"",
                     ""path"": ""<Gamepad>/select"",
                     ""interactions"": """",
                     ""processors"": """",
@@ -186,12 +229,34 @@ public class @UIInputs : IInputActionCollection, IDisposable
                 },
                 {
                     ""name"": """",
-                    ""id"": ""5eddf6e3-6920-4ab2-9181-46b3e9fad1f8"",
+                    ""id"": ""35f55139-e80b-4f41-ad5e-29a24a97c8e8"",
                     ""path"": ""<Keyboard>/space"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""Keyboard"",
                     ""action"": ""OpenInGame"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""a65e3006-a577-4d05-8321-16ac6e66a45f"",
+                    ""path"": ""<Keyboard>/escape"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Keyboard"",
+                    ""action"": ""OpenPauseMenu"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""25f6b446-08da-44bb-9554-9f4e62324696"",
+                    ""path"": ""<Gamepad>/start"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Gamepad"",
+                    ""action"": ""OpenPauseMenu"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 }
@@ -223,12 +288,18 @@ public class @UIInputs : IInputActionCollection, IDisposable
         }
     ]
 }");
-        // Menu
-        m_Menu = asset.FindActionMap("Menu", throwIfNotFound: true);
-        m_Menu_Navigate = m_Menu.FindAction("Navigate", throwIfNotFound: true);
-        m_Menu_Select = m_Menu.FindAction("Select", throwIfNotFound: true);
-        m_Menu_Back = m_Menu.FindAction("Back", throwIfNotFound: true);
-        m_Menu_OpenInGame = m_Menu.FindAction("OpenInGame", throwIfNotFound: true);
+        // GlobalMenu
+        m_GlobalMenu = asset.FindActionMap("GlobalMenu", throwIfNotFound: true);
+        m_GlobalMenu_Navigate = m_GlobalMenu.FindAction("Navigate", throwIfNotFound: true);
+        m_GlobalMenu_Select = m_GlobalMenu.FindAction("Select", throwIfNotFound: true);
+        m_GlobalMenu_Back = m_GlobalMenu.FindAction("Back", throwIfNotFound: true);
+        // BattleMenu
+        m_BattleMenu = asset.FindActionMap("BattleMenu", throwIfNotFound: true);
+        m_BattleMenu_Newaction = m_BattleMenu.FindAction("New action", throwIfNotFound: true);
+        // OverworldMenu
+        m_OverworldMenu = asset.FindActionMap("OverworldMenu", throwIfNotFound: true);
+        m_OverworldMenu_OpenPauseMenu = m_OverworldMenu.FindAction("OpenPauseMenu", throwIfNotFound: true);
+        m_OverworldMenu_OpenInGame = m_OverworldMenu.FindAction("OpenInGame", throwIfNotFound: true);
     }
 
     public void Dispose()
@@ -275,44 +346,39 @@ public class @UIInputs : IInputActionCollection, IDisposable
         asset.Disable();
     }
 
-    // Menu
-    private readonly InputActionMap m_Menu;
-    private IMenuActions m_MenuActionsCallbackInterface;
-    private readonly InputAction m_Menu_Navigate;
-    private readonly InputAction m_Menu_Select;
-    private readonly InputAction m_Menu_Back;
-    private readonly InputAction m_Menu_OpenInGame;
-    public struct MenuActions
+    // GlobalMenu
+    private readonly InputActionMap m_GlobalMenu;
+    private IGlobalMenuActions m_GlobalMenuActionsCallbackInterface;
+    private readonly InputAction m_GlobalMenu_Navigate;
+    private readonly InputAction m_GlobalMenu_Select;
+    private readonly InputAction m_GlobalMenu_Back;
+    public struct GlobalMenuActions
     {
         private @UIInputs m_Wrapper;
-        public MenuActions(@UIInputs wrapper) { m_Wrapper = wrapper; }
-        public InputAction @Navigate => m_Wrapper.m_Menu_Navigate;
-        public InputAction @Select => m_Wrapper.m_Menu_Select;
-        public InputAction @Back => m_Wrapper.m_Menu_Back;
-        public InputAction @OpenInGame => m_Wrapper.m_Menu_OpenInGame;
-        public InputActionMap Get() { return m_Wrapper.m_Menu; }
+        public GlobalMenuActions(@UIInputs wrapper) { m_Wrapper = wrapper; }
+        public InputAction @Navigate => m_Wrapper.m_GlobalMenu_Navigate;
+        public InputAction @Select => m_Wrapper.m_GlobalMenu_Select;
+        public InputAction @Back => m_Wrapper.m_GlobalMenu_Back;
+        public InputActionMap Get() { return m_Wrapper.m_GlobalMenu; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
         public bool enabled => Get().enabled;
-        public static implicit operator InputActionMap(MenuActions set) { return set.Get(); }
-        public void SetCallbacks(IMenuActions instance)
+        public static implicit operator InputActionMap(GlobalMenuActions set) { return set.Get(); }
+        public void SetCallbacks(IGlobalMenuActions instance)
         {
-            if (m_Wrapper.m_MenuActionsCallbackInterface != null)
+            if (m_Wrapper.m_GlobalMenuActionsCallbackInterface != null)
             {
-                @Navigate.started -= m_Wrapper.m_MenuActionsCallbackInterface.OnNavigate;
-                @Navigate.performed -= m_Wrapper.m_MenuActionsCallbackInterface.OnNavigate;
-                @Navigate.canceled -= m_Wrapper.m_MenuActionsCallbackInterface.OnNavigate;
-                @Select.started -= m_Wrapper.m_MenuActionsCallbackInterface.OnSelect;
-                @Select.performed -= m_Wrapper.m_MenuActionsCallbackInterface.OnSelect;
-                @Select.canceled -= m_Wrapper.m_MenuActionsCallbackInterface.OnSelect;
-                @Back.started -= m_Wrapper.m_MenuActionsCallbackInterface.OnBack;
-                @Back.performed -= m_Wrapper.m_MenuActionsCallbackInterface.OnBack;
-                @Back.canceled -= m_Wrapper.m_MenuActionsCallbackInterface.OnBack;
-                @OpenInGame.started -= m_Wrapper.m_MenuActionsCallbackInterface.OnOpenInGame;
-                @OpenInGame.performed -= m_Wrapper.m_MenuActionsCallbackInterface.OnOpenInGame;
-                @OpenInGame.canceled -= m_Wrapper.m_MenuActionsCallbackInterface.OnOpenInGame;
+                @Navigate.started -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnNavigate;
+                @Navigate.performed -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnNavigate;
+                @Navigate.canceled -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnNavigate;
+                @Select.started -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnSelect;
+                @Select.performed -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnSelect;
+                @Select.canceled -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnSelect;
+                @Back.started -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnBack;
+                @Back.performed -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnBack;
+                @Back.canceled -= m_Wrapper.m_GlobalMenuActionsCallbackInterface.OnBack;
             }
-            m_Wrapper.m_MenuActionsCallbackInterface = instance;
+            m_Wrapper.m_GlobalMenuActionsCallbackInterface = instance;
             if (instance != null)
             {
                 @Navigate.started += instance.OnNavigate;
@@ -324,13 +390,84 @@ public class @UIInputs : IInputActionCollection, IDisposable
                 @Back.started += instance.OnBack;
                 @Back.performed += instance.OnBack;
                 @Back.canceled += instance.OnBack;
+            }
+        }
+    }
+    public GlobalMenuActions @GlobalMenu => new GlobalMenuActions(this);
+
+    // BattleMenu
+    private readonly InputActionMap m_BattleMenu;
+    private IBattleMenuActions m_BattleMenuActionsCallbackInterface;
+    private readonly InputAction m_BattleMenu_Newaction;
+    public struct BattleMenuActions
+    {
+        private @UIInputs m_Wrapper;
+        public BattleMenuActions(@UIInputs wrapper) { m_Wrapper = wrapper; }
+        public InputAction @Newaction => m_Wrapper.m_BattleMenu_Newaction;
+        public InputActionMap Get() { return m_Wrapper.m_BattleMenu; }
+        public void Enable() { Get().Enable(); }
+        public void Disable() { Get().Disable(); }
+        public bool enabled => Get().enabled;
+        public static implicit operator InputActionMap(BattleMenuActions set) { return set.Get(); }
+        public void SetCallbacks(IBattleMenuActions instance)
+        {
+            if (m_Wrapper.m_BattleMenuActionsCallbackInterface != null)
+            {
+                @Newaction.started -= m_Wrapper.m_BattleMenuActionsCallbackInterface.OnNewaction;
+                @Newaction.performed -= m_Wrapper.m_BattleMenuActionsCallbackInterface.OnNewaction;
+                @Newaction.canceled -= m_Wrapper.m_BattleMenuActionsCallbackInterface.OnNewaction;
+            }
+            m_Wrapper.m_BattleMenuActionsCallbackInterface = instance;
+            if (instance != null)
+            {
+                @Newaction.started += instance.OnNewaction;
+                @Newaction.performed += instance.OnNewaction;
+                @Newaction.canceled += instance.OnNewaction;
+            }
+        }
+    }
+    public BattleMenuActions @BattleMenu => new BattleMenuActions(this);
+
+    // OverworldMenu
+    private readonly InputActionMap m_OverworldMenu;
+    private IOverworldMenuActions m_OverworldMenuActionsCallbackInterface;
+    private readonly InputAction m_OverworldMenu_OpenPauseMenu;
+    private readonly InputAction m_OverworldMenu_OpenInGame;
+    public struct OverworldMenuActions
+    {
+        private @UIInputs m_Wrapper;
+        public OverworldMenuActions(@UIInputs wrapper) { m_Wrapper = wrapper; }
+        public InputAction @OpenPauseMenu => m_Wrapper.m_OverworldMenu_OpenPauseMenu;
+        public InputAction @OpenInGame => m_Wrapper.m_OverworldMenu_OpenInGame;
+        public InputActionMap Get() { return m_Wrapper.m_OverworldMenu; }
+        public void Enable() { Get().Enable(); }
+        public void Disable() { Get().Disable(); }
+        public bool enabled => Get().enabled;
+        public static implicit operator InputActionMap(OverworldMenuActions set) { return set.Get(); }
+        public void SetCallbacks(IOverworldMenuActions instance)
+        {
+            if (m_Wrapper.m_OverworldMenuActionsCallbackInterface != null)
+            {
+                @OpenPauseMenu.started -= m_Wrapper.m_OverworldMenuActionsCallbackInterface.OnOpenPauseMenu;
+                @OpenPauseMenu.performed -= m_Wrapper.m_OverworldMenuActionsCallbackInterface.OnOpenPauseMenu;
+                @OpenPauseMenu.canceled -= m_Wrapper.m_OverworldMenuActionsCallbackInterface.OnOpenPauseMenu;
+                @OpenInGame.started -= m_Wrapper.m_OverworldMenuActionsCallbackInterface.OnOpenInGame;
+                @OpenInGame.performed -= m_Wrapper.m_OverworldMenuActionsCallbackInterface.OnOpenInGame;
+                @OpenInGame.canceled -= m_Wrapper.m_OverworldMenuActionsCallbackInterface.OnOpenInGame;
+            }
+            m_Wrapper.m_OverworldMenuActionsCallbackInterface = instance;
+            if (instance != null)
+            {
+                @OpenPauseMenu.started += instance.OnOpenPauseMenu;
+                @OpenPauseMenu.performed += instance.OnOpenPauseMenu;
+                @OpenPauseMenu.canceled += instance.OnOpenPauseMenu;
                 @OpenInGame.started += instance.OnOpenInGame;
                 @OpenInGame.performed += instance.OnOpenInGame;
                 @OpenInGame.canceled += instance.OnOpenInGame;
             }
         }
     }
-    public MenuActions @Menu => new MenuActions(this);
+    public OverworldMenuActions @OverworldMenu => new OverworldMenuActions(this);
     private int m_GamepadSchemeIndex = -1;
     public InputControlScheme GamepadScheme
     {
@@ -349,11 +486,19 @@ public class @UIInputs : IInputActionCollection, IDisposable
             return asset.controlSchemes[m_KeyboardSchemeIndex];
         }
     }
-    public interface IMenuActions
+    public interface IGlobalMenuActions
     {
         void OnNavigate(InputAction.CallbackContext context);
         void OnSelect(InputAction.CallbackContext context);
         void OnBack(InputAction.CallbackContext context);
+    }
+    public interface IBattleMenuActions
+    {
+        void OnNewaction(InputAction.CallbackContext context);
+    }
+    public interface IOverworldMenuActions
+    {
+        void OnOpenPauseMenu(InputAction.CallbackContext context);
         void OnOpenInGame(InputAction.CallbackContext context);
     }
 }
