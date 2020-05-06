@@ -824,6 +824,16 @@ PrefabInstance:
       propertyPath: m_Name
       value: BackgroundCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 5905047744933321489, guid: ffd9f1c845e19f74ab1ad5ace870e6df,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+    - target: {fileID: 5905047744933321489, guid: ffd9f1c845e19f74ab1ad5ace870e6df,
+        type: 3}
+      propertyPath: m_Type
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ffd9f1c845e19f74ab1ad5ace870e6df, type: 3}
 --- !u!1001 &6231005195775289208
@@ -976,22 +986,22 @@ PrefabInstance:
     - target: {fileID: 6231005195529510598, guid: 116cecec28c18784eabab1eb7db6a08c,
         type: 3}
       propertyPath: m_fontColor.r
-      value: 1
+      value: 0.03773582
       objectReference: {fileID: 0}
     - target: {fileID: 6231005195529510598, guid: 116cecec28c18784eabab1eb7db6a08c,
         type: 3}
       propertyPath: m_fontColor.g
-      value: 1
+      value: 0.03773582
       objectReference: {fileID: 0}
     - target: {fileID: 6231005195529510598, guid: 116cecec28c18784eabab1eb7db6a08c,
         type: 3}
       propertyPath: m_fontColor.b
-      value: 1
+      value: 0.03773582
       objectReference: {fileID: 0}
     - target: {fileID: 6231005195529510598, guid: 116cecec28c18784eabab1eb7db6a08c,
         type: 3}
       propertyPath: m_fontColor32.rgba
-      value: 4294967295
+      value: 4278848010
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 116cecec28c18784eabab1eb7db6a08c, type: 3}
