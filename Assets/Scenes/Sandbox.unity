@@ -259,6 +259,136 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1508213610
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1508213611}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1508213611
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1508213610}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 960, y: 540, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1725935256
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7818397265042015203, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+        type: 3}
+      propertyPath: m_Name
+      value: Rosa Joanna Farrell
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3121cb5e68ce35d41bd3800a11534fd3, type: 3}
+--- !u!1 &1725935257 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7818397265042015203, guid: 3121cb5e68ce35d41bd3800a11534fd3,
+    type: 3}
+  m_PrefabInstance: {fileID: 1725935256}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1725935258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725935257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 914450bbae483f74db0ffd016ce30d7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  job: 3
+  stat:
+    hp: 0
+    attack: 0
+    defense: 0
+    magic: 0
+    speed: 0
+    luck: 0
+  characterEquips:
+    weapon: {fileID: 11400000, guid: 5bb248ab54e515441b8b147ec765692c, type: 2}
+    armor: {fileID: 0}
+    accessory1: {fileID: 0}
+    accessory2: {fileID: 0}
 --- !u!1001 &111208744003461116
 PrefabInstance:
   m_ObjectHideFlags: 0

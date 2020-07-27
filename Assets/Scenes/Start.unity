@@ -484,9 +484,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 360573067}
-  - component: {fileID: 360573068}
   - component: {fileID: 360573069}
   - component: {fileID: 360573070}
+  - component: {fileID: 360573068}
+  - component: {fileID: 360573071}
   m_Layer: 8
   m_Name: Player Party
   m_TagString: Player
@@ -505,10 +506,10 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
+  - {fileID: 1586328098}
+  - {fileID: 778897317}
   - {fileID: 1636941951}
   - {fileID: 992073631}
-  - {fileID: 778897317}
-  - {fileID: 1586328098}
   m_Father: {fileID: 0}
   m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -524,7 +525,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9caeb1755a507648bcf82f35150c593, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerMovementSpeed: 5
+  playerMovementSpeed: 7
 --- !u!61 &360573069
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -572,6 +573,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &360573071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360573066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25aa38062cbf1e44db86030c5359797a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  weaponInventory: {fileID: 11400000, guid: 8f7cd7bb00b4c994e8fbdf233377581d, type: 2}
 --- !u!1001 &363276137
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -726,6 +740,38 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1723668780}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &557745421 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4772823259986568238, guid: 3f848ebf29d90a7438c80418c87601ae,
+    type: 3}
+  m_PrefabInstance: {fileID: 4772823261236287025}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &557745422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 557745421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 914450bbae483f74db0ffd016ce30d7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  job: 0
+  stat:
+    hp: 0
+    mp: 0
+    attack: 0
+    defense: 0
+    magic: 0
+    speed: 0
+    luck: 0
+  characterEquips:
+    weapon: {fileID: 0}
+    armor: {fileID: 0}
+    accessory1: {fileID: 0}
+    accessory2: {fileID: 0}
 --- !u!4 &577882562 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4120702721404216324, guid: 90e8b7ae15e79e442b177ed2eef3453b,
@@ -46136,7 +46182,7 @@ PrefabInstance:
     - target: {fileID: 3123511717787498054, guid: c652418488d7acb42829884eac228290,
         type: 3}
       propertyPath: m_RootOrder
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3123511717787498054, guid: c652418488d7acb42829884eac228290,
         type: 3}
@@ -46210,7 +46256,7 @@ PrefabInstance:
     - target: {fileID: 4772823259986568211, guid: 3f848ebf29d90a7438c80418c87601ae,
         type: 3}
       propertyPath: m_RootOrder
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4772823259986568211, guid: 3f848ebf29d90a7438c80418c87601ae,
         type: 3}
@@ -46284,7 +46330,7 @@ PrefabInstance:
     - target: {fileID: 5864613419209260340, guid: dc2a043a3a3891f45b53c710b15bf3ba,
         type: 3}
       propertyPath: m_RootOrder
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5864613419209260340, guid: dc2a043a3a3891f45b53c710b15bf3ba,
         type: 3}
@@ -46353,7 +46399,7 @@ PrefabInstance:
     - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
         type: 3}
       propertyPath: m_RootOrder
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7818397265042015202, guid: 3121cb5e68ce35d41bd3800a11534fd3,
         type: 3}

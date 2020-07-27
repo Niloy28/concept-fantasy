@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93dcfb5af2e1654449ecea1e2f5a675b, type: 3}
+  m_Name: Armor Database
+  m_EditorClassIdentifier: 
+  items:
+  - {fileID: 11400000, guid: f85707da2cbb5cb4db0f78270a792eaf, type: 2}
+  - {fileID: 11400000, guid: 04001926c3387f148ab9e4d83fa15fc7, type: 2}
+  - {fileID: 11400000, guid: c9aeb849b0752d947b78ea02ffd9a216, type: 2}
+  - {fileID: 11400000, guid: b66ccee52240a214aaf6df379a04e54f, type: 2}
+  - {fileID: 11400000, guid: 15fcaa9ea4fd3a64da0e4b377769d398, type: 2}

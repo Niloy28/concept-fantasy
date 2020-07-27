@@ -10,15 +10,21 @@ public class MenuManager : MonoBehaviour
 
     private PlayerMovement playerMoveController;
     private AudioSource audioSource;
-
     private UIInputs menuInputs;
+    private Stack<GameObject> menus;
 
     private static bool isGamePaused;
 
-    private Stack<GameObject> menus;
+    public static MenuManager Instance;
 
     private void Awake()
     {
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(this);
+        }
+
         SetupMenuInputs();
         CacheReferences();
 
@@ -42,10 +48,9 @@ public class MenuManager : MonoBehaviour
 
     public void OpenInGameMenu()
     {
-        if (menus.Count == 0 || menus.Peek() != inGameMenu)
+        if (menus.Count == 0)
         {
             menus.Push(inGameMenu);
-            
             inGameMenu.SetActive(true);
         }
     }
@@ -55,7 +60,6 @@ public class MenuManager : MonoBehaviour
         if (menus.Peek() != optionsMenu)
         {
             menus.Push(optionsMenu);
-
             optionsMenu.SetActive(true);
         }
     }
@@ -77,7 +81,6 @@ public class MenuManager : MonoBehaviour
                 if (menus.Count != 0)
                 {
                     GameObject prevMenu = menus.Peek();
-
                     prevMenu.SetActive(true);
                 }
             }
@@ -90,14 +93,11 @@ public class MenuManager : MonoBehaviour
 
     public void ResumeGame()
     {
-        //if (isGamePaused)
-        //{
-            pauseMenu.SetActive(false);
-            playerMoveController.EnablePlayerMovement();
-            audioSource.Play();
+        pauseMenu.SetActive(false);
+        playerMoveController.EnablePlayerMovement();
+        audioSource.Play();
 
-            isGamePaused = false;
-        //}  
+        isGamePaused = false;
     }
 
     public void PauseGame()
