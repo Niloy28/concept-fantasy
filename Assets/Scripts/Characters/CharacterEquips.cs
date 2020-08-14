@@ -1,5 +1,7 @@
-﻿[System.Serializable]
-public struct CharacterEquips
+﻿using RPG2D.Item;
+
+[System.Serializable]
+public class CharacterEquips
 {
     public WeaponObject weapon;
     public ArmorObject armor;

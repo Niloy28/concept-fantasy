@@ -1,10 +1,13 @@
 ﻿using UnityEngine;
 
-[CreateAssetMenu(fileName = "New Weapon", menuName = "Inventory System/Items/Equipment/Weapon")]
-public class WeaponObject : EquipmentObject
+namespace RPG2D.Item
 {
-    private void Awake()
+    [CreateAssetMenu(fileName = "New Weapon", menuName = "Inventory System/Items/Equipment/Weapon")]
+    public class WeaponObject : EquipmentObject
     {
-        equipmentType = EquipmentType.Weapon;
+        private void Awake()
+        {
+            equipmentType = EquipmentType.Weapon;
+        }
     }
 }

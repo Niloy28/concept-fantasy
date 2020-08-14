@@ -1,9 +1,12 @@
 ﻿using UnityEngine;
 
-public abstract class EquipmentObject : ItemObject
+namespace RPG2D.Item
 {
-    [SerializeField] protected EquipmentType equipmentType;
-    [SerializeField] protected Stats equipmentStats;
+    public abstract class EquipmentObject : ItemObject
+    {
+        [SerializeField] protected EquipmentType equipmentType;
+        [SerializeField] protected Stats equipmentStats;
 
-    public EquipmentType EquipmentType => equipmentType;
+        public EquipmentType EquipmentType => equipmentType;
+    }
 }

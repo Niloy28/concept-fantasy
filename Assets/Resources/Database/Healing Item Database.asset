@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 93dcfb5af2e1654449ecea1e2f5a675b, type: 3}
-  m_Name: HealingItem Database
+  m_Name: Healing Item Database
   m_EditorClassIdentifier: 
   items:
   - {fileID: 11400000, guid: 24277d1093d469646a56a49ddaa4747a, type: 2}

@@ -1,19 +1,27 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 
-public abstract class ItemObject : ScriptableObject
+namespace RPG2D.Item
 {
-    [SerializeField] protected string itemName;
-    [SerializeField] private GameObject prefab;
-    [SerializeField] protected int buyingPrice;
-    [SerializeField] protected bool isConsumable;
-
-    public string ItemName => itemName;
-    public int BuyingPrice => buyingPrice;
-    public int SellingPrice => buyingPrice / 3;
-    public bool ItemIsConsumable => isConsumable;
-
-    private void OnEnable()
+    public abstract class ItemObject : ScriptableObject, IComparable<ItemObject>
     {
-        itemName = this.name;
+        [SerializeField] protected string itemName;
+        [SerializeField] protected int buyingPrice;
+        [SerializeField] protected bool isConsumable;
+
+        public string ItemName => itemName;
+        public int BuyingPrice => buyingPrice;
+        public int SellingPrice => buyingPrice / 3;
+        public bool IsConsumable => isConsumable;
+
+        public int CompareTo(ItemObject obj)
+        {
+            return itemName.CompareTo(obj.ItemName);
+        }
+
+        private void OnEnable()
+        {
+            itemName = name;
+        }
     }
 }

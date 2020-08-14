@@ -1,24 +1,31 @@
-﻿using OdinSerializer;
+﻿using RPG2D.Item;
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "New Item Database", menuName = "Inventory System/Items/Item Database")]
-public class ItemDatabaseObject : SerializedScriptableObject
+namespace RPG2D.Inventory
 {
-    [SerializeField] private ItemObject[] items;
-    
-    public Dictionary<ItemObject, int> GetID { get; private set; }
-    public Dictionary<int, ItemObject> GetItem { get; private set; }
-
-    protected override void OnAfterDeserialize()
+    [CreateAssetMenu(fileName = "New Item Database", menuName = "Inventory System/Items/Item Database")]
+    public class ItemDatabaseObject : ScriptableObject, ISerializationCallbackReceiver
     {
-        GetID = new Dictionary<ItemObject, int>();
-        GetItem = new Dictionary<int, ItemObject>();
+        [SerializeField] private ItemObject[] items;
 
-        for (int i = 0; i < items.Length; i++)
+        public Dictionary<ItemObject, int> GetID { get; private set; }
+        public Dictionary<int, ItemObject> GetItem { get; private set; }
+
+        public void OnAfterDeserialize()
         {
-            GetID[items[i]] = i;
-            GetItem[i] = items[i];
+            GetID = new Dictionary<ItemObject, int>();
+            GetItem = new Dictionary<int, ItemObject>();
+
+            for (int i = 0; i < items.Length; i++)
+            {
+                GetID[items[i]] = i;
+                GetItem[i] = items[i];
+            }
+        }
+
+        public void OnBeforeSerialize()
+        {
         }
     }
 }

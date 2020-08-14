@@ -1,23 +1,34 @@
-﻿[System.Serializable]
-public class InventorySlot
+﻿using RPG2D.Item;
+using System;
+
+namespace RPG2D.Inventory
 {
-    public int id;
-    public ItemObject item;
-    public int amount;
-
-    public int ID => id;
-    public ItemObject Item => item;
-    public int Amount => amount;
-
-    public InventorySlot(int id, ItemObject item, int amount)
+    [System.Serializable]
+    public class InventorySlot : IComparable<InventorySlot>
     {
-        this.id = id;
-        this.item = item;
-        this.amount = amount;
-    }
+        public int id;
+        public ItemObject item;
+        public int amount;
 
-    public void AddAmount(int amountAdded)
-    {
-        amount += amountAdded;
+        public int ID => id;
+        public ItemObject Item => item;
+        public int Amount => amount;
+
+        public InventorySlot(int id, ItemObject item, int amount)
+        {
+            this.id = id;
+            this.item = item;
+            this.amount = amount;
+        }
+
+        public void AddAmount(int amountAdded)
+        {
+            amount += amountAdded;
+        }
+
+        public int CompareTo(InventorySlot obj)
+        {
+            return item.CompareTo(obj.item);
+        }
     }
 }

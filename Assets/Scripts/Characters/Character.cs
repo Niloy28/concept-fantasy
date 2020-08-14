@@ -1,10 +1,10 @@
-﻿using System;
+﻿using RPG2D;
 using UnityEngine;
 
 public class Character : MonoBehaviour
 {
     [SerializeField] private Job job;
-    [SerializeField] private Stats stat;
+    [SerializeField] private Stats stats;
     [SerializeField] private CharacterEquips characterEquips;
 
     private void Awake()
@@ -14,16 +14,13 @@ public class Character : MonoBehaviour
 
     public void LoadSavedStats()
     {
-
     }
 
     public void LoadCurrentEquipment()
     {
-
     }
 
     public void UpdateSavedStats()
     {
-
     }
 }
