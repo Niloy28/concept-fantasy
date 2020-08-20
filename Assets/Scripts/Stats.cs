@@ -3,7 +3,6 @@
     [System.Serializable]
     public class Stats
     {
-        public int level;
         public int hp;
         public int mp;
         public int attack;
@@ -11,9 +10,7 @@
         public int magic;
         public int speed;
         public int luck;
-        public int exp;
 
-        public int Level => level;
         public int HP => hp;
         public int MP => mp;
         public int Attack => attack;
@@ -21,6 +18,36 @@
         public int Magic => magic;
         public int Speed => speed;
         public int Luck => luck;
-        public int EXP => exp;
+
+        public Stats(int hp, int mp, int attack, int defense, int magic, int speed, int luck)
+        {
+            this.hp = hp;
+            this.mp = mp;
+            this.attack = attack;
+            this.defense = defense;
+            this.magic = magic;
+            this.speed = speed;
+            this.luck = luck;
+        }
+
+        public static Stats operator -(Stats a) => new Stats(
+            -a.HP,
+            -a.MP,
+            -a.Attack,
+            -a.Defense,
+            -a.Magic,
+            -a.Speed,
+            -a.Luck);
+
+        public static Stats operator +(Stats a, Stats b) => new Stats(
+                a.HP + b.HP,
+                a.MP + b.MP,
+                a.Attack + b.Attack,
+                a.Defense + b.Defense,
+                a.Magic + b.Magic,
+                a.Speed + b.Speed,
+                a.Luck + b.Luck);
+
+        public static Stats operator -(Stats a, Stats b) => a + (-b);
     }
 }

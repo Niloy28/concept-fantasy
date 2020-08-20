@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: X-Potion
   m_EditorClassIdentifier: 
   itemName: X-Potion
-  prefab: {fileID: 0}
   buyingPrice: 1000
-  isConsumable: 0
+  isConsumable: 1
+  description: 
   healAmount: 500

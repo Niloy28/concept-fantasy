@@ -1,7 +1,10 @@
-﻿public enum Job : byte
+﻿namespace RPG2D
 {
-    Paladin = 0,
-    WindKnight = 1,
-    WhiteMage = 2,
-    BlackMage = 3
+    public enum Job : byte
+    {
+        Paladin = 0,
+        WindKnight = 1,
+        WhiteMage = 2,
+        BlackMage = 3
+    }
 }
