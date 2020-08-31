@@ -4,9 +4,8 @@ using UnityEngine;
 public class Character : MonoBehaviour
 {
     [SerializeField] private Sprite characterPortrait;
-    [SerializeField] private Job job;
+    [SerializeField] private JobType job;
     [SerializeField] private Stats stats;
-    [SerializeField] private CharacterEquips characterEquips;
 
     private int currentHP;
     private int currentMP;
@@ -33,10 +32,10 @@ public class Character : MonoBehaviour
 
     public string CharacterName => gameObject.name.Split()[0];
     public Sprite CharacterPortrait => characterPortrait;
-    public Job Job => job;
+    public JobType Job => job;
     public int Level { get; set; }
     public Stats Stats => stats;
     public int EXP { get; set; }
     public int EXPForNextLevel { get; set; }
-    public CharacterEquips CharacterEquips => characterEquips;
+    public CharacterEquips CharacterEquips { get; set; } = new CharacterEquips();
 }

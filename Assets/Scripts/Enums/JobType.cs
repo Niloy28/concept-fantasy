@@ -1,6 +1,6 @@
 ﻿namespace RPG2D
 {
-    public enum Job : byte
+    public enum JobType : byte
     {
         Paladin = 0,
         WindKnight = 1,

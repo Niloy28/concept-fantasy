@@ -9,26 +9,22 @@ namespace RPG2D.UI
 {
     public class MenuManager : MonoBehaviour
     {
-        [Header("Pause Menu")]
-        [SerializeField] private Canvas pauseMenu;
-
-        [SerializeField] private Canvas optionsMenu;
-        [SerializeField] private Button firstPauseMenuButton;
-
-        [Header("In-Game UI")]
-        [SerializeField] private Canvas inGameMenu;
-        [SerializeField] private Canvas characterSelectorMenu;
-        [SerializeField] private Canvas equipMenu;
-        [SerializeField] private Canvas statusMenu;
-        [SerializeField] private Button firstInGameMenuButton;
+        [SerializeField] private SerializableDictionary<MenuType, Canvas> menus;
 
         private EventSystem eventSystem;
         private Stack<Canvas> menuStack;
         private Stack<Button> selectedButtons;
 
-        public static MenuManager Instance;
+        private List<Canvas> debugMenus;
+        private List<Button> debugButtons;
 
-        public Button FirstCharacterButton { get; set; }
+        private void Update()
+        {
+            debugMenus = new List<Canvas>(menuStack);
+            debugButtons = new List<Button>(selectedButtons);
+        }
+
+        public static MenuManager Instance { get; private set; }
 
         private void Awake()
         {
@@ -37,9 +33,7 @@ namespace RPG2D.UI
 
         private void Start()
         {
-            eventSystem = EventSystem.current;
-            menuStack = new Stack<Canvas>();
-            selectedButtons = new Stack<Button>();
+            CacheReferences();
         }
 
         private void ImplementSingleton()
@@ -50,9 +44,18 @@ namespace RPG2D.UI
             }
         }
 
-        public void OpenMenu(Canvas menu, Button button = null)
+        private void CacheReferences()
         {
-            if (menuStack.Count != 0)
+            eventSystem = EventSystem.current;
+            menuStack = new Stack<Canvas>();
+            selectedButtons = new Stack<Button>();
+        }
+
+        public void OpenMenu(MenuType menuType)
+        {
+            Canvas menu = menus[menuType];
+
+            if (menuStack.Count != 0 && menuStack.Peek() != menu)
             {
                 CanvasGroup canvasGroup = menuStack.Peek().gameObject.GetComponent<CanvasGroup>();
 
@@ -61,71 +64,95 @@ namespace RPG2D.UI
                     canvasGroup.interactable = false;
                 }
             }
-            
+
+            // open if no menu already no menu open (for in-game and pause menu)
+            // also do not open multiple instances of same menu
             if (menuStack.Count == 0 || menuStack.Peek() != menu)
             {
                 menuStack.Push(menu);
                 menu.gameObject.SetActive(true);
                 InputManager.Instance.DisablePlayerMovement();
             }
-            
-            if (button != null)
+
+            var buttonRef = menu.GetComponent<FirstCanvasButton>();
+            if (buttonRef != null)
             {
+                Button button = buttonRef.Button;
+
                 eventSystem.SetSelectedGameObject(button.gameObject);
-                selectedButtons.Push(button);
+                if (!selectedButtons.Contains(button))
+                {
+                    selectedButtons.Push(button);
+                }
             }
-            //selectedButtons.Push(eventSystem.currentSelectedGameObject.GetComponent<Button>());
         }
 
         public void OpenOptionsMenu()
         {
-            menuStack.Push(optionsMenu);
-            optionsMenu.gameObject.SetActive(true);
+            Canvas optionMenu = menus[MenuType.OptionMenu];
+            menuStack.Push(optionMenu);
+            optionMenu.gameObject.SetActive(true);
         }
 
         public void OpenInGameMenu()
         {
-            if (menuStack.Count == 0)
-            {
-                OpenMenu(inGameMenu, firstInGameMenuButton);
-            }
+            OpenMenu(MenuType.InGameMenu);
         }
 
-        public void OpenCharacterSelector(string characterMenuToOpen)
+        public void OpenCharacterSelector(string menuToOpen)
         {
+            Canvas characterSelectorMenu = menus[MenuType.CharacterSelectorMenu];
+
             CharacterSelectorUI characterSelectorUI = characterSelectorMenu.GetComponent<CharacterSelectorUI>();
 
-            characterSelectorUI.SetupButtonFunctionality(characterMenuToOpen);
-            OpenMenu(characterSelectorMenu, FirstCharacterButton);
+            characterSelectorUI.SetupButtonFunctionality(menuToOpen);
+            OpenMenu(MenuType.CharacterSelectorMenu);
         }
 
         public void OpenEquipMenu(Character character)
         {
-            OpenMenu(equipMenu);
+            Canvas equipMenu = menus[MenuType.EquipMenu];
+
+            CharacterInfoDisplayUI infoDisplayUI = equipMenu.GetComponent<CharacterInfoDisplayUI>();
+            CharacterEquipDisplayUI equipDisplayUI = equipMenu.GetComponent<CharacterEquipDisplayUI>();
+
+            UIUpdate.UpdateInfoDisplayUI(character, infoDisplayUI);
+            UIUpdate.UpdateEquipDisplayUI(character.CharacterEquips, equipDisplayUI);
+
+            UIManager.Instance.CurrentCharacter = character;
+            OpenMenu(MenuType.EquipMenu);
+        }
+
+        public void OpenEquipmentSelectionMenu()
+        {
+            OpenMenu(MenuType.EquipmentSelectionMenu);
         }
 
         public void OpenStatusMenu(Character character)
         {
+            Canvas statusMenu = menus[MenuType.StatusMenu];
+
             CharacterInfoDisplayUI infoDisplayUI = statusMenu.GetComponent<CharacterInfoDisplayUI>();
             CharacterStatusDisplayUI statusDisplayUI = statusMenu.GetComponent<CharacterStatusDisplayUI>();
             CharacterEquipDisplayUI equipDisplayUI = statusMenu.GetComponent<CharacterEquipDisplayUI>();
 
-            UIUpdateManager.Instance.UpdateInfoDisplayUI(character, infoDisplayUI);
-            UIUpdateManager.Instance.UpdateStatusDisplayUI(character, statusDisplayUI);
-            UIUpdateManager.Instance.UpdateEquipDisplayUI(character.CharacterEquips, equipDisplayUI);
+            UIUpdate.UpdateInfoDisplayUI(character, infoDisplayUI);
+            UIUpdate.UpdateStatusDisplayUI(character, statusDisplayUI);
+            UIUpdate.UpdateEquipDisplayUI(character.CharacterEquips, equipDisplayUI);
 
-            OpenMenu(statusMenu);
+            OpenMenu(MenuType.StatusMenu);
         }
 
         public void OpenMagicMenu(Character character)
         {
+            
         }
 
         public void OpenPauseMenu()
         {
             if (menuStack.Count == 0)
             {
-                OpenMenu(pauseMenu, firstPauseMenuButton);
+                OpenMenu(MenuType.PauseMenu);
             }
         }
 
@@ -134,6 +161,12 @@ namespace RPG2D.UI
             try
             {
                 Canvas currMenu = menuStack.Pop();
+
+                CanvasGroup oldMenuCanvasGroup = currMenu.GetComponent<CanvasGroup>();
+                if (oldMenuCanvasGroup != null)
+                {
+                    oldMenuCanvasGroup.interactable = true;
+                }
 
                 currMenu.gameObject.SetActive(false);
 
@@ -154,7 +187,7 @@ namespace RPG2D.UI
 
                     try
                     {
-                        if (menuStack.Count == selectedButtons.Count - 1)
+                        while (menuStack.Count < selectedButtons.Count)
                         {
                             _ = selectedButtons.Pop();
                         }

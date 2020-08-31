@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -14,9 +15,7 @@ namespace RPG2D.UI
         private Character[] characters;
         private List<Button> instantiatedButtons;
 
-        private delegate void OpenCharacterSpecificMenu(Character character);
-
-        private OpenCharacterSpecificMenu characterSpecificMenu;
+        private Action<Character> menuToOpen;
 
         private void Awake()
         {
@@ -40,25 +39,30 @@ namespace RPG2D.UI
 
                 instantiatedButtons.Add(button);
             }
-            MenuManager.Instance.FirstCharacterButton = instantiatedButtons[0];
+            GetComponent<FirstCanvasButton>().Button = instantiatedButtons[0];
         }
 
-        public void SetupButtonFunctionality(string characterMenu)
+        private void AssignMenuToOpen(string characterMenu)
         {
             switch (characterMenu)
             {
                 case "status":
-                    characterSpecificMenu = MenuManager.Instance.OpenStatusMenu;
+                    menuToOpen = MenuManager.Instance.OpenStatusMenu;
                     break;
 
                 case "equip":
-                    characterSpecificMenu = MenuManager.Instance.OpenEquipMenu;
+                    menuToOpen = MenuManager.Instance.OpenEquipMenu;
                     break;
 
                 case "magic":
-                    characterSpecificMenu = MenuManager.Instance.OpenMagicMenu;
+                    menuToOpen = MenuManager.Instance.OpenMagicMenu;
                     break;
             }
+        }
+
+        public void SetupButtonFunctionality(string characterMenu)
+        {
+            AssignMenuToOpen(characterMenu);
 
             for (int i = 0; i < instantiatedButtons.Count; i++)
             {
@@ -67,7 +71,7 @@ namespace RPG2D.UI
                 Character character = characters[i];
 
                 instantiatedButtons[i].GetComponentInChildren<TMP_Text>().text = character.CharacterName;
-                instantiatedButtons[i].onClick.AddListener(() => characterSpecificMenu(character));
+                instantiatedButtons[i].onClick.AddListener(() => menuToOpen(character));
             }
         }
     }

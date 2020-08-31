@@ -1,36 +1,14 @@
-﻿using UnityEngine;
-
-namespace RPG2D.UI
+﻿namespace RPG2D.UI
 {
-    public class UIUpdateManager : MonoBehaviour
+    public static class UIUpdate
     {
-        public static UIUpdateManager Instance { get; private set; }
-
-        private void Awake()
-        {
-            ImplementSingleton();
-        }
-
-        private void ImplementSingleton()
-        {
-            if (Instance == null)
-            {
-                Instance = this;
-                DontDestroyOnLoad(gameObject);
-            }
-            else
-            {
-                Destroy(gameObject);
-            }
-        }
-
-        public void UpdateInfoDisplayUI(Character character, CharacterInfoDisplayUI infoDisplayUI)
+        public static void UpdateInfoDisplayUI(Character character, CharacterInfoDisplayUI infoDisplayUI)
         {
             infoDisplayUI.characterName.text = character.CharacterName;
             infoDisplayUI.characterPortrait.sprite = character.CharacterPortrait;
         }
 
-        public void UpdateStatusDisplayUI(Character character, CharacterStatusDisplayUI statusDisplayUI)
+        public static void UpdateStatusDisplayUI(Character character, CharacterStatusDisplayUI statusDisplayUI)
         {
             statusDisplayUI.characterJob.text = character.Job.ToString();
             statusDisplayUI.level.text = character.Level.ToString();
@@ -44,7 +22,7 @@ namespace RPG2D.UI
             statusDisplayUI.luck.text = character.Stats.Luck.ToString();
         }
 
-        public void UpdateEquipDisplayUI(CharacterEquips characterEquips, CharacterEquipDisplayUI equipDisplayUI)
+        public static void UpdateEquipDisplayUI(CharacterEquips characterEquips, CharacterEquipDisplayUI equipDisplayUI)
         {
             equipDisplayUI.weapon.text = characterEquips.Weapon ? characterEquips.Weapon.ItemName : "Empty";
             equipDisplayUI.armor.text = characterEquips.Armor ? characterEquips.Armor.ItemName : "Empty";
