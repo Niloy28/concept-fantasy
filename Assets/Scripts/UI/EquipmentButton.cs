@@ -1,18 +1,14 @@
-﻿using RPG2D.Inventory;
-using RPG2D.UI;
-using UnityEngine;
+﻿using UnityEngine;
 
-public class EquipmentButton : MonoBehaviour
+namespace RPG2D.UI
 {
-    [SerializeField] private InventoryObject inventoryObject;
-    //[SerializeField] private InventoryDisplayUI inventoryDisplayUI;
-
-    public void OpenEquipmentMenu()
+    public class EquipmentButton : MonoBehaviour
     {
-        var inventoryDisplayUI = UIManager.Instance.equipmentSelectionMenu.transform.GetComponentInChildren<InventoryDisplayUI>();
+        [SerializeField] private CharacterEquipmentType characterEquipmentType;
 
-        inventoryDisplayUI.InventoryObject = inventoryObject;
-        inventoryDisplayUI.DisplayInventory();
-        MenuManager.Instance.OpenEquipmentSelectionMenu();
+        public void SetupEquipmentButton()
+        {
+            MenuManager.Instance.OpenEquipmentSelectionMenu(characterEquipmentType);
+        }
     }
 }

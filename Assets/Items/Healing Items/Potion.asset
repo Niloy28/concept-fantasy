@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb46c79d44cf0704193d4759c0ccb37c, type: 3}
   m_Name: Potion
   m_EditorClassIdentifier: 
-  itemName: Potion
-  sprite: {fileID: 0}
+  itemName: Potion old
   buyingPrice: 200
   isConsumable: 1
+  description: 
   healAmount: 50

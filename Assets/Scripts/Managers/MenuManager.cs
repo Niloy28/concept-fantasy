@@ -15,16 +15,9 @@ namespace RPG2D.UI
         private Stack<Canvas> menuStack;
         private Stack<Button> selectedButtons;
 
-        private List<Canvas> debugMenus;
-        private List<Button> debugButtons;
-
-        private void Update()
-        {
-            debugMenus = new List<Canvas>(menuStack);
-            debugButtons = new List<Button>(selectedButtons);
-        }
-
         public static MenuManager Instance { get; private set; }
+
+        public SerializableDictionary<MenuType, Canvas> Menus => menus;
 
         private void Awake()
         {
@@ -74,7 +67,7 @@ namespace RPG2D.UI
                 InputManager.Instance.DisablePlayerMovement();
             }
 
-            var buttonRef = menu.GetComponent<FirstCanvasButton>();
+            var buttonRef = menu.GetComponent<FirstSelectedButton>();
             if (buttonRef != null)
             {
                 Button button = buttonRef.Button;
@@ -109,43 +102,37 @@ namespace RPG2D.UI
             OpenMenu(MenuType.CharacterSelectorMenu);
         }
 
-        public void OpenEquipMenu(Character character)
+        public void OpenEquipBaseMenu(Character character)
         {
-            Canvas equipMenu = menus[MenuType.EquipMenu];
-
-            CharacterInfoDisplayUI infoDisplayUI = equipMenu.GetComponent<CharacterInfoDisplayUI>();
-            CharacterEquipDisplayUI equipDisplayUI = equipMenu.GetComponent<CharacterEquipDisplayUI>();
-
-            UIUpdate.UpdateInfoDisplayUI(character, infoDisplayUI);
-            UIUpdate.UpdateEquipDisplayUI(character.CharacterEquips, equipDisplayUI);
-
             UIManager.Instance.CurrentCharacter = character;
-            OpenMenu(MenuType.EquipMenu);
+
+            OpenMenu(MenuType.EquipBaseMenu);
+            UIEvent.FireInfoChangedEvent();
+            UIEvent.FireStatsChangedEvent();
+            UIEvent.FireEquipChangedEvent();
         }
 
-        public void OpenEquipmentSelectionMenu()
+        public void OpenEquipmentSelectionMenu(CharacterEquipmentType characterEquipmentType)
         {
+            EquipmentUI equipmentUI = Menus[MenuType.EquipmentSelectionMenu].GetComponentInChildren<EquipmentUI>();
+
+            equipmentUI.SetupEquipUI(characterEquipmentType);
             OpenMenu(MenuType.EquipmentSelectionMenu);
         }
 
         public void OpenStatusMenu(Character character)
         {
-            Canvas statusMenu = menus[MenuType.StatusMenu];
-
-            CharacterInfoDisplayUI infoDisplayUI = statusMenu.GetComponent<CharacterInfoDisplayUI>();
-            CharacterStatusDisplayUI statusDisplayUI = statusMenu.GetComponent<CharacterStatusDisplayUI>();
-            CharacterEquipDisplayUI equipDisplayUI = statusMenu.GetComponent<CharacterEquipDisplayUI>();
-
-            UIUpdate.UpdateInfoDisplayUI(character, infoDisplayUI);
-            UIUpdate.UpdateStatusDisplayUI(character, statusDisplayUI);
-            UIUpdate.UpdateEquipDisplayUI(character.CharacterEquips, equipDisplayUI);
+            UIManager.Instance.CurrentCharacter = character;
 
             OpenMenu(MenuType.StatusMenu);
+            UIEvent.FireInfoChangedEvent();
+            UIEvent.FireStatsChangedEvent();
+            UIEvent.FireAuxiliaryStatsChangedEvent();
+            UIEvent.FireEquipChangedEvent();
         }
 
         public void OpenMagicMenu(Character character)
         {
-            
         }
 
         public void OpenPauseMenu()

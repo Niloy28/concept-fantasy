@@ -39,7 +39,7 @@ namespace RPG2D.UI
 
                 instantiatedButtons.Add(button);
             }
-            GetComponent<FirstCanvasButton>().Button = instantiatedButtons[0];
+            GetComponent<FirstSelectedButton>().Button = instantiatedButtons[0];
         }
 
         private void AssignMenuToOpen(string characterMenu)
@@ -51,7 +51,7 @@ namespace RPG2D.UI
                     break;
 
                 case "equip":
-                    menuToOpen = MenuManager.Instance.OpenEquipMenu;
+                    menuToOpen = MenuManager.Instance.OpenEquipBaseMenu;
                     break;
 
                 case "magic":

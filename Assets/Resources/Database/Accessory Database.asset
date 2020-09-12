@@ -12,14 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93dcfb5af2e1654449ecea1e2f5a675b, type: 3}
   m_Name: Accessory Database
   m_EditorClassIdentifier: 
-  serializationData:
-    SerializedFormat: 2
-    SerializedBytes: 
-    ReferencedUnityObjects: []
-    SerializedBytesString: 
-    Prefab: {fileID: 0}
-    PrefabModificationsReferencedUnityObjects: []
-    PrefabModifications: []
-    SerializationNodes: []
   items:
-  - {fileID: 11400000, guid: 9d8db2c90c8fd6d4d96c96422714237a, type: 2}
+  - {fileID: 11400000, guid: 41b5901945779f247804c9a012839679, type: 2}

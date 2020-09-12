@@ -14,6 +14,8 @@ namespace RPG2D.Inventory
         public ItemObject Item => item;
         public int Amount => amount;
 
+        public InventorySlot(ItemObject item, int amount) : this(0, item, amount) { }
+
         public InventorySlot(int id, ItemObject item, int amount)
         {
             this.id = id;
@@ -24,6 +26,11 @@ namespace RPG2D.Inventory
         public void AddAmount(int amountAdded)
         {
             amount += amountAdded;
+        }
+
+        public void RemoveAmount(int amountRemoved)
+        {
+            amount -= amountRemoved;
         }
 
         public int CompareTo(InventorySlot obj)

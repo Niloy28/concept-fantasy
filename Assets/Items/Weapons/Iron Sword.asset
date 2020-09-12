@@ -9,16 +9,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 25d977d54df63e047ace37ab21fdfa16, type: 3}
+  m_Script: {fileID: 11500000, guid: ffe6c16d43db0b84c8f216b73a7ede12, type: 3}
   m_Name: Iron Sword
   m_EditorClassIdentifier: 
-  itemName: Iron Sword
-  sprite: {fileID: 0}
+  itemName: Bronze Sword
   buyingPrice: 500
   isConsumable: 0
+  description: 
   equipmentType: 0
   equipmentStats:
     hp: 0
+    mp: 0
     attack: 15
     defense: 0
     magic: 0

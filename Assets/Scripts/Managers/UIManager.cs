@@ -1,30 +1,28 @@
-﻿using RPG2D.UI;
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
-public class UIManager : MonoBehaviour
+namespace RPG2D.UI
 {
-    [SerializeField] public Canvas equipmentSelectionMenu;
-
-    public Character CurrentCharacter { get; set; }
-
-    public static UIManager Instance { get; private set; }
-
-    private void Awake()
+    public class UIManager : MonoBehaviour
     {
-        ImplementSingleton();
-    }
+        public Character CurrentCharacter { get; set; }
 
-    private void ImplementSingleton()
-    {
-        if (Instance == null)
+        public static UIManager Instance { get; private set; }
+
+        private void Awake()
         {
-            Instance = this;
+            ImplementSingleton();
         }
-        else
+
+        private void ImplementSingleton()
         {
-            Destroy(gameObject);
+            if (Instance == null)
+            {
+                Instance = this;
+            }
+            else
+            {
+                Destroy(gameObject);
+            }
         }
     }
 }

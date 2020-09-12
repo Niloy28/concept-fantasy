@@ -4,13 +4,12 @@ namespace RPG2D.Inventory
 {
     public class PlayerInventoryManager : MonoBehaviour
     {
-        [SerializeField] private InventoryObject weaponInventory;
-        [SerializeField] private InventoryObject armorInventory;
-        [SerializeField] private InventoryObject accessoryInventory;
-        [SerializeField] private InventoryObject healingItemInventory;
+        [SerializeField] private SerializableDictionary<ItemType, InventoryObject> inventories;
 
         public static PlayerInventoryManager Instance { get; private set; }
 
+        public SerializableDictionary<ItemType, InventoryObject> Inventories => inventories;
+        
         private void Awake()
         {
             ImplementSingleton();
@@ -35,7 +34,7 @@ namespace RPG2D.Inventory
             {
                 SaveInventory();
             }
-            else if (UnityEngine.Input.GetKeyDown(KeyCode.L))
+            if (UnityEngine.Input.GetKeyDown(KeyCode.L))
             {
                 LoadInventory();
             }
@@ -43,18 +42,36 @@ namespace RPG2D.Inventory
 
         public void SaveInventory()
         {
-            weaponInventory.Save();
-            armorInventory.Save();
-            accessoryInventory.Save();
-            healingItemInventory.Save();
+            foreach (var inventory in Inventories.Values)
+            {
+                inventory.Save();
+            }
         }
 
         public void LoadInventory()
         {
-            weaponInventory.Load();
-            armorInventory.Load();
-            accessoryInventory.Load();
-            healingItemInventory.Load();
+            foreach (var inventory in Inventories.Values)
+            {
+                inventory.Load();
+            }
+        }
+
+        public InventoryObject MapCharacterEquipmentTypeToInventory(CharacterEquipmentType characterEquipmentType)
+        {
+            switch (characterEquipmentType)
+            {
+                case CharacterEquipmentType.Weapon:
+                    return Inventories[ItemType.Weapon];
+
+                case CharacterEquipmentType.Armor:
+                    return Inventories[ItemType.Armor];
+
+                case CharacterEquipmentType.Accessory1:
+                case CharacterEquipmentType.Accessory2:
+                    return Inventories[ItemType.Accessory];
+            }
+
+            return null;
         }
     }
 }

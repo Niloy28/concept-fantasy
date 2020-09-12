@@ -12,4 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc248ccd701e3f2409a158c1fbac0edf, type: 3}
   m_Name: Armor Inventory
   m_EditorClassIdentifier: 
-  container: []
+  container:
+  - id: 0
+    item: {fileID: 11400000, guid: da4b8525774d2f046a0c6bad0c235ede, type: 2}
+    amount: 2
+  - id: 1
+    item: {fileID: 11400000, guid: d8d166b0148c8f547bf660685da18e87, type: 2}
+    amount: 1
+  - id: 2
+    item: {fileID: 11400000, guid: 958c4513ca512c146b7c32c94a0fe5f1, type: 2}
+    amount: 2

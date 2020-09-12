@@ -9,16 +9,16 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b92fc89d60c96bf4a8b5595b4a66e098, type: 3}
+  m_Script: {fileID: 11500000, guid: ffe6c16d43db0b84c8f216b73a7ede12, type: 3}
   m_Name: Ribbon
   m_EditorClassIdentifier: 
-  itemName: 
-  prefab: {fileID: 0}
-  buyingPrice: 10000
+  itemName: Ribbon
+  buyingPrice: 5000
   isConsumable: 0
-  equipmentType: 2
+  description: 
   equipmentStats:
     hp: 30
+    mp: 30
     attack: 20
     defense: 20
     magic: 20

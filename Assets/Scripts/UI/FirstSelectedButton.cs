@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 namespace RPG2D.UI
 {
-    public class FirstCanvasButton : MonoBehaviour
+    public class FirstSelectedButton : MonoBehaviour
     {
         [SerializeField] private Button button;
 

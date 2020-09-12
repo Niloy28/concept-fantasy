@@ -19,6 +19,10 @@
         public int Speed => speed;
         public int Luck => luck;
 
+        public Stats() : this(0, 0, 0, 0, 0, 0, 0) { }
+
+        public Stats(Stats other) : this(other.HP, other.MP, other.Attack, other.Defense, other.Magic, other.Speed, other.Luck) { }
+
         public Stats(int hp, int mp, int attack, int defense, int magic, int speed, int luck)
         {
             this.hp = hp;

@@ -1,32 +1,30 @@
 ﻿using RPG2D;
+using RPG2D.Item;
 using UnityEngine;
+using OdinSerializer;
+using System.Collections.Generic;
 
-public class Character : MonoBehaviour
+public class Character : SerializedMonoBehaviour
 {
     [SerializeField] private Sprite characterPortrait;
     [SerializeField] private JobType job;
-    [SerializeField] private Stats stats;
-
+    
     private int currentHP;
     private int currentMP;
 
-    public int CurrentHP
-    {
+    public int CurrentHP {
         get => currentHP;
-        set
-        {
+        set {
             currentHP = value;
-            if (CurrentHP > Stats.HP) currentHP = Stats.HP;
+            currentHP = Mathf.Clamp(currentHP, 0, Stats.HP);
         }
     }
 
-    public int CurrentMP
-    {
+    public int CurrentMP {
         get => currentMP;
-        set
-        {
+        set {
             currentMP = value;
-            if (CurrentMP > Stats.MP) currentMP = Stats.MP;
+            currentMP = Mathf.Clamp(currentMP, 0, Stats.MP);
         }
     }
 
@@ -34,8 +32,20 @@ public class Character : MonoBehaviour
     public Sprite CharacterPortrait => characterPortrait;
     public JobType Job => job;
     public int Level { get; set; }
-    public Stats Stats => stats;
+    public Stats Stats { get; set; } = new Stats();
     public int EXP { get; set; }
     public int EXPForNextLevel { get; set; }
-    public CharacterEquips CharacterEquips { get; set; } = new CharacterEquips();
+    public Dictionary<CharacterEquipmentType, EquipmentObject> Equips { get; set; } = new Dictionary<CharacterEquipmentType, EquipmentObject>();
+
+    public void UpdateCharacterStats(EquipmentObject equipment, bool increaseStat = true)
+    {
+        if (increaseStat)
+        {
+            Stats += equipment.EquipmentStats;
+        }
+        else
+        {
+            Stats -= equipment.EquipmentStats;
+        }
+    }
 }

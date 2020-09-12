@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Weapon Database
   m_EditorClassIdentifier: 
   items:
-  - {fileID: 11400000, guid: ea622e3631131cf4ca3e8fde344e8bd6, type: 2}
-  - {fileID: 11400000, guid: 520c18dac0cb33240a6d5cfded349975, type: 2}
-  - {fileID: 11400000, guid: 65cd73f35f3db664db98a461992e1149, type: 2}
-  - {fileID: 11400000, guid: 5bb248ab54e515441b8b147ec765692c, type: 2}
-  - {fileID: 11400000, guid: 76bab4f3f84380447b5b23d6adc14575, type: 2}
+  - {fileID: 11400000, guid: 93133fcb92ab43c4abaca9c6c4beb696, type: 2}
+  - {fileID: 11400000, guid: c92c9066e07be3c43832b39d723c381c, type: 2}
+  - {fileID: 11400000, guid: f80aafd5534f787439c9f64f001b4441, type: 2}
+  - {fileID: 11400000, guid: b6249a07d1860a845a4469772109512a, type: 2}
+  - {fileID: 11400000, guid: 1cbad94d5585e024eaa367ac1cd9653d, type: 2}

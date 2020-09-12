@@ -9,7 +9,7 @@ public enum MenuType : int
     CharacterSelectorMenu,
     ItemMenu,
     MagicMenu,
-    EquipMenu,
+    EquipBaseMenu,
     EquipmentSelectionMenu,
     StatusMenu,
 }

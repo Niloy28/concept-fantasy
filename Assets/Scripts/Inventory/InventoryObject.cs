@@ -42,6 +42,17 @@ namespace RPG2D.Inventory
             container.Add(new InventorySlot(database.GetID[item], item, amount));
         }
 
+        public void RemoveItem(ItemObject item, int amount)
+        {
+            foreach (InventorySlot slot in container)
+            {
+                if (slot.item == item)
+                {
+                    slot.RemoveAmount(amount);
+                }
+            }
+        }
+
         public void Save()
         {
             string inventoryData = JsonUtility.ToJson(this, prettyPrint: true);
