@@ -5,6 +5,7 @@ namespace RPG2D.UI
     public class UIManager : MonoBehaviour
     {
         public Character CurrentCharacter { get; set; }
+        public CharacterEquipmentType CurrentCharacterEquipmentType { get; set; }
 
         public static UIManager Instance { get; private set; }
 

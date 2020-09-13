@@ -35,7 +35,7 @@ public class Character : SerializedMonoBehaviour
     public Stats Stats { get; set; } = new Stats();
     public int EXP { get; set; }
     public int EXPForNextLevel { get; set; }
-    public Dictionary<CharacterEquipmentType, EquipmentObject> Equips { get; set; } = new Dictionary<CharacterEquipmentType, EquipmentObject>();
+    public SerializableDictionary<CharacterEquipmentType, EquipmentObject> Equips { get; set; } = new SerializableDictionary<CharacterEquipmentType, EquipmentObject>();
 
     public void UpdateCharacterStats(EquipmentObject equipment, bool increaseStat = true)
     {

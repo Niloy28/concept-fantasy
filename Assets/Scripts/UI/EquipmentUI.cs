@@ -58,6 +58,7 @@ namespace RPG2D.UI
             foreach (Button equipButton in equipButtons)
             {
                 int index = equipButtons.IndexOf(equipButton);
+                equipButton.GetComponent<EquipmentHolder>().EquipmentObject = equipments[index];
                 equipButton.onClick.AddListener(() => Equip(characterEquipmentType, equipments[index]));
             }
         }
@@ -83,6 +84,17 @@ namespace RPG2D.UI
 
             if (!currentCharacterEquips.ContainsKey(characterEquipmentType) || currentCharacterEquips[characterEquipmentType] != equipment)
             {
+                if (currentCharacterEquips.ContainsKey(characterEquipmentType))
+                {
+                    EquipmentObject oldEquip = currentCharacterEquips[characterEquipmentType];
+
+                    currentCharacterEquips[characterEquipmentType] = null;
+                    if (oldEquip != null)
+                    {
+                        currentCharacter.UpdateCharacterStats(oldEquip, increaseStat: false);
+                        inventoryObject.AddItem(oldEquip, 1);
+                    }
+                }
                 currentCharacterEquips[characterEquipmentType] = equipment;
 
                 inventoryObject.RemoveItem(equipment, 1);
@@ -98,7 +110,7 @@ namespace RPG2D.UI
             Character currentCharacter = UIManager.Instance.CurrentCharacter;
             var currentCharacterEquips = currentCharacter.Equips;
 
-            if (currentCharacterEquips.ContainsKey(characterEquipmentType))
+            if (currentCharacterEquips.ContainsKey(characterEquipmentType) && currentCharacterEquips[characterEquipmentType] != null)
             {
                 EquipmentObject oldEquip = currentCharacterEquips[characterEquipmentType];
 
@@ -106,7 +118,6 @@ namespace RPG2D.UI
                 currentCharacter.UpdateCharacterStats(oldEquip, increaseStat: false);
 
                 inventoryObject.AddItem(oldEquip, 1);
-
                 UIEvent.FireStatsChangedEvent();
                 UIEvent.FireEquipChangedEvent();
                 MenuManager.Instance.GoBackToPrevMenu();

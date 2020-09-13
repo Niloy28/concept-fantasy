@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace RPG2D.UI
 {
-    public class CharacterAuxiliaryStatsDisplay : MonoBehaviour
+    public class CharacterAuxiliaryStatsDisplayUI : MonoBehaviour
     {
         public TMP_Text characterJob;
         public TMP_Text level;

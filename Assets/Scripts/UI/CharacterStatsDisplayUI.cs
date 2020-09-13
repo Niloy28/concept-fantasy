@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace RPG2D.UI
 {
-    public class CharacterStatsDisplay : MonoBehaviour
+    public class CharacterStatsDisplayUI : MonoBehaviour
     {
         public TMP_Text hp;
         public TMP_Text mp;

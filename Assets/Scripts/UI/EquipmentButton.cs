@@ -8,6 +8,7 @@ namespace RPG2D.UI
 
         public void SetupEquipmentButton()
         {
+            UIManager.Instance.CurrentCharacterEquipmentType = characterEquipmentType;
             MenuManager.Instance.OpenEquipmentSelectionMenu(characterEquipmentType);
         }
     }
