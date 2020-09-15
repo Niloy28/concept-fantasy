@@ -12,13 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc248ccd701e3f2409a158c1fbac0edf, type: 3}
   m_Name: Weapon Inventory
   m_EditorClassIdentifier: 
-  container:
-  - id: 0
-    item: {fileID: 11400000, guid: 93133fcb92ab43c4abaca9c6c4beb696, type: 2}
-    amount: 2
-  - id: 1
-    item: {fileID: 11400000, guid: c92c9066e07be3c43832b39d723c381c, type: 2}
-    amount: 1
-  - id: 3
-    item: {fileID: 11400000, guid: b6249a07d1860a845a4469772109512a, type: 2}
-    amount: 0
+  container: []

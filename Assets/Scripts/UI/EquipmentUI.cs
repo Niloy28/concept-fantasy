@@ -37,7 +37,7 @@ namespace RPG2D.UI
             }
 
             GridLayoutGroup gridLayoutGroup = GetComponent<GridLayoutGroup>();
-            contentField.sizeDelta = new Vector2(0, inventorySlots.Count * gridLayoutGroup.cellSize.y / 2);
+            contentField.sizeDelta = new Vector2(0, ((inventorySlots.Count / 2) + 1) * gridLayoutGroup.cellSize.y);
         }
 
         public void SetupEquipUI(CharacterEquipmentType characterEquipmentType)

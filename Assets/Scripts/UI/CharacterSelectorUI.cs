@@ -17,12 +17,6 @@ namespace RPG2D.UI
 
         private Action<Character> menuToOpen;
 
-        private void Awake()
-        {
-            InstantiateAllButtons();
-            gameObject.SetActive(false);
-        }
-
         private void UpdatePartyCharacterList()
         {
             characters = playerParty.GetComponentsInChildren<Character>();
@@ -62,6 +56,8 @@ namespace RPG2D.UI
 
         public void SetupButtonFunctionality(string characterMenu)
         {
+            DestroyOldButtons();
+            InstantiateAllButtons();
             AssignMenuToOpen(characterMenu);
 
             for (int i = 0; i < instantiatedButtons.Count; i++)
@@ -72,6 +68,17 @@ namespace RPG2D.UI
 
                 instantiatedButtons[i].GetComponentInChildren<TMP_Text>().text = character.CharacterName;
                 instantiatedButtons[i].onClick.AddListener(() => menuToOpen(character));
+            }
+        }
+
+        private void DestroyOldButtons()
+        {
+            if (instantiatedButtons != null)
+            {
+                foreach (var button in instantiatedButtons)
+                {
+                    Destroy(button.gameObject);
+                }
             }
         }
     }
