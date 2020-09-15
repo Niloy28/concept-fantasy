@@ -1,59 +1,25 @@
 ﻿using RPG2D.Inventory;
 using RPG2D.Item;
 using System.Collections.Generic;
+using System.Runtime.Remoting.Messaging;
 using TMPro;
-using UnityEngine;
 using UnityEngine.UI;
 
 namespace RPG2D.UI
 {
-    public class EquipmentUI : MonoBehaviour
+    public class EquipmentUI : InventoryUI
     {
-        [SerializeField] private GameObject buttonPrefab;
-        [SerializeField] private RectTransform contentField;
-
-        private InventoryObject inventoryObject;
-
-        private void DisplayInventory(out List<Button> equipButtons, out List<EquipmentObject> equipments)
-        {
-            equipButtons = new List<Button>();
-            equipments = new List<EquipmentObject>();
-
-            List<InventorySlot> inventorySlots = new List<InventorySlot>(inventoryObject.Container);
-
-            foreach (var inventorySlot in inventorySlots)
-            {
-                EquipmentObject equipment = inventorySlot.Item as EquipmentObject;
-                int amount = inventorySlot.Amount;
-
-                if (amount != 0)
-                {
-                    GameObject newButton = Instantiate(buttonPrefab, contentField);
-                    newButton.GetComponentInChildren<TMP_Text>().text = equipment.ItemName + "   " + amount;
-
-                    equipButtons.Add(newButton.GetComponent<Button>());
-                    equipments.Add(equipment);
-                }
-            }
-
-            GridLayoutGroup gridLayoutGroup = GetComponent<GridLayoutGroup>();
-            contentField.sizeDelta = new Vector2(0, ((inventorySlots.Count / 2) + 1) * gridLayoutGroup.cellSize.y);
-        }
-
         public void SetupEquipUI(CharacterEquipmentType characterEquipmentType)
         {
-            // destroy old buttons
-            foreach (Transform child in contentField)
-            {
-                Destroy(child.gameObject);
-            }
-
             inventoryObject = PlayerInventoryManager.Instance.MapCharacterEquipmentTypeToInventory(characterEquipmentType);
 
             // add an unequipping button
             AddUnequipButton(characterEquipmentType);
 
-            DisplayInventory(out List<Button> equipButtons, out List<EquipmentObject> equipments);
+            DisplayInventory(out List<Button> equipButtons, out List<ItemObject> items);
+
+            // convert items into equipments
+            List<EquipmentObject> equipments = items.ConvertAll(item => item as EquipmentObject);
 
             foreach (Button equipButton in equipButtons)
             {
