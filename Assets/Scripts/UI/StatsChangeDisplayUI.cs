@@ -1,4 +1,5 @@
-﻿using TMPro;
+﻿using RPG2D.Item;
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -33,10 +34,11 @@ namespace RPG2D.UI
                 }
             }
 
-            EquipmentHolder equipmentHolder = EventSystem.current.currentSelectedGameObject.GetComponent<EquipmentHolder>();
-            if (equipmentHolder.EquipmentObject != null)
+            ItemHolder itemHolder = EventSystem.current.currentSelectedGameObject.GetComponent<ItemHolder>();
+            if (itemHolder != null && itemHolder.ItemObject != null)
             {
-                newEquipmentStats = equipmentHolder.EquipmentObject.EquipmentStats;
+                EquipmentObject equipment = itemHolder.ItemObject as EquipmentObject;
+                newEquipmentStats = equipment.EquipmentStats;
             }
 
             Stats statsChange = newEquipmentStats - currentEquipmentStats;

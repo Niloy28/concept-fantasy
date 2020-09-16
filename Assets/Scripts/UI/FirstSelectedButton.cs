@@ -7,11 +7,9 @@ namespace RPG2D.UI
     {
         [SerializeField] private Button button;
 
-        public Button Button
-        {
+        public Button Button {
             get => button;
             set => button = value;
         }
-
     }
 }

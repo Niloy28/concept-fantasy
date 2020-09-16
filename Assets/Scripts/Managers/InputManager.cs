@@ -10,7 +10,6 @@ namespace RPG2D.Input
         public static InputManager Instance { get; private set; }
 
         public Vector2 MoveData { get; private set; }
-        public PlayerInputs PlayerInputs => playerInputs;
 
         private void Awake()
         {

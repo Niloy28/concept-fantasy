@@ -7,14 +7,14 @@ namespace RPG2D.Item
     {
         [SerializeField] protected string itemName;
         [SerializeField] protected int buyingPrice;
-        [SerializeField] protected bool isConsumable;
-        [TextArea(10, 10)]
+
+        [TextArea(3, 10)]
         [SerializeField] protected string description;
 
         public string ItemName => itemName;
         public int BuyingPrice => buyingPrice;
         public int SellingPrice => buyingPrice / 3;
-        public bool IsConsumable => isConsumable;
+        public string Description => description;
 
         public int CompareTo(ItemObject obj)
         {

@@ -1,7 +1,6 @@
 ﻿using RPG2D.Inventory;
 using RPG2D.Item;
 using System.Collections.Generic;
-using System.Runtime.Remoting.Messaging;
 using TMPro;
 using UnityEngine.UI;
 
@@ -24,7 +23,7 @@ namespace RPG2D.UI
             foreach (Button equipButton in equipButtons)
             {
                 int index = equipButtons.IndexOf(equipButton);
-                equipButton.GetComponent<EquipmentHolder>().EquipmentObject = equipments[index];
+                equipButton.GetComponent<ItemHolder>().ItemObject = equipments[index];
                 equipButton.onClick.AddListener(() => Equip(characterEquipmentType, equipments[index]));
             }
         }

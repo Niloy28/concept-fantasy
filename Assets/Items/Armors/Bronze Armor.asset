@@ -14,8 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemName: Bronze Armor
   buyingPrice: 800
-  isConsumable: 0
-  description: 
+  description: A bronze armor.
   equipmentStats:
     hp: 0
     mp: 0

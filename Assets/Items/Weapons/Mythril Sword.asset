@@ -12,11 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ffe6c16d43db0b84c8f216b73a7ede12, type: 3}
   m_Name: Mythril Sword
   m_EditorClassIdentifier: 
-  itemName: Gold Sword 1
+  itemName: Mythril Sword
   buyingPrice: 5000
-  isConsumable: 0
-  description: 
-  equipmentType: 0
+  description: A mystical sword made of mythril.
   equipmentStats:
     hp: 0
     mp: 0

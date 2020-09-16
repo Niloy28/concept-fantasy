@@ -1,14 +1,13 @@
-﻿using RPG2D;
+﻿using OdinSerializer;
+using RPG2D;
 using RPG2D.Item;
 using UnityEngine;
-using OdinSerializer;
-using System.Collections.Generic;
 
 public class Character : SerializedMonoBehaviour
 {
     [SerializeField] private Sprite characterPortrait;
     [SerializeField] private JobType job;
-    
+
     private int currentHP;
     private int currentMP;
 

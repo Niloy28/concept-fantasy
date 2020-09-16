@@ -9,7 +9,7 @@ namespace RPG2D.Inventory
         public static PlayerInventoryManager Instance { get; private set; }
 
         public SerializableDictionary<ItemType, InventoryObject> Inventories => inventories;
-        
+
         private void Awake()
         {
             ImplementSingleton();

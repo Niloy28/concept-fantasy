@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb46c79d44cf0704193d4759c0ccb37c, type: 3}
   m_Name: X-Potion
   m_EditorClassIdentifier: 
-  itemName: X-Potion old
+  itemName: X-Potion
   buyingPrice: 1000
-  isConsumable: 1
-  description: 
+  description: Restores 500 HP.
   healAmount: 500

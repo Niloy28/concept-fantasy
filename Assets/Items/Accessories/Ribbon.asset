@@ -14,8 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemName: Ribbon
   buyingPrice: 5000
-  isConsumable: 0
-  description: 
+  description: A simple ribbon.
   equipmentStats:
     hp: 30
     mp: 30
