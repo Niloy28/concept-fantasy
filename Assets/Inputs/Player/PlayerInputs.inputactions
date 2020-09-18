@@ -333,17 +333,9 @@
                     "interactions": ""
                 },
                 {
-                    "name": "OpenInGameMenu",
+                    "name": "Interact",
                     "type": "Button",
-                    "id": "4534fc8a-b2c6-40f8-99aa-cbca89e2f21f",
-                    "expectedControlType": "Button",
-                    "processors": "",
-                    "interactions": ""
-                },
-                {
-                    "name": "OpenPauseMenu",
-                    "type": "Button",
-                    "id": "56890ef2-e5a2-42c0-96a5-2d833536c370",
+                    "id": "d80c490e-c7ce-459f-828f-0d722d28e78e",
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": ""
@@ -473,23 +465,23 @@
                 },
                 {
                     "name": "",
-                    "id": "dba2bcc2-2ea8-4b1f-aa47-088efcfd0baa",
-                    "path": "<Keyboard>/space",
+                    "id": "ed1a4472-8fe4-45c3-9146-6d844b44bf4b",
+                    "path": "<Gamepad>/buttonEast",
                     "interactions": "",
                     "processors": "",
-                    "groups": "K&M",
-                    "action": "OpenInGameMenu",
+                    "groups": "Gamepad",
+                    "action": "Interact",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "a5b73013-02cc-4ca0-a112-fbc609db17a5",
-                    "path": "<Keyboard>/enter",
+                    "id": "ed16b335-3b71-46f1-8d41-4cae56f5389c",
+                    "path": "<Keyboard>/z",
                     "interactions": "",
                     "processors": "",
                     "groups": "K&M",
-                    "action": "OpenPauseMenu",
+                    "action": "Interact",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

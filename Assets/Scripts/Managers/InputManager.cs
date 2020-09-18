@@ -1,4 +1,5 @@
 ﻿using RPG2D.UI;
+using RPG2D.NPC;
 using UnityEngine;
 
 namespace RPG2D.Input
@@ -32,6 +33,7 @@ namespace RPG2D.Input
             // Player movement
             playerInputs.Player.Movement.performed += ctx => MoveData = ctx.ReadValue<Vector2>();
             playerInputs.Player.Movement.canceled += _ => MoveData = Vector2.zero;
+            playerInputs.Player.Interact.performed += _ => NPCDialogueManager.Instance.DisplayNextSentence();
 
             // Menu handling
             playerInputs.UI.OpenInGameMenu.performed += _ => MenuManager.Instance.OpenInGameMenu();

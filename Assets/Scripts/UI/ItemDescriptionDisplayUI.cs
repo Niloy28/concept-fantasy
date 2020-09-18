@@ -17,6 +17,10 @@ namespace RPG2D.UI
             {
                 descriptionText.text = itemHolder.ItemObject.Description;
             }
+            else
+            {
+                descriptionText.text = "";
+            }
         }
     }
 }

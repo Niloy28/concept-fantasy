@@ -12,10 +12,12 @@ namespace RPG2D.NPC
         [SerializeField] private float movementSpeed = 100f;
 
         private bool isMoving;
+        private bool isMovementAllowed = true;
         private Rigidbody2D rb;
 
         public int Axis { get; set; }
         public int Direction { get; set; }
+
         public Vector2 Velocity { get; set; }
 
         private void Awake()
@@ -25,7 +27,7 @@ namespace RPG2D.NPC
 
         private void Update()
         {
-            if (!isMoving)
+            if (!isMoving && isMovementAllowed)
             {
                 StartCoroutine(MoveRandomly());
             }
@@ -54,14 +56,17 @@ namespace RPG2D.NPC
 
         private void OnCollisionEnter2D(Collision2D collision)
         {
-            if (collision.gameObject.CompareTag("Player"))
-            {
-                rb.velocity = Vector2.zero;
-            }
-            else
-            {
-                rb.velocity *= -1;
-            }
+            rb.velocity *= -1;
+        }
+
+        public void EnableMovement()
+        {
+            isMovementAllowed = true;
+        }
+
+        public void DisableMovement()
+        {
+            isMovementAllowed = false;
         }
     }
 }
