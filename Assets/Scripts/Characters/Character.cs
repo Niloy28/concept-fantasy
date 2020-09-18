@@ -1,9 +1,8 @@
-﻿using OdinSerializer;
-using RPG2D;
+﻿using RPG2D;
 using RPG2D.Item;
 using UnityEngine;
 
-public class Character : SerializedMonoBehaviour
+public class Character : MonoBehaviour
 {
     [SerializeField] private Sprite characterPortrait;
     [SerializeField] private JobType job;
@@ -46,5 +45,9 @@ public class Character : SerializedMonoBehaviour
         {
             Stats -= equipment.EquipmentStats;
         }
+    }
+
+    public void Save()
+    {
     }
 }

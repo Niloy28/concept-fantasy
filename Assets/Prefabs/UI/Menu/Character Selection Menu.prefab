@@ -28,6 +28,19 @@ MonoBehaviour:
   buttonPanel: {fileID: 4033518285652731420}
   buttonPrefab: {fileID: 8868990445146222628, guid: 2c5f275bf5c1d6b4a933e2de448b64f2,
     type: 3}
+--- !u!114 &535989760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8826928159480287864}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e3c5616e23d8194a869646a490b7826, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  button: {fileID: 0}
 --- !u!1001 &5643041833968494993
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -43,7 +56,7 @@ PrefabInstance:
     - target: {fileID: 3760383379022511081, guid: 2967698bbd401a74cab0f7278c9b739e,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3760383379022511082, guid: 2967698bbd401a74cab0f7278c9b739e,
         type: 3}
