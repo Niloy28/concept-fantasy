@@ -66,6 +66,7 @@ namespace RPG2D.NPC
 
         public void DisableMovement()
         {
+            rb.velocity = Vector2.zero;
             isMovementAllowed = false;
         }
     }

@@ -1,4 +1,5 @@
 ﻿using RPG2D.Input;
+using RPG2D.Item;
 using System;
 using System.Collections.Generic;
 using UnityEngine;
@@ -65,6 +66,7 @@ namespace RPG2D.UI
                 menuStack.Push(menu);
                 menu.gameObject.SetActive(true);
                 InputManager.Instance.DisablePlayerMovement();
+                NPCMovementManager.Instance.DisableAllNPCMovement();
             }
 
             var buttonRef = menu.GetComponent<FirstSelectedButton>();
@@ -92,13 +94,23 @@ namespace RPG2D.UI
             OpenMenu(MenuType.InGameMenu);
         }
 
-        public void OpenCharacterSelector(string menuToOpen)
+        public void OpenCharacterSelectorForItemUse(UsableItemObject usable)
         {
             Canvas characterSelectorMenu = menus[MenuType.CharacterSelectorMenu];
 
             CharacterSelectorUI characterSelectorUI = characterSelectorMenu.GetComponent<CharacterSelectorUI>();
 
-            characterSelectorUI.SetupButtonFunctionality(menuToOpen);
+            characterSelectorUI.SetupButtonForItemUse(usable);
+            OpenMenu(MenuType.CharacterSelectorMenu);
+        }
+
+        public void OpenCharacterSelectorForMenu(string menuToOpen)
+        {
+            Canvas characterSelectorMenu = menus[MenuType.CharacterSelectorMenu];
+
+            CharacterSelectorUI characterSelectorUI = characterSelectorMenu.GetComponent<CharacterSelectorUI>();
+
+            characterSelectorUI.SetupButtonForMenu(menuToOpen);
             OpenMenu(MenuType.CharacterSelectorMenu);
         }
 
@@ -129,6 +141,14 @@ namespace RPG2D.UI
             UIEvent.FireStatsChangedEvent();
             UIEvent.FireAuxiliaryStatsChangedEvent();
             UIEvent.FireEquipChangedEvent();
+        }
+
+        public void OpenItemMenu()
+        {
+            ItemUI itemUI = Menus[MenuType.ItemMenu].GetComponentInChildren<ItemUI>();
+
+            itemUI.SetupItemUI();
+            OpenMenu(MenuType.ItemMenu);
         }
 
         public void OpenMagicMenu(Character character)

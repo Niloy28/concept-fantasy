@@ -10,6 +10,9 @@ namespace RPG2D.UI
         public static event Action OnAuxiliaryStatsChanged;
         public static event Action OnEquipChanged;
 
+        // item events
+        public static event Action OnItemUsedEvent;
+
         public static void FireInfoChangedEvent()
         {
             OnInfoChanged?.Invoke();
@@ -28,6 +31,11 @@ namespace RPG2D.UI
         public static void FireEquipChangedEvent()
         {
             OnEquipChanged?.Invoke();
+        }
+
+        public static void FireItemUsedEvent()
+        {
+            OnItemUsedEvent?.Invoke();
         }
     }
 }

@@ -30,6 +30,7 @@ namespace RPG2D.UI
                 {
                     GameObject newButton = Instantiate(buttonPrefab, contentField);
                     newButton.GetComponentInChildren<TMP_Text>().text = item.ItemName + "   " + amount;
+                    newButton.GetComponent<ItemHolder>().ItemObject = item;
 
                     buttons.Add(newButton.GetComponent<Button>());
                     items.Add(item);
@@ -48,7 +49,7 @@ namespace RPG2D.UI
             }
         }
 
-        protected void OnDisable()
+        protected virtual void OnDisable()
         {
             DestroyOldButtons();
         }

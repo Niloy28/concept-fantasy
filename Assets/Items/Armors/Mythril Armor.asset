@@ -14,8 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemName: Mythril Armor
   buyingPrice: 3000
-  isConsumable: 0
-  description: 
+  description: An armor made from rare Mythril.
   equipmentStats:
     hp: 20
     mp: 0

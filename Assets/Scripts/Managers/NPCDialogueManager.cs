@@ -27,7 +27,7 @@ namespace RPG2D.NPC
             }
             else
             {
-                Destroy(gameObject);
+                Destroy(this);
             }
         }
 
@@ -52,7 +52,7 @@ namespace RPG2D.NPC
 
         public void DisplayNextSentence()
         {
-            if (sentences.Count != 0)
+            if (sentences != null && sentences.Count != 0)
             {
                 dialogueText.text = sentences.Dequeue();
             }

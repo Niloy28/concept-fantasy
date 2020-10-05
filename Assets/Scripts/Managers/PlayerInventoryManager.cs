@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using RPG2D.Item;
+using UnityEngine;
 
 namespace RPG2D.Inventory
 {

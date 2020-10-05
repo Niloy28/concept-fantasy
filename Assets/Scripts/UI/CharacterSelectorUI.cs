@@ -1,4 +1,5 @@
-﻿using System;
+﻿using RPG2D.Item;
+using System;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -54,7 +55,7 @@ namespace RPG2D.UI
             }
         }
 
-        public void SetupButtonFunctionality(string characterMenu)
+        public void SetupButtonForMenu(string characterMenu)
         {
             DestroyOldButtons();
             InstantiateAllButtons();
@@ -68,6 +69,22 @@ namespace RPG2D.UI
 
                 instantiatedButtons[i].GetComponentInChildren<TMP_Text>().text = character.CharacterName;
                 instantiatedButtons[i].onClick.AddListener(() => menuToOpen(character));
+            }
+        }
+
+        public void SetupButtonForItemUse(UsableItemObject usable)
+        {
+            DestroyOldButtons();
+            InstantiateAllButtons();
+
+            for (int i = 0; i < instantiatedButtons.Count; i++)
+            {
+                UpdatePartyCharacterList();
+
+                Character character = characters[i];
+
+                instantiatedButtons[i].GetComponentInChildren<TMP_Text>().text = character.CharacterName;
+                instantiatedButtons[i].onClick.AddListener(() => usable.Use(character));
             }
         }
 

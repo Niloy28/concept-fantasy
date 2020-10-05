@@ -1,4 +1,7 @@
-﻿public enum ItemType
+﻿namespace RPG2D.Item
 {
-    Weapon, Armor, Accessory, HealingItem
+    public enum ItemType
+    {
+        Weapon, Armor, Accessory, UsableItem
+    }
 }

@@ -23,7 +23,6 @@ namespace RPG2D.UI
             foreach (Button equipButton in equipButtons)
             {
                 int index = equipButtons.IndexOf(equipButton);
-                equipButton.GetComponent<ItemHolder>().ItemObject = equipments[index];
                 equipButton.onClick.AddListener(() => Equip(characterEquipmentType, equipments[index]));
             }
         }

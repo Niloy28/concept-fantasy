@@ -46,8 +46,4 @@ public class Character : MonoBehaviour
             Stats -= equipment.EquipmentStats;
         }
     }
-
-    public void Save()
-    {
-    }
 }
