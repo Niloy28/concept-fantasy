@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Rydia Animator (Overworld)
+  m_Controller: {fileID: 9100000, guid: 46568902ad4e7704280b8cf7833cfb05, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 653aef33d7de4f04ca33b74c50813fd8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: eebdac951fa62664c8460092f9f903ae, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 45008110e1e5a7447b4a65b8fc38f4f2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3ff907037e990b34380ce0604867dcdb, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 2cb66db70e66a064abc0174ee70f499f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5e15e775001f7c64899bfb4f3c4faad3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8f653b01b4a370945a4182e70667900c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7a98414a226478840972d7b6577071ac, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 09bfc6764b9be2140be19f0a229d8e02, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 366e7ac2ab4dbee4eaccc3d99da1f4da, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4065d30e67f279a48bc2af364342ae43, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a10bbdddc7a28ef41992effe93796211, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f6d32e9cb15fdc8418722215dc14e574, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2f760ea610d95234d922725376432027, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1eba69d4ce6b2334796b95e6bfa7ccc1, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 61930b87e6eb31a40b695e42cc50e70f, type: 2}

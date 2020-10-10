@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cecil Harvey Animator (Overworld)
+  m_Controller: {fileID: 9100000, guid: 46568902ad4e7704280b8cf7833cfb05, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 653aef33d7de4f04ca33b74c50813fd8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f791eec2923651247b46a9200e00a757, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 45008110e1e5a7447b4a65b8fc38f4f2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e784e80d4bb96cb48b3c692511cffb26, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 2cb66db70e66a064abc0174ee70f499f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 32aaf222b71fde7488d70a83176551e6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8f653b01b4a370945a4182e70667900c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 818febfe8bba86c4ab8a33ffe1887d7b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 09bfc6764b9be2140be19f0a229d8e02, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 82e5a8c9320a75d41b02bf38f224d430, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f6d32e9cb15fdc8418722215dc14e574, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1b7f81a7767452a469c2ca6f995ab98c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4065d30e67f279a48bc2af364342ae43, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c165353ae7153964d8bb9e69f1bf2272, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1eba69d4ce6b2334796b95e6bfa7ccc1, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1a04d7a8bd43a1643a89bef20dcafac5, type: 2}
