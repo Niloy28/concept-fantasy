@@ -46,19 +46,16 @@ namespace RPG2D.UI
             Character currentCharacter = UIManager.Instance.CurrentCharacter;
             var currentCharacterEquips = currentCharacter.Equips;
 
-            if (!currentCharacterEquips.ContainsKey(characterEquipmentType) || currentCharacterEquips[characterEquipmentType] != equipment)
+            if (currentCharacterEquips[characterEquipmentType] != equipment)
             {
-                if (currentCharacterEquips.ContainsKey(characterEquipmentType))
-                {
-                    EquipmentObject oldEquip = currentCharacterEquips[characterEquipmentType];
+                EquipmentObject oldEquip = currentCharacterEquips[characterEquipmentType];
 
-                    currentCharacterEquips[characterEquipmentType] = null;
-                    if (oldEquip != null)
-                    {
-                        currentCharacter.UpdateCharacterStats(oldEquip, increaseStat: false);
-                        inventoryObject.AddItem(oldEquip, 1);
-                    }
+                if (oldEquip != null)
+                {
+                    currentCharacter.UpdateCharacterStats(oldEquip, increaseStat: false);
+                    inventoryObject.AddItem(oldEquip, 1);
                 }
+                
                 currentCharacterEquips[characterEquipmentType] = equipment;
 
                 inventoryObject.RemoveItem(equipment, 1);
@@ -74,7 +71,7 @@ namespace RPG2D.UI
             Character currentCharacter = UIManager.Instance.CurrentCharacter;
             var currentCharacterEquips = currentCharacter.Equips;
 
-            if (currentCharacterEquips.ContainsKey(characterEquipmentType) && currentCharacterEquips[characterEquipmentType] != null)
+            if (currentCharacterEquips[characterEquipmentType] != null)
             {
                 EquipmentObject oldEquip = currentCharacterEquips[characterEquipmentType];
 

@@ -1,0 +1,4615 @@
+fileFormatVersion: 2
+guid: f158dd807e58d8140ba097f8b2734f59
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5937401203100980388
+    second: Regular Enemies_0
+  - first:
+      213: 8107227801769556599
+    second: Regular Enemies_1
+  - first:
+      213: 4824399444856154012
+    second: Regular Enemies_2
+  - first:
+      213: -3318747130394214890
+    second: Regular Enemies_3
+  - first:
+      213: -5755869680836176638
+    second: Regular Enemies_4
+  - first:
+      213: 4039989801435757579
+    second: Regular Enemies_5
+  - first:
+      213: 939399907247076969
+    second: Regular Enemies_6
+  - first:
+      213: -7217963944811838070
+    second: Regular Enemies_7
+  - first:
+      213: 5724893963984143783
+    second: Regular Enemies_8
+  - first:
+      213: -4067267476811127023
+    second: Regular Enemies_9
+  - first:
+      213: -1883200360855738582
+    second: Regular Enemies_10
+  - first:
+      213: 5569892012821208146
+    second: Regular Enemies_11
+  - first:
+      213: -2816995849063272203
+    second: Regular Enemies_12
+  - first:
+      213: -5181818720864464783
+    second: Regular Enemies_13
+  - first:
+      213: 8069013246021093426
+    second: Regular Enemies_14
+  - first:
+      213: 8379079451786794014
+    second: Regular Enemies_15
+  - first:
+      213: -213130106095993198
+    second: Regular Enemies_16
+  - first:
+      213: -7395935235927362344
+    second: Regular Enemies_17
+  - first:
+      213: -608361024832497005
+    second: Regular Enemies_18
+  - first:
+      213: 3196801711685680358
+    second: Regular Enemies_19
+  - first:
+      213: -8454171482241761233
+    second: Regular Enemies_20
+  - first:
+      213: -7955563934457621115
+    second: Regular Enemies_21
+  - first:
+      213: 2521374599079024381
+    second: Regular Enemies_22
+  - first:
+      213: 2771600851906573927
+    second: Regular Enemies_23
+  - first:
+      213: 6450821975770940533
+    second: Regular Enemies_24
+  - first:
+      213: 6211093881901714765
+    second: Regular Enemies_25
+  - first:
+      213: -3720620973896183367
+    second: Regular Enemies_26
+  - first:
+      213: 7612583440368173569
+    second: Regular Enemies_27
+  - first:
+      213: 8665841952809914846
+    second: Regular Enemies_28
+  - first:
+      213: 3632223203803711168
+    second: Regular Enemies_29
+  - first:
+      213: 197979127275203414
+    second: Regular Enemies_30
+  - first:
+      213: 5441912301792277355
+    second: Regular Enemies_31
+  - first:
+      213: -9110563867237852733
+    second: Regular Enemies_32
+  - first:
+      213: -622912605954563744
+    second: Regular Enemies_33
+  - first:
+      213: -7343547238143561704
+    second: Regular Enemies_34
+  - first:
+      213: -1418105699269443568
+    second: Regular Enemies_35
+  - first:
+      213: 3878578259615590229
+    second: Regular Enemies_36
+  - first:
+      213: -8364488536412205361
+    second: Regular Enemies_37
+  - first:
+      213: -1558310904125460226
+    second: Regular Enemies_38
+  - first:
+      213: 5977780352681826988
+    second: Regular Enemies_39
+  - first:
+      213: -798466401284485678
+    second: Regular Enemies_40
+  - first:
+      213: -1063591742416238464
+    second: Regular Enemies_41
+  - first:
+      213: 6265173932262991048
+    second: Regular Enemies_42
+  - first:
+      213: -1550639172712442933
+    second: Regular Enemies_43
+  - first:
+      213: 4188323279643746501
+    second: Regular Enemies_44
+  - first:
+      213: -9092305676598174290
+    second: Regular Enemies_45
+  - first:
+      213: -8624015545586689808
+    second: Regular Enemies_46
+  - first:
+      213: -6716755316176156505
+    second: Regular Enemies_47
+  - first:
+      213: 886164388456820155
+    second: Regular Enemies_48
+  - first:
+      213: -5150503804588335099
+    second: Regular Enemies_49
+  - first:
+      213: -1163392405395791670
+    second: Regular Enemies_50
+  - first:
+      213: 8791757469704687955
+    second: Regular Enemies_51
+  - first:
+      213: -4893744741349240849
+    second: Regular Enemies_52
+  - first:
+      213: -2000859815226578947
+    second: Regular Enemies_53
+  - first:
+      213: 8784253484556888503
+    second: Regular Enemies_54
+  - first:
+      213: -3811759557313681523
+    second: Regular Enemies_55
+  - first:
+      213: -3419836537673374533
+    second: Regular Enemies_56
+  - first:
+      213: -4438600973741792423
+    second: Regular Enemies_57
+  - first:
+      213: 2846891259917450433
+    second: Regular Enemies_58
+  - first:
+      213: -6366659389627477813
+    second: Regular Enemies_59
+  - first:
+      213: -5102240178031972099
+    second: Regular Enemies_60
+  - first:
+      213: 493317124086777421
+    second: Regular Enemies_61
+  - first:
+      213: 1460303330809388842
+    second: Regular Enemies_62
+  - first:
+      213: 4288320045683324685
+    second: Regular Enemies_63
+  - first:
+      213: -7382193551698853323
+    second: Regular Enemies_64
+  - first:
+      213: 529780897321526044
+    second: Regular Enemies_65
+  - first:
+      213: -2205147300269229030
+    second: Regular Enemies_66
+  - first:
+      213: 7175897425168427971
+    second: Regular Enemies_67
+  - first:
+      213: 8221231255641950808
+    second: Regular Enemies_68
+  - first:
+      213: -1449015642471344921
+    second: Regular Enemies_69
+  - first:
+      213: -5979187099502016312
+    second: Regular Enemies_70
+  - first:
+      213: -6389246219369366993
+    second: Regular Enemies_71
+  - first:
+      213: 4937006551760200474
+    second: Regular Enemies_72
+  - first:
+      213: 4447808592389973510
+    second: Regular Enemies_73
+  - first:
+      213: -6757441336699747906
+    second: Regular Enemies_74
+  - first:
+      213: 4048749948300523424
+    second: Regular Enemies_75
+  - first:
+      213: -786737095611552729
+    second: Regular Enemies_76
+  - first:
+      213: 2200785844002425299
+    second: Regular Enemies_77
+  - first:
+      213: -9071654447354688532
+    second: Regular Enemies_78
+  - first:
+      213: 5142344068217242564
+    second: Regular Enemies_79
+  - first:
+      213: 7720926319143998213
+    second: Regular Enemies_80
+  - first:
+      213: -8555533367860673275
+    second: Regular Enemies_81
+  - first:
+      213: -3706928767485021183
+    second: Regular Enemies_82
+  - first:
+      213: -7039336575339798958
+    second: Regular Enemies_83
+  - first:
+      213: 2316271846664587562
+    second: Regular Enemies_84
+  - first:
+      213: -3322817814852287349
+    second: Regular Enemies_85
+  - first:
+      213: -404714145335315275
+    second: Regular Enemies_86
+  - first:
+      213: -7674116284514202218
+    second: Regular Enemies_87
+  - first:
+      213: -7417691552093121325
+    second: Regular Enemies_88
+  - first:
+      213: -3155585553680542163
+    second: Regular Enemies_89
+  - first:
+      213: -2834428889444909533
+    second: Regular Enemies_90
+  - first:
+      213: -8731619193400439223
+    second: Regular Enemies_91
+  - first:
+      213: 3910034868200592461
+    second: Regular Enemies_92
+  - first:
+      213: 4653984666887151128
+    second: Regular Enemies_93
+  - first:
+      213: -4755900662172547966
+    second: Regular Enemies_94
+  - first:
+      213: 4794981244809651906
+    second: Regular Enemies_95
+  - first:
+      213: -384639439967110774
+    second: Regular Enemies_96
+  - first:
+      213: 974686176614089076
+    second: Regular Enemies_97
+  - first:
+      213: -1129117710537254277
+    second: Regular Enemies_98
+  - first:
+      213: 3840848082452786530
+    second: Regular Enemies_99
+  - first:
+      213: 9191420845719193324
+    second: Regular Enemies_100
+  - first:
+      213: -8262720441006099278
+    second: Regular Enemies_101
+  - first:
+      213: 3486634511669761894
+    second: Regular Enemies_102
+  - first:
+      213: 7796203072843764382
+    second: Regular Enemies_103
+  - first:
+      213: -3087831996057548495
+    second: Regular Enemies_104
+  - first:
+      213: -471271263889567685
+    second: Regular Enemies_105
+  - first:
+      213: 2517826396388437035
+    second: Regular Enemies_106
+  - first:
+      213: -3890915208965813089
+    second: Regular Enemies_107
+  - first:
+      213: 4750807848911399320
+    second: Regular Enemies_108
+  - first:
+      213: -3358687539962381609
+    second: Regular Enemies_109
+  - first:
+      213: -4753660457094233891
+    second: Regular Enemies_110
+  - first:
+      213: -3317713127202784399
+    second: Regular Enemies_111
+  - first:
+      213: 8040511280716671484
+    second: Regular Enemies_112
+  - first:
+      213: -8086585203836806520
+    second: Regular Enemies_113
+  - first:
+      213: -8521613950042032711
+    second: Regular Enemies_114
+  - first:
+      213: -7941826702437486460
+    second: Regular Enemies_115
+  - first:
+      213: 2624405489379621845
+    second: Regular Enemies_116
+  - first:
+      213: 5902572914897710413
+    second: Regular Enemies_117
+  - first:
+      213: 7658349066104159399
+    second: Regular Enemies_118
+  - first:
+      213: -5877369697043275533
+    second: Regular Enemies_119
+  - first:
+      213: 4918789828971078158
+    second: Regular Enemies_120
+  - first:
+      213: -593101729203098797
+    second: Regular Enemies_121
+  - first:
+      213: -1031475717005471301
+    second: Regular Enemies_122
+  - first:
+      213: -2575911996946981913
+    second: Regular Enemies_123
+  - first:
+      213: 3891391686398581057
+    second: Regular Enemies_124
+  - first:
+      213: -6487264163180838465
+    second: Regular Enemies_125
+  - first:
+      213: -6505177763757074872
+    second: Regular Enemies_126
+  - first:
+      213: 3746985538150460139
+    second: Regular Enemies_127
+  - first:
+      213: 7893098532205785066
+    second: Regular Enemies_128
+  - first:
+      213: 854110404379261430
+    second: Regular Enemies_129
+  - first:
+      213: 1609305765536257047
+    second: Regular Enemies_130
+  - first:
+      213: 4377101447731656965
+    second: Regular Enemies_131
+  - first:
+      213: -4044338298548458321
+    second: Regular Enemies_132
+  - first:
+      213: -9068325624568321388
+    second: Regular Enemies_133
+  - first:
+      213: -5457779326630072914
+    second: Regular Enemies_134
+  - first:
+      213: 2262670306039650551
+    second: Regular Enemies_135
+  - first:
+      213: 7147849418135901581
+    second: Regular Enemies_136
+  - first:
+      213: -1263106087436431127
+    second: Regular Enemies_137
+  - first:
+      213: 1524038283612024259
+    second: Regular Enemies_138
+  - first:
+      213: 4783789558062960155
+    second: Regular Enemies_139
+  - first:
+      213: -6524247513330100751
+    second: Regular Enemies_140
+  - first:
+      213: -7281571697943864178
+    second: Regular Enemies_141
+  - first:
+      213: 5537335871449133226
+    second: Regular Enemies_142
+  - first:
+      213: 7465420145556063911
+    second: Regular Enemies_143
+  - first:
+      213: -1085585319428026681
+    second: Regular Enemies_144
+  - first:
+      213: 2459671828513250538
+    second: Regular Enemies_145
+  - first:
+      213: -61238915632256035
+    second: Regular Enemies_146
+  - first:
+      213: -7589222733677935838
+    second: Regular Enemies_147
+  - first:
+      213: 5662791292826118029
+    second: Regular Enemies_148
+  - first:
+      213: 2721763760803538941
+    second: Regular Enemies_149
+  - first:
+      213: -3720913538424321986
+    second: Regular Enemies_150
+  - first:
+      213: -3880816383551628766
+    second: Regular Enemies_151
+  - first:
+      213: -6794507476302087817
+    second: Regular Enemies_152
+  - first:
+      213: 8431176196797871505
+    second: Regular Enemies_153
+  - first:
+      213: 2423082508479007419
+    second: Regular Enemies_154
+  - first:
+      213: -5515567357801490406
+    second: Regular Enemies_155
+  - first:
+      213: -6283175143835015886
+    second: Regular Enemies_156
+  - first:
+      213: 1140833860476047843
+    second: Regular Enemies_157
+  - first:
+      213: -1703589014539023336
+    second: Regular Enemies_158
+  - first:
+      213: 3453361878732191867
+    second: Regular Enemies_159
+  - first:
+      213: -8439901063913658778
+    second: Regular Enemies_160
+  - first:
+      213: 7724015616786451012
+    second: Regular Enemies_161
+  - first:
+      213: -1930667287430577685
+    second: Regular Enemies_162
+  - first:
+      213: 808876589867777662
+    second: Regular Enemies_163
+  - first:
+      213: -7687662529303068033
+    second: Regular Enemies_164
+  - first:
+      213: 5614271600628318105
+    second: Regular Enemies_165
+  - first:
+      213: -5907107633256807566
+    second: Regular Enemies_166
+  - first:
+      213: -5455821461889991328
+    second: Regular Enemies_0
+  - first:
+      213: -5313192431253749139
+    second: Regular Enemies_1
+  - first:
+      213: 1101125619913400418
+    second: Regular Enemies_2
+  - first:
+      213: -7089351039085431371
+    second: Regular Enemies_3
+  - first:
+      213: 7553772261279092170
+    second: Regular Enemies_4
+  - first:
+      213: -1628892824155217299
+    second: Regular Enemies_5
+  - first:
+      213: -6472948208951128014
+    second: Regular Enemies_6
+  - first:
+      213: -1636819149423749351
+    second: Regular Enemies_7
+  - first:
+      213: -317627333381059134
+    second: Regular Enemies_8
+  - first:
+      213: -3697262267911397293
+    second: Regular Enemies_9
+  - first:
+      213: 6469179055177776640
+    second: Regular Enemies_10
+  - first:
+      213: 8261453334176033316
+    second: Regular Enemies_11
+  - first:
+      213: -3665802178782464962
+    second: Regular Enemies_12
+  - first:
+      213: -7184860017912413292
+    second: Regular Enemies_13
+  - first:
+      213: -7111846615594223791
+    second: Regular Enemies_14
+  - first:
+      213: 3603138510552694202
+    second: Regular Enemies_15
+  - first:
+      213: 2755649055421915972
+    second: Regular Enemies_16
+  - first:
+      213: -5819712555037424763
+    second: Regular Enemies_17
+  - first:
+      213: -2100591528769694669
+    second: Regular Enemies_18
+  - first:
+      213: -6502642058575490760
+    second: Regular Enemies_19
+  - first:
+      213: 6573530093158500936
+    second: Regular Enemies_20
+  - first:
+      213: -6485512364383999848
+    second: Regular Enemies_21
+  - first:
+      213: -124331922112433166
+    second: Regular Enemies_22
+  - first:
+      213: -5995753828743845021
+    second: Regular Enemies_23
+  - first:
+      213: 681387969124156187
+    second: Regular Enemies_24
+  - first:
+      213: -7774612559869955498
+    second: Regular Enemies_25
+  - first:
+      213: -4466533186801575021
+    second: Regular Enemies_26
+  - first:
+      213: 1366141529597076660
+    second: Regular Enemies_27
+  - first:
+      213: -2452380819279876093
+    second: Regular Enemies_28
+  - first:
+      213: 9046107703716290943
+    second: Regular Enemies_29
+  - first:
+      213: -5309421799696225379
+    second: Regular Enemies_30
+  - first:
+      213: 6621858651714646575
+    second: Regular Enemies_31
+  - first:
+      213: -483136785263678351
+    second: Regular Enemies_32
+  - first:
+      213: 6759372386477135394
+    second: Regular Enemies_33
+  - first:
+      213: -4834840479908854113
+    second: Regular Enemies_34
+  - first:
+      213: 5387890674891843064
+    second: Regular Enemies_35
+  - first:
+      213: 3625859508392074822
+    second: Regular Enemies_36
+  - first:
+      213: 1015334224153549732
+    second: Regular Enemies_37
+  - first:
+      213: -2157254073542842065
+    second: Regular Enemies_38
+  - first:
+      213: -5482641766728597040
+    second: Regular Enemies_39
+  - first:
+      213: 3950684341129898103
+    second: Regular Enemies_40
+  - first:
+      213: -6651808593515261417
+    second: Regular Enemies_41
+  - first:
+      213: 6866078831414923393
+    second: Regular Enemies_42
+  - first:
+      213: -2407820645813452920
+    second: Regular Enemies_43
+  - first:
+      213: -1476750805990750501
+    second: Regular Enemies_44
+  - first:
+      213: -901564605549750467
+    second: Regular Enemies_45
+  - first:
+      213: 4521143466283417496
+    second: Regular Enemies_46
+  - first:
+      213: -4537446051971265897
+    second: Regular Enemies_47
+  - first:
+      213: 5981903064852401863
+    second: Regular Enemies_48
+  - first:
+      213: -8052520261066467120
+    second: Regular Enemies_49
+  - first:
+      213: -1436115156542921436
+    second: Regular Enemies_50
+  - first:
+      213: 8151809546149930793
+    second: Regular Enemies_51
+  - first:
+      213: 5127302771668410737
+    second: Regular Enemies_52
+  - first:
+      213: -7689594018080077159
+    second: Regular Enemies_53
+  - first:
+      213: 1248563270923021013
+    second: Regular Enemies_54
+  - first:
+      213: -6128028096658706443
+    second: Regular Enemies_55
+  - first:
+      213: 333512176469957510
+    second: Regular Enemies_56
+  - first:
+      213: 2180622160514332310
+    second: Regular Enemies_57
+  - first:
+      213: 9058826694654168539
+    second: Regular Enemies_58
+  - first:
+      213: -9121831809831584955
+    second: Regular Enemies_59
+  - first:
+      213: 8661334666236612811
+    second: Regular Enemies_60
+  - first:
+      213: -5963337358725633300
+    second: Regular Enemies_61
+  - first:
+      213: 8945014426854457191
+    second: Regular Enemies_62
+  - first:
+      213: 3726929682413686250
+    second: Regular Enemies_63
+  - first:
+      213: 3645164132844508918
+    second: Regular Enemies_64
+  - first:
+      213: -591237314566678065
+    second: Regular Enemies_65
+  - first:
+      213: 3662305283856034132
+    second: Regular Enemies_66
+  - first:
+      213: 8234801450430551731
+    second: Regular Enemies_67
+  - first:
+      213: -8525575903635096534
+    second: Regular Enemies_68
+  - first:
+      213: 8318843158850999986
+    second: Regular Enemies_69
+  - first:
+      213: 295285723124681182
+    second: Regular Enemies_70
+  - first:
+      213: -6783895880969333207
+    second: Regular Enemies_71
+  - first:
+      213: 1042537292036046131
+    second: Regular Enemies_72
+  - first:
+      213: -2457426202784046560
+    second: Regular Enemies_73
+  - first:
+      213: 9110366875187075723
+    second: Regular Enemies_74
+  - first:
+      213: 6699113170469743100
+    second: Regular Enemies_75
+  - first:
+      213: -178947572789173334
+    second: Regular Enemies_76
+  - first:
+      213: 1705639513339798928
+    second: Regular Enemies_77
+  - first:
+      213: -1971319815237345464
+    second: Regular Enemies_78
+  - first:
+      213: 931639019259871344
+    second: Regular Enemies_79
+  - first:
+      213: 6466997485010793295
+    second: Regular Enemies_80
+  - first:
+      213: 8395413136205071044
+    second: Regular Enemies_81
+  - first:
+      213: -4139766880197150369
+    second: Regular Enemies_82
+  - first:
+      213: 6569835944681596844
+    second: Regular Enemies_83
+  - first:
+      213: -4565253793285137603
+    second: Regular Enemies_84
+  - first:
+      213: 2564651619430387176
+    second: Regular Enemies_85
+  - first:
+      213: 9098353944412635631
+    second: Regular Enemies_86
+  - first:
+      213: -4849157697842579231
+    second: Regular Enemies_87
+  - first:
+      213: -4484418864860883270
+    second: Regular Enemies_88
+  - first:
+      213: -785564391514731736
+    second: Regular Enemies_89
+  - first:
+      213: 1082398660055048145
+    second: Regular Enemies_90
+  - first:
+      213: -5218395485038609664
+    second: Regular Enemies_91
+  - first:
+      213: -2809323006745157737
+    second: Regular Enemies_92
+  - first:
+      213: 8105698325853535150
+    second: Regular Enemies_93
+  - first:
+      213: -7953709517312837287
+    second: Regular Enemies_94
+  - first:
+      213: -7290353609378488723
+    second: Regular Enemies_95
+  - first:
+      213: 8412576186097340076
+    second: Regular Enemies_96
+  - first:
+      213: -4964073528676431680
+    second: Regular Enemies_97
+  - first:
+      213: 1625006109575341579
+    second: Regular Enemies_98
+  - first:
+      213: -3752551568768526437
+    second: Regular Enemies_99
+  - first:
+      213: -448438654165696019
+    second: Regular Enemies_100
+  - first:
+      213: -8836880873844757962
+    second: Regular Enemies_101
+  - first:
+      213: -7121183668388847872
+    second: Regular Enemies_102
+  - first:
+      213: 8329146700826222553
+    second: Regular Enemies_103
+  - first:
+      213: -3014184872419794099
+    second: Regular Enemies_104
+  - first:
+      213: 804560738148186396
+    second: Regular Enemies_105
+  - first:
+      213: 3612084820471959658
+    second: Regular Enemies_106
+  - first:
+      213: 8980941528172454249
+    second: Regular Enemies_107
+  - first:
+      213: -4879746505213245043
+    second: Regular Enemies_108
+  - first:
+      213: 1838816135269506972
+    second: Regular Enemies_109
+  - first:
+      213: -732081041230633182
+    second: Regular Enemies_110
+  - first:
+      213: 134656030694768031
+    second: Regular Enemies_111
+  - first:
+      213: 9014390830838087085
+    second: Regular Enemies_112
+  - first:
+      213: -8341515643016595750
+    second: Regular Enemies_113
+  - first:
+      213: -6801715497575283563
+    second: Regular Enemies_114
+  - first:
+      213: -4040641223368871237
+    second: Regular Enemies_115
+  - first:
+      213: 3919235982411999763
+    second: Regular Enemies_116
+  - first:
+      213: 2925409947574355576
+    second: Regular Enemies_117
+  - first:
+      213: -525953642964758336
+    second: Regular Enemies_118
+  - first:
+      213: -3150067771870920725
+    second: Regular Enemies_119
+  - first:
+      213: -7109454855854947630
+    second: Regular Enemies_120
+  - first:
+      213: 1505330766245223429
+    second: Regular Enemies_121
+  - first:
+      213: 7793066852474516887
+    second: Regular Enemies_122
+  - first:
+      213: -8842413361077531248
+    second: Regular Enemies_123
+  - first:
+      213: 1003200687187699918
+    second: Regular Enemies_124
+  - first:
+      213: 7754681525063968812
+    second: Regular Enemies_125
+  - first:
+      213: 8191360713113647486
+    second: Regular Enemies_126
+  - first:
+      213: -4128771203851782593
+    second: Regular Enemies_127
+  - first:
+      213: -6728716486980074009
+    second: Regular Enemies_128
+  - first:
+      213: 1226894852893820935
+    second: Regular Enemies_129
+  - first:
+      213: 4736664474908281106
+    second: Regular Enemies_130
+  - first:
+      213: -1427652289464018130
+    second: Regular Enemies_131
+  - first:
+      213: -7224455642968767171
+    second: Regular Enemies_132
+  - first:
+      213: -493995604920246118
+    second: Regular Enemies_133
+  - first:
+      213: -5891862723489037961
+    second: Regular Enemies_134
+  - first:
+      213: -3652744428602479815
+    second: Regular Enemies_135
+  - first:
+      213: 6782135003199788310
+    second: Regular Enemies_136
+  - first:
+      213: 2317377561002024131
+    second: Regular Enemies_137
+  - first:
+      213: 3891353687817216501
+    second: Regular Enemies_138
+  - first:
+      213: 7256127162063559311
+    second: Regular Enemies_139
+  - first:
+      213: -3559150194193702628
+    second: Regular Enemies_140
+  - first:
+      213: 5121615984396255301
+    second: Regular Enemies_141
+  - first:
+      213: -3862970733300608801
+    second: Regular Enemies_142
+  - first:
+      213: 5130432046856681708
+    second: Regular Enemies_143
+  - first:
+      213: 7266197843232226212
+    second: Regular Enemies_144
+  - first:
+      213: 7179626205993353590
+    second: Regular Enemies_145
+  - first:
+      213: -3195091823611034254
+    second: Regular Enemies_146
+  - first:
+      213: 6482956906404316658
+    second: Regular Enemies_147
+  - first:
+      213: 1370018922010363831
+    second: Regular Enemies_148
+  - first:
+      213: 4235939483711993027
+    second: Regular Enemies_149
+  - first:
+      213: -261973828600711579
+    second: Regular Enemies_150
+  - first:
+      213: 6376467839637830733
+    second: Regular Enemies_151
+  - first:
+      213: 7447624158801430132
+    second: Regular Enemies_152
+  - first:
+      213: 4431851321852524925
+    second: Regular Enemies_153
+  - first:
+      213: -718865331007744923
+    second: Regular Enemies_154
+  - first:
+      213: 6907899094437177398
+    second: Regular Enemies_155
+  - first:
+      213: -6889590218583101043
+    second: Regular Enemies_156
+  - first:
+      213: 8542001009033778924
+    second: Regular Enemies_157
+  - first:
+      213: -4318001222335275741
+    second: Regular Enemies_158
+  - first:
+      213: 4577618056371709281
+    second: Regular Enemies_159
+  - first:
+      213: 6714294939875868661
+    second: Regular Enemies_160
+  - first:
+      213: 7856233015140443528
+    second: Regular Enemies_161
+  - first:
+      213: 1001698143831529333
+    second: Regular Enemies_162
+  - first:
+      213: -6325663278753099842
+    second: Regular Enemies_163
+  - first:
+      213: -3145522034702945167
+    second: Regular Enemies_164
+  - first:
+      213: 6368583257481936701
+    second: Regular Enemies_165
+  - first:
+      213: -7939983255568140416
+    second: Regular Enemies_166
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Regular Enemies_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1169
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d381e59470944b0800000000000000
+      internalID: -5455821461889991328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1169
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6283df52afb346b0800000000000000
+      internalID: -5313192431253749139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_2
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1169
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2602504daebf74f00800000000000000
+      internalID: 1101125619913400418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_3
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1169
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b5344b7ac09d9d90800000000000000
+      internalID: -7089351039085431371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_4
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1169
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd4dbb99d364d860800000000000000
+      internalID: 7553772261279092170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1169
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d62ab0f4b920569e0800000000000000
+      internalID: -1628892824155217299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_6
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1169
+        width: 61
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23097fb26e77b26a0800000000000000
+      internalID: -6472948208951128014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_7
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1169
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9175a05e7a9d849e0800000000000000
+      internalID: -1636819149423749351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_8
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1169
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd0ed68f9f879bf0800000000000000
+      internalID: -317627333381059134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_9
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1169
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 350afa76e8fa0bcc0800000000000000
+      internalID: -3697262267911397293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_10
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1169
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00eb444531427c950800000000000000
+      internalID: 6469179055177776640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_11
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1169
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a6700590496a270800000000000000
+      internalID: 8261453334176033316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_12
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1169
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3471d43754702dc0800000000000000
+      internalID: -3665802178782464962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_13
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1169
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4938c6771ef3a4c90800000000000000
+      internalID: -7184860017912413292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_14
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1101
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157317cee25ad4d90800000000000000
+      internalID: -7111846615594223791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_15
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1101
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abdf506926be00230800000000000000
+      internalID: 3603138510552694202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1101
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443601247380e3620800000000000000
+      internalID: 2755649055421915972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_17
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1101
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5830d1ee34a3c3fa0800000000000000
+      internalID: -5819712555037424763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_18
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1101
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 334dc7d422339d2e0800000000000000
+      internalID: -2100591528769694669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_19
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 1101
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 831d71d0089f1c5a0800000000000000
+      internalID: -6502642058575490760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_20
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1101
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84a8d0baaced93b50800000000000000
+      internalID: 6573530093158500936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_21
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1101
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 898ec76cdd4def5a0800000000000000
+      internalID: -6485512364383999848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_22
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1101
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f33f3c86c8464ef0800000000000000
+      internalID: -124331922112433166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_23
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1101
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36be80dd8adcacca0800000000000000
+      internalID: -5995753828743845021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_24
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1101
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b13cedd6fb6c47900800000000000000
+      internalID: 681387969124156187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_25
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1101
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65239a681170b1490800000000000000
+      internalID: -7774612559869955498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_26
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1101
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39bd2373bbfa302c0800000000000000
+      internalID: -4466533186801575021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_27
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1101
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b4ea88ab7285f210800000000000000
+      internalID: 1366141529597076660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_28
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1101
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30077dc53a467fdd0800000000000000
+      internalID: -2452380819279876093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_29
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1022
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f712fe7370b3a8d70800000000000000
+      internalID: 9046107703716290943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_30
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1022
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b2462f0052156b0800000000000000
+      internalID: -5309421799696225379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_31
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1022
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f227c401c5195eb50800000000000000
+      internalID: 6621858651714646575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_32
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1022
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c2f6057ad8b49f0800000000000000
+      internalID: -483136785263678351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_33
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1022
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226dd807f5d1ecd50800000000000000
+      internalID: 6759372386477135394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_34
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1022
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f968a59133237ecb0800000000000000
+      internalID: -4834840479908854113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_35
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1022
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f56195c502a5ca40800000000000000
+      internalID: 5387890674891843064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_36
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1022
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64e9e232304a15230800000000000000
+      internalID: 3625859508392074822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_37
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1023
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ab18fee811371e00800000000000000
+      internalID: 1015334224153549732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_38
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1022
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f29e63889d4ef02e0800000000000000
+      internalID: -2157254073542842065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_39
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1022
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d10c678c5eb9e3b0800000000000000
+      internalID: -5482641766728597040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_40
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1022
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 778eeb40a76a3d630800000000000000
+      internalID: 3950684341129898103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_41
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1022
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 712d1a5b35700b3a0800000000000000
+      internalID: -6651808593515261417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_42
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 950
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 180d052b156394f50800000000000000
+      internalID: 6866078831414923393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_43
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 950
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88fff6b31e3b59ed0800000000000000
+      internalID: -2407820645813452920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_44
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 950
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd6462357f6818be0800000000000000
+      internalID: -1476750805990750501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_45
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 950
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d37542894cffc73f0800000000000000
+      internalID: -901564605549750467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_46
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 950
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89fb66e47045ebe30800000000000000
+      internalID: 4521143466283417496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_47
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 950
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a01cc2bd0c701c0800000000000000
+      internalID: -4537446051971265897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_48
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 950
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ce095dd42df30350800000000000000
+      internalID: 5981903064852401863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_49
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 950
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d85f749c73bf3090800000000000000
+      internalID: -8052520261066467120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_50
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 950
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42564bdbfd4e11ce0800000000000000
+      internalID: -1436115156542921436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_51
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 950
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 927a7e2979b012170800000000000000
+      internalID: 8151809546149930793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_52
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 950
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 171eb2984b6d72740800000000000000
+      internalID: 5127302771668410737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_53
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 950
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a4e555bf2194590800000000000000
+      internalID: -7689594018080077159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_54
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 869
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da67f20ea9c35110800000000000000
+      internalID: 1248563270923021013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_55
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 869
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ff6b0de9eed4faa0800000000000000
+      internalID: -6128028096658706443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_56
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 869
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b52c6be8fd0a400800000000000000
+      internalID: 333512176469957510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_57
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 869
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6963dc23d40234e10800000000000000
+      internalID: 2180622160514332310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_58
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 869
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdd00b012ea67bd70800000000000000
+      internalID: 9058826694654168539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_59
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 869
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b312a6c4eb86180800000000000000
+      internalID: -9121831809831584955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_60
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 869
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc05fcd3dfd333870800000000000000
+      internalID: 8661334666236612811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_61
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 869
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceaa7517448fd3da0800000000000000
+      internalID: -5963337358725633300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_62
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 869
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f776f7a33132c70800000000000000
+      internalID: 8945014426854457191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_63
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 869
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed802fccc6b8b330800000000000000
+      internalID: 3726929682413686250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_64
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 869
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f611364779369230800000000000000
+      internalID: 3645164132844508918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_65
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 869
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc91c4f7bc08bc7f0800000000000000
+      internalID: -591237314566678065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_66
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 869
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 459664f704f13d230800000000000000
+      internalID: 3662305283856034132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_67
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 796
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b6d8c01a44e74270800000000000000
+      internalID: 8234801450430551731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_68
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 796
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c3336d2e11fa980800000000000000
+      internalID: -8525575903635096534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_69
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 796
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b6908127c7727370800000000000000
+      internalID: 8318843158850999986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_70
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 796
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed9471afcc0191400800000000000000
+      internalID: 295285723124681182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_71
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 796
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 926569d83a2cad1a0800000000000000
+      internalID: -6783895880969333207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_72
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 796
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33df7ecb426d77e00800000000000000
+      internalID: 1042537292036046131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_73
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 796
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 022e15973e775edd0800000000000000
+      internalID: -2457426202784046560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_74
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 796
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8ad20977668e6e70800000000000000
+      internalID: 9110366875187075723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_75
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 796
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf96df36fe708fc50800000000000000
+      internalID: 6699113170469743100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_76
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 796
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3ab727120448df0800000000000000
+      internalID: -178947572789173334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_77
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 721
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0952d7bb916aba710800000000000000
+      internalID: 1705639513339798928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_78
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 721
+        width: 61
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fd612921774a4e0800000000000000
+      internalID: -1971319815237345464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_79
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 721
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 070c0e180c8ddec00800000000000000
+      internalID: 931639019259871344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_80
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 721
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43b961f2f36fb950800000000000000
+      internalID: 6466997485010793295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_81
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 721
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c2c62e34cf728470800000000000000
+      internalID: 8395413136205071044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_82
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 721
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f59fbe4b4f79c86c0800000000000000
+      internalID: -4139766880197150369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_83
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 721
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca7e653bbfebc2b50800000000000000
+      internalID: 6569835944681596844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_84
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 721
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b1cbddcd5f4a0c0800000000000000
+      internalID: -4565253793285137603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_85
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 721
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed47cc4f09779320800000000000000
+      internalID: 2564651619430387176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_86
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 721
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe14d7115b8d34e70800000000000000
+      internalID: 9098353944412635631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_87
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 721
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8fd3804c454bcb0800000000000000
+      internalID: -4849157697842579231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_88
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 721
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab618e74dc424c1c0800000000000000
+      internalID: -4484418864860883270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_89
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 647
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82b8197195d1915f0800000000000000
+      internalID: -785564391514731736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_90
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 647
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1df90f5b8d3750f00800000000000000
+      internalID: 1082398660055048145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_91
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 647
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00b75c064f88497b0800000000000000
+      internalID: -5218395485038609664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_92
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 647
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f5f9b1c974309d0800000000000000
+      internalID: -2809323006745157737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_93
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 647
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eab7af87ea93d7070800000000000000
+      internalID: 8105698325853535150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_94
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 647
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959bce5a55fbe9190800000000000000
+      internalID: -7953709517312837287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_95
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 647
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e120aa40673da90800000000000000
+      internalID: -7290353609378488723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_96
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 647
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae0e3238797fb470800000000000000
+      internalID: 8412576186097340076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_97
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 647
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c8425c2d611c1bb0800000000000000
+      internalID: -4964073528676431680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_98
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 647
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b06e31f627e2d8610800000000000000
+      internalID: 1625006109575341579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_99
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 647
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b979736ea324cebc0800000000000000
+      internalID: -3752551568768526437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_100
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 571
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de146e28b63d6c9f0800000000000000
+      internalID: -448438654165696019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_101
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 571
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63a2a004aa71d5580800000000000000
+      internalID: -8836880873844757962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_102
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 571
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f9e59ee297c2d90800000000000000
+      internalID: -7121183668388847872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_103
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 571
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df1dd07bc2179370800000000000000
+      internalID: 8329146700826222553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_104
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 571
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d43ef0014d67b26d0800000000000000
+      internalID: -3014184872419794099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_105
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 571
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c197c858abf5a2b00800000000000000
+      internalID: 804560738148186396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_106
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 571
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60dfcea104b02230800000000000000
+      internalID: 3612084820471959658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_107
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 571
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 961e54f9cb6b2ac70800000000000000
+      internalID: 8980941528172454249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_108
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 571
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d898fc25868a74cb0800000000000000
+      internalID: -4879746505213245043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_109
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 571
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9fdef55889c48910800000000000000
+      internalID: 1838816135269506972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_110
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 571
+        width: 63
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22766a6fb2027d5f0800000000000000
+      internalID: -732081041230633182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_111
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 571
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9dfc6c42f46ed100800000000000000
+      internalID: 134656030694768031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_112
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 467
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dad74aa43bc891d70800000000000000
+      internalID: 9014390830838087085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_113
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 467
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad6b1a9c7bbfc3c80800000000000000
+      internalID: -8341515643016595750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_114
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 467
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59481cfbac37b91a0800000000000000
+      internalID: -6801715497575283563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_115
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 467
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb27c403732cce7c0800000000000000
+      internalID: -4040641223368871237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_116
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 467
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31aa89a6c5ce36630800000000000000
+      internalID: 3919235982411999763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_117
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 467
+        width: 48
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876409b09d4299820800000000000000
+      internalID: 2925409947574355576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_118
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 467
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c053c6c2ff63b8f0800000000000000
+      internalID: -525953642964758336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_119
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 467
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bef3a3f1d06b844d0800000000000000
+      internalID: -3150067771870920725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_120
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 467
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d20712e974265d90800000000000000
+      internalID: -7109454855854947630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_121
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 467
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c53873b5204e410800000000000000
+      internalID: 1505330766245223429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_122
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7957d9c4309862c60800000000000000
+      internalID: 7793066852474516887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_123
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09d4ecfa5ef694580800000000000000
+      internalID: -8842413361077531248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_124
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 389
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec82046b5b51ced00800000000000000
+      internalID: 1003200687187699918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_125
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 389
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c28e8bfc2c92e9b60800000000000000
+      internalID: 7754681525063968812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_126
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 389
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79ba3c3b2f8da170800000000000000
+      internalID: 8191360713113647486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_127
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 389
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f367d8b1778a3b6c0800000000000000
+      internalID: -4128771203851782593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_128
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 389
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e50d3f510cce92a0800000000000000
+      internalID: -6728716486980074009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_129
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 389
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 708cd7b4e5ec60110800000000000000
+      internalID: 1226894852893820935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_130
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 389
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219ce177e330cb140800000000000000
+      internalID: 4736664474908281106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_131
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 389
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2b59b78ec5ff2ce0800000000000000
+      internalID: -1427652289464018130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_132
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 389
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d35c7499ed39dbb90800000000000000
+      internalID: -7224455642968767171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_133
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 389
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a90ef185d99f429f0800000000000000
+      internalID: -493995604920246118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_134
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 389
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7710215c116eb3ea0800000000000000
+      internalID: -5891862723489037961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_135
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 389
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93bacd59b48de4dc0800000000000000
+      internalID: -3652744428602479815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_136
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 389
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61557742adbfe1e50800000000000000
+      internalID: 6782135003199788310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_137
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 285
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc9cfd1d9af82020800000000000000
+      internalID: 2317377561002024131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_138
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 285
+        width: 48
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f160c1df8dd00630800000000000000
+      internalID: 3891353687817216501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_139
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 285
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8a9cd39531f2b460800000000000000
+      internalID: 7256127162063559311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_140
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 285
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1162dc61cb5b9ec0800000000000000
+      internalID: -3559150194193702628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_141
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 285
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 540c6e13a92a31740800000000000000
+      internalID: 5121615984396255301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_142
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 285
+        width: 48
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd013efb598f36ac0800000000000000
+      internalID: -3862970733300608801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_143
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 285
+        width: 48
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce83c21b3c4f23740800000000000000
+      internalID: 5130432046856681708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_144
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 285
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4abf091c078b6d460800000000000000
+      internalID: 7266197843232226212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_145
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 285
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 671c15cbef723a360800000000000000
+      internalID: 7179626205993353590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_146
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 285
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 275c8ec2ae0c8a3d0800000000000000
+      internalID: -3195091823611034254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_147
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 170
+        width: 48
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f5056c45f618f950800000000000000
+      internalID: 6482956906404316658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_148
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 170
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7cdfd63f8430310800000000000000
+      internalID: 1370018922010363831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_149
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 170
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c474b8748419ca30800000000000000
+      internalID: 4235939483711993027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_150
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 170
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5663ecdd0384d5cf0800000000000000
+      internalID: -261973828600711579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_151
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 170
+        width: 95
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4cb05757b3cd7850800000000000000
+      internalID: 6376467839637830733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_152
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 170
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4760af596b64b5760800000000000000
+      internalID: 7447624158801430132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_153
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 170
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d797d58db49118d30800000000000000
+      internalID: 4431851321852524925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_154
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 170
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56490f74ac31606f0800000000000000
+      internalID: -718865331007744923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_155
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 170
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 638ab2470a9cddf50800000000000000
+      internalID: 6907899094437177398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_156
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 88
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d813955e2324360a0800000000000000
+      internalID: -6889590218583101043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_157
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 88
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce69c7609a84b8670800000000000000
+      internalID: 8542001009033778924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_158
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 88
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32dd00b14c06314c0800000000000000
+      internalID: -4318001222335275741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_159
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 88
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16523777e57f68f30800000000000000
+      internalID: 4577618056371709281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_160
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 88
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fff0888ca7fd2d50800000000000000
+      internalID: 6714294939875868661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_161
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 88
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 885642c9d42f60d60800000000000000
+      internalID: 7856233015140443528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_162
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 96
+        width: 96
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5771f33972fb6ed00800000000000000
+      internalID: 1001698143831529333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_163
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 48
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebf403543cab638a0800000000000000
+      internalID: -6325663278753099842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_164
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 96
+        width: 62
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 174fd58006cd854d0800000000000000
+      internalID: -3145522034702945167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_165
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 96
+        width: 32
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ff5b00bb0c16850800000000000000
+      internalID: 6368583257481936701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Regular Enemies_166
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 96
+        width: 14
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087bf410c438fc190800000000000000
+      internalID: -7939983255568140416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

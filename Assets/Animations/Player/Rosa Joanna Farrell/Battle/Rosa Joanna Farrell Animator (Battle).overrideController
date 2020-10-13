@@ -10,14 +10,16 @@ AnimatorOverrideController:
   m_Controller: {fileID: 9100000, guid: 38fd0792327bf5745b57fa05f5aad9b8, type: 2}
   m_Clips:
   - m_OriginalClip: {fileID: 7400000, guid: 68e17bec9245a6d42bde37caacf6641f, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: c0c03ed4963729b4e83d00239c2e57f7, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8a4842c719fc993449b79da82f6e3a50, type: 2}
   - m_OriginalClip: {fileID: 7400000, guid: f1d23e28441d1c440af79459ec682237, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: 5cd9c86875dda2b408fbd625278b29ed, type: 2}
-  - m_OriginalClip: {fileID: 7400000, guid: 3e60a1dde7ddbf54ca70f2c1cc61127d, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: aaae860af60086f49ad614f0d1650aa5, type: 2}
-  - m_OriginalClip: {fileID: 7400000, guid: 8b75d0e4fb97a534f8c38ce7fe767c7f, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: 597d1c686ffbd1f47b99f6a70a87d1de, type: 2}
-  - m_OriginalClip: {fileID: 7400000, guid: 0f9003db5cffea94391244d6aa8a26b9, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: 936539b75267862408b483e944323e9b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bc5ec7f72ea1e9c46a800cf021ec2c9d, type: 2}
   - m_OriginalClip: {fileID: 7400000, guid: b6149025d44f40640b4edfb4e5bdeb21, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: 1fa1146fe6b9e1247a4a7fc7184dc0d2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 27878baef900aff4189c450dc9aff3fc, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0f9003db5cffea94391244d6aa8a26b9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 584fdf0c2fb28c6469f15306942741a8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8b75d0e4fb97a534f8c38ce7fe767c7f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 262d0bd2a86dceb449c73d6701fbb77e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0066c5c5733a33342b6f3cb8a735d691, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 096a65b430a694a4b809b6bd1d6631bd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 3e60a1dde7ddbf54ca70f2c1cc61127d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1126f661badc808438820010cc32da39, type: 2}

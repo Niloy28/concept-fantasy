@@ -1,0 +1,661 @@
+fileFormatVersion: 2
+guid: 0bbbb5a4232c7a34c90d684ef099f6be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4977879073423450056
+    second: HD Battle Backgrounds_0
+  - first:
+      213: -5071008208142403956
+    second: HD Battle Backgrounds_1
+  - first:
+      213: -2453675529835933096
+    second: HD Battle Backgrounds_2
+  - first:
+      213: -4733082588993629246
+    second: HD Battle Backgrounds_3
+  - first:
+      213: -5849957021141151294
+    second: HD Battle Backgrounds_4
+  - first:
+      213: 826018814849084135
+    second: HD Battle Backgrounds_5
+  - first:
+      213: 3640891566240955945
+    second: HD Battle Backgrounds_6
+  - first:
+      213: -8704060997834559986
+    second: HD Battle Backgrounds_7
+  - first:
+      213: 6805372776077392212
+    second: HD Battle Backgrounds_8
+  - first:
+      213: 1573750549629993107
+    second: HD Battle Backgrounds_9
+  - first:
+      213: 3293148032428765963
+    second: HD Battle Backgrounds_10
+  - first:
+      213: -5005671981362095363
+    second: HD Battle Backgrounds_11
+  - first:
+      213: -4179202439635649081
+    second: HD Battle Backgrounds_12
+  - first:
+      213: -1109530870407842052
+    second: HD Battle Backgrounds_13
+  - first:
+      213: 7956468252061694039
+    second: HD Battle Backgrounds_14
+  - first:
+      213: -7484977398641931483
+    second: HD Battle Backgrounds_15
+  - first:
+      213: -7986229432948841032
+    second: HD Battle Backgrounds_16
+  - first:
+      213: -2165919031693703294
+    second: HD Battle Backgrounds_17
+  - first:
+      213: 4738870285176755107
+    second: HD Battle Backgrounds_18
+  - first:
+      213: -3566277207548765369
+    second: HD Battle Backgrounds_19
+  - first:
+      213: -320951597019545964
+    second: HD Battle Backgrounds_20
+  - first:
+      213: -4641683204670642592
+    second: HD Battle Backgrounds_21
+  - first:
+      213: -7060825329812605544
+    second: HD Battle Backgrounds_22
+  - first:
+      213: -15982222839982587
+    second: HD Battle Backgrounds_23
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2136
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cf5142b4aaf41540800000000000000
+      internalID: 4977879073423450056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2136
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c86f49ce6e820a9b0800000000000000
+      internalID: -5071008208142403956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2136
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8529f021b1bc2fdd0800000000000000
+      internalID: -2453675529835933096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1832
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c3d2765676b05eb0800000000000000
+      internalID: -4733082588993629246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1832
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c1549b6517c0dea0800000000000000
+      internalID: -5849957021141151294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_5
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1832
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea6ed45cbb967b00800000000000000
+      internalID: 826018814849084135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1528
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92ef187d69b078230800000000000000
+      internalID: 3640891566240955945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1528
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0e2db873a6f43780800000000000000
+      internalID: -8704060997834559986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1528
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 459f432cb7a817e50800000000000000
+      internalID: 6805372776077392212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1224
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39085cb69c517d510800000000000000
+      internalID: 1573750549629993107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1224
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0371b900bc93bd20800000000000000
+      internalID: 3293148032428765963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_11
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1224
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa59c8aad7488ab0800000000000000
+      internalID: -5005671981362095363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 920
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd3215068d7006c0800000000000000
+      internalID: -4179202439635649081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 920
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf6b20a4d872a90f0800000000000000
+      internalID: -1109530870407842052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 920
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7587fc658bd0b6e60800000000000000
+      internalID: 7956468252061694039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 616
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52bce1a86b4002890800000000000000
+      internalID: -7484977398641931483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 616
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b5a052c4a63b2190800000000000000
+      internalID: -7986229432948841032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_17
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 616
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28783afbd1c11f1e0800000000000000
+      internalID: -2165919031693703294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a35d90ba69d3c140800000000000000
+      internalID: 4738870285176755107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 312
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74bdb7156c9028ec0800000000000000
+      internalID: -3566277207548765369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 312
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e3e851930cb8bf0800000000000000
+      internalID: -320951597019545964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 066a5b1d7bd659fb0800000000000000
+      internalID: -4641683204670642592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HD Battle Backgrounds_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 8
+        width: 512
+        height: 304
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 895707bb5c8e20e90800000000000000
+      internalID: -7060825329812605544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

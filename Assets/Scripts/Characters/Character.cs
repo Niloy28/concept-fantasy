@@ -33,7 +33,14 @@ public class Character : MonoBehaviour
     public Stats Stats { get; set; } = new Stats();
     public int EXP { get; set; }
     public int EXPForNextLevel { get; set; }
-    public SerializableDictionary<CharacterEquipmentType, EquipmentObject> Equips { get; set; } = new SerializableDictionary<CharacterEquipmentType, EquipmentObject>();
+    public SerializableDictionary<CharacterEquipmentType, EquipmentObject> Equips { get; set; } = new SerializableDictionary<CharacterEquipmentType, EquipmentObject>
+    {
+        { CharacterEquipmentType.Weapon, null },
+        { CharacterEquipmentType.Armor, null },
+        { CharacterEquipmentType.Accessory1, null },
+        { CharacterEquipmentType.Accessory2, null }
+    };
+    
 
     public void UpdateCharacterStats(EquipmentObject equipment, bool increaseStat = true)
     {
