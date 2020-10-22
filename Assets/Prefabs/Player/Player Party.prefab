@@ -31,7 +31,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 8654923011903769296}
-  m_RootOrder: 2
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &7434493957131893144
 SpriteRenderer:
@@ -149,7 +149,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 8654923011903769296}
-  m_RootOrder: 3
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &8354347543944963748
 SpriteRenderer:
@@ -386,8 +386,8 @@ Transform:
   m_Children:
   - {fileID: 8794913648716105209}
   - {fileID: 4372431726289328895}
-  - {fileID: 7225482023049267717}
   - {fileID: 8113845578612331833}
+  - {fileID: 7225482023049267717}
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
