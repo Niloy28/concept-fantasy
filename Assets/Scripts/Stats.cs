@@ -1,4 +1,7 @@
-﻿namespace RPG2D
+﻿using System;
+using UnityEngine;
+
+namespace RPG2D
 {
     [System.Serializable]
     public class Stats
@@ -53,5 +56,14 @@
                 a.Luck + b.Luck);
 
         public static Stats operator -(Stats a, Stats b) => a + (-b);
+
+        public static Stats operator *(Stats stats, StatsModifier modifier) => new Stats(
+            Mathf.RoundToInt(stats.hp * modifier.hpMod),
+            Mathf.RoundToInt(stats.mp * modifier.mpMod),
+            Mathf.RoundToInt(stats.attack * modifier.attackMod),
+            Mathf.RoundToInt(stats.defense * modifier.defenseMod),
+            Mathf.RoundToInt(stats.magic * modifier.magicMod),
+            Mathf.RoundToInt(stats.speed * modifier.speedMod),
+            Mathf.RoundToInt(stats.luck * modifier.luckMod));
     }
 }

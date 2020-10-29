@@ -1,0 +1,38 @@
+{
+	"Paladin": {
+		"hpMod": 1.2,
+		"mpMod": 1.1,
+		"attackMod": 1.3,
+		"defenseMod": 1.3,
+		"magicMod": 0.9,
+		"speedMod": 0.9,
+		"luckMod": 0.8
+	},
+	"WindKnight": {
+		"hpMod": 1.2,
+		"mpMod": 1.1,
+		"attackMod": 1.3,
+		"defenseMod": 1.3,
+		"magicMod": 0.9,
+		"speedMod": 0.9,
+		"luckMod": 0.8
+	},
+	"BlackMage": {
+		"hpMod": 1.2,
+		"mpMod": 1.1,
+		"attackMod": 1.3,
+		"defenseMod": 1.3,
+		"magicMod": 0.9,
+		"speedMod": 0.9,
+		"luckMod": 0.8
+	},
+	"WhiteMage": {
+		"hpMod": 1.2,
+		"mpMod": 1.1,
+		"attackMod": 1.3,
+		"defenseMod": 1.3,
+		"magicMod": 0.9,
+		"speedMod": 0.9,
+		"luckMod": 0.8
+	}
+}
