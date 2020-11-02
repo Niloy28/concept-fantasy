@@ -5,6 +5,11 @@ namespace RPG2D
 {
     public class StatsGenerator : MonoBehaviour
     {
+        [Header("HP Only")]
+        [SerializeField] private int hpMean = 40;
+        [SerializeField] private int hpVariance = 5;
+
+        [Header("Other Stats")]
         [SerializeField] private int statMean = 15;
         [SerializeField] private int statVariance = 1;
 
@@ -43,7 +48,7 @@ namespace RPG2D
         {
             Stats characterStats = character.Stats;
 
-            characterStats.hp = RNG.Random.RandomAroundMean(statMean, statVariance);
+            characterStats.hp = RNG.Random.RandomAroundMean(hpMean, hpVariance);
             characterStats.mp = RNG.Random.RandomAroundMean(statMean, statVariance);
             characterStats.attack = RNG.Random.RandomAroundMean(statMean, statVariance);
             characterStats.defense = RNG.Random.RandomAroundMean(statMean, statVariance);

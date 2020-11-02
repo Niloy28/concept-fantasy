@@ -505,12 +505,12 @@ PrefabInstance:
     - target: {fileID: 4323348437633868284, guid: 55c949317c5e98b47b9348a2e2dfb478,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.4299997
+      value: -14.075563
       objectReference: {fileID: 0}
     - target: {fileID: 4323348437633868284, guid: 55c949317c5e98b47b9348a2e2dfb478,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.02
+      value: -7.499997
       objectReference: {fileID: 0}
     - target: {fileID: 4323348437633868284, guid: 55c949317c5e98b47b9348a2e2dfb478,
         type: 3}
@@ -45120,6 +45120,76 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ea991bcbec6ce994c92dce27e2829abd, type: 3}
+--- !u!1 &1910280211
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1910280214}
+  - component: {fileID: 1910280213}
+  - component: {fileID: 1910280212}
+  m_Layer: 0
+  m_Name: Battle Trigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1910280212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1910280211}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27bba8676c50db44195bdc5dc0ec0dc9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!61 &1910280213
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1910280211}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0.00000047683716}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1, y: 4.033593}
+  m_EdgeRadius: 0
+--- !u!4 &1910280214
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1910280211}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -22.459, y: -8.01, z: -24.826994}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 28
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1964889444
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -45658,6 +45728,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 901f82e574bbf9947afebe17c0716bb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  hpMean: 40
+  hpVariance: 5
   statMean: 15
   statVariance: 1
 --- !u!4 &2123144850
@@ -46290,12 +46362,12 @@ PrefabInstance:
     - target: {fileID: 5595699296378650540, guid: a84293e6074ad0e48b88b788c2d3d8ce,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.4299997
+      value: -17.87
       objectReference: {fileID: 0}
     - target: {fileID: 5595699296378650540, guid: a84293e6074ad0e48b88b788c2d3d8ce,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.02
+      value: -7.5
       objectReference: {fileID: 0}
     - target: {fileID: 5595699296378650540, guid: a84293e6074ad0e48b88b788c2d3d8ce,
         type: 3}
@@ -47676,12 +47748,12 @@ PrefabInstance:
     - target: {fileID: 8654923011903769296, guid: 483b19ce9d2bff643b5f460a7dabb674,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.43
+      value: -17.87
       objectReference: {fileID: 0}
     - target: {fileID: 8654923011903769296, guid: 483b19ce9d2bff643b5f460a7dabb674,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.02
+      value: -7.5
       objectReference: {fileID: 0}
     - target: {fileID: 8654923011903769296, guid: 483b19ce9d2bff643b5f460a7dabb674,
         type: 3}

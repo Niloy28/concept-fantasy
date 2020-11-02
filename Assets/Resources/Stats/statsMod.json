@@ -9,30 +9,30 @@
 		"luckMod": 0.8
 	},
 	"WindKnight": {
-		"hpMod": 1.2,
-		"mpMod": 1.1,
+		"hpMod": 1.3,
+		"mpMod": 0.7,
 		"attackMod": 1.3,
-		"defenseMod": 1.3,
-		"magicMod": 0.9,
-		"speedMod": 0.9,
-		"luckMod": 0.8
+		"defenseMod": 1.05,
+		"magicMod": 0.7,
+		"speedMod": 1.0,
+		"luckMod": 0.5
 	},
 	"BlackMage": {
-		"hpMod": 1.2,
-		"mpMod": 1.1,
-		"attackMod": 1.3,
-		"defenseMod": 1.3,
-		"magicMod": 0.9,
+		"hpMod": 0.7,
+		"mpMod": 1.7,
+		"attackMod": 0.4,
+		"defenseMod": 0.6,
+		"magicMod": 1.7,
 		"speedMod": 0.9,
-		"luckMod": 0.8
+		"luckMod": 1.0
 	},
 	"WhiteMage": {
-		"hpMod": 1.2,
-		"mpMod": 1.1,
-		"attackMod": 1.3,
-		"defenseMod": 1.3,
-		"magicMod": 0.9,
-		"speedMod": 0.9,
-		"luckMod": 0.8
+		"hpMod": 0.7,
+		"mpMod": 1.6,
+		"attackMod": 0.3,
+		"defenseMod": 0.6,
+		"magicMod": 1.6,
+		"speedMod": 1.0,
+		"luckMod": 0.7
 	}
 }
