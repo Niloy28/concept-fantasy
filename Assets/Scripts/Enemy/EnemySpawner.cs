@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using RPG2D.Battle;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace RPG2D.Enemy
@@ -6,6 +7,7 @@ namespace RPG2D.Enemy
     public class EnemySpawner : MonoBehaviour
     {
         [SerializeField] private int minEnemyCount = 3;
+        [SerializeField] private GameObject enemyTemplate;
         [SerializeField] private List<EnemyObject> enemies;
         [SerializeField] private List<Transform> possibleLocations;
 
@@ -45,30 +47,22 @@ namespace RPG2D.Enemy
 
         private void InstantiateEnemyFromTemplate(GameObject enemyArrangement, Transform spawnLocation)
         {
-            EnemyObject enemyTemplateToInstantiate = enemies[Random.Range(0, enemies.Count)];
-            GameObject enemyGO = new GameObject
-            {
-                name = enemyTemplateToInstantiate.EnemyName
-            };
+            EnemyObject enemyData = enemies[Random.Range(0, enemies.Count)];
+            GameObject enemyGO = Instantiate(enemyTemplate, enemyArrangement.transform);
 
-            enemyGO.transform.SetParent(enemyArrangement.transform);
+            enemyGO.name = enemyData.EnemyName;
             enemyGO.transform.position = spawnLocation.position;
-            SetupEnemyComponents(enemyTemplateToInstantiate, enemyGO);
+            SetupEnemyComponents(enemyData, enemyGO);
         }
 
         private void SetupEnemyComponents(EnemyObject enemyData, GameObject enemyGO)
         {
-            SpriteRenderer spriteRenderer = enemyGO.AddComponent<SpriteRenderer>();
-            EnemyStats enemyStats = enemyGO.AddComponent<EnemyStats>();
-            Rigidbody2D rb2d = enemyGO.AddComponent<Rigidbody2D>();
-            BoxCollider2D collider2D = enemyGO.AddComponent<BoxCollider2D>();
+            SpriteRenderer spriteRenderer = enemyGO.GetComponent<SpriteRenderer>();
+            EnemyUnit enemyUnit = enemyGO.GetComponent<EnemyUnit>();
+            BoxCollider2D collider2D = enemyGO.GetComponent<BoxCollider2D>();
 
-            spriteRenderer.sortingLayerName = "Foreground";
             spriteRenderer.sprite = enemyData.Sprite;
-            enemyStats.Stats = enemyData.Stats;
-            rb2d.bodyType = RigidbodyType2D.Dynamic;
-            rb2d.gravityScale = 0f;
-            rb2d.freezeRotation = true;
+            enemyUnit.SetupEnemyUnit(enemyData);
             collider2D.size = spriteRenderer.sprite.rect.size / 64;
         }
     }

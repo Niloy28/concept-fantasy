@@ -10,7 +10,7 @@ namespace RPG2D.Battle
         [SerializeField] private Transform playerArrangement;
         [SerializeField] private float offset = 1.5f;
 
-        private Character[] characters;
+        private PlayerUnit[] playerUnits;
         private List<GameObject> displays;
 
         private void Start()
@@ -20,23 +20,23 @@ namespace RPG2D.Battle
 
         private void InstantiateBattleStatsDisplays()
         {
-            characters = playerArrangement.GetComponentsInChildren<Character>();
+            playerUnits = playerArrangement.GetComponentsInChildren<PlayerUnit>();
             displays = new List<GameObject>();
 
-            foreach (Character character in characters)
+            foreach (var playerUnit in playerUnits)
             {
                 GameObject display = Instantiate(template, transform);
-                display.transform.position = new Vector2(character.transform.parent.position.x + offset, character.transform.parent.position.y);
-                UpdateBattleStatsDisplay(character, display);
+                display.transform.position = new Vector2(playerUnit.transform.parent.position.x + offset, playerUnit.transform.parent.position.y);
+                UpdateBattleStatsDisplay(playerUnit, display);
 
                 displays.Add(display);
             }
         }
 
-        private void UpdateBattleStatsDisplay(Character character, GameObject display)
+        private void UpdateBattleStatsDisplay(PlayerUnit playerUnit, GameObject display)
         {
-            display.transform.GetChild(0).GetComponent<TMP_Text>().text = string.Format("HP: {0}/{1}", character.CurrentHP, character.Stats.HP);
-            display.transform.GetChild(1).GetComponent<TMP_Text>().text = string.Format("MP: {0}/{1}", character.CurrentMP, character.Stats.MP);
+            display.transform.GetChild(0).GetComponent<TMP_Text>().text = string.Format("HP: {0}/{1}", playerUnit.CurrentHP, playerUnit.Stats.HP);
+            display.transform.GetChild(1).GetComponent<TMP_Text>().text = string.Format("MP: {0}/{1}", playerUnit.CurrentMP, playerUnit.Stats.MP);
         }
     }
 }

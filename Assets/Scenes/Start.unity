@@ -45730,7 +45730,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hpMean: 40
   hpVariance: 5
-  statMean: 15
+  statMean: 5
   statVariance: 1
 --- !u!4 &2123144850
 Transform:

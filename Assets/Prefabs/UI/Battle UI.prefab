@@ -1,5 +1,106 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1577035606
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1577035607}
+  - component: {fileID: 1577035608}
+  m_Layer: 5
+  m_Name: Character Stat Info
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1577035607
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1577035606}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8559468763499621466}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1577035608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1577035606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8068a41154a8304fad3a515ba008829, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  template: {fileID: 774087847042476591, guid: f29bfb173745d904693b9710dc380643, type: 3}
+  playerArrangement: {fileID: 0}
+  offset: 1.5
+--- !u!1 &2019710292
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2019710293}
+  - component: {fileID: 2019710294}
+  m_Layer: 5
+  m_Name: Selection Buttons
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2019710293
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2019710292}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8559468763499621466}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2019710294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2019710292}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7e8ba298262cf4448d1a0cafeb0750e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  selectionButtonTemplate: {fileID: 6985127421594765444, guid: 09ccf1e28d53b4740bd964cbf6943275,
+    type: 3}
 --- !u!1001 &4820760074561066927
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10,7 +111,27 @@ PrefabInstance:
     - target: {fileID: 3760383379022511081, guid: 2967698bbd401a74cab0f7278c9b739e,
         type: 3}
       propertyPath: m_Name
-      value: Canvas
+      value: Battle UI
+      objectReference: {fileID: 0}
+    - target: {fileID: 3760383379022511082, guid: 2967698bbd401a74cab0f7278c9b739e,
+        type: 3}
+      propertyPath: m_RenderMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3760383379022511082, guid: 2967698bbd401a74cab0f7278c9b739e,
+        type: 3}
+      propertyPath: m_PixelPerfect
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3760383379022511082, guid: 2967698bbd401a74cab0f7278c9b739e,
+        type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 3760383379022511082, guid: 2967698bbd401a74cab0f7278c9b739e,
+        type: 3}
+      propertyPath: m_SortingLayerID
+      value: 1095451499
       objectReference: {fileID: 0}
     - target: {fileID: 3760383379022511093, guid: 2967698bbd401a74cab0f7278c9b739e,
         type: 3}
@@ -119,3 +240,9 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2967698bbd401a74cab0f7278c9b739e, type: 3}
+--- !u!224 &8559468763499621466 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 3760383379022511093, guid: 2967698bbd401a74cab0f7278c9b739e,
+    type: 3}
+  m_PrefabInstance: {fileID: 4820760074561066927}
+  m_PrefabAsset: {fileID: 0}

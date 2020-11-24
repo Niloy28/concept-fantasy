@@ -21,6 +21,8 @@ namespace RPG2D
             CacheCharacters();
             LoadStatsModifierFromJSON();
             GenerateStatsForAllCharacters();
+
+            Destroy(gameObject);
         }
 
         private void CacheCharacters()
@@ -48,13 +50,14 @@ namespace RPG2D
         {
             Stats characterStats = character.Stats;
 
-            characterStats.hp = RNG.Random.RandomAroundMean(hpMean, hpVariance);
-            characterStats.mp = RNG.Random.RandomAroundMean(statMean, statVariance);
-            characterStats.attack = RNG.Random.RandomAroundMean(statMean, statVariance);
-            characterStats.defense = RNG.Random.RandomAroundMean(statMean, statVariance);
-            characterStats.magic = RNG.Random.RandomAroundMean(statMean, statVariance);
-            characterStats.speed = RNG.Random.RandomAroundMean(statMean, statVariance);
-            characterStats.luck = RNG.Random.RandomAroundMean(statMean, statVariance);
+            Random random = new Random();
+            characterStats.hp = random.RandomAroundMean(hpMean, hpVariance);
+            characterStats.mp = random.RandomAroundMean(statMean, statVariance);
+            characterStats.attack = random.RandomAroundMean(statMean, statVariance);
+            characterStats.defense = random.RandomAroundMean(statMean, statVariance);
+            characterStats.magic = random.RandomAroundMean(statMean, statVariance);
+            characterStats.speed = random.RandomAroundMean(statMean, statVariance);
+            characterStats.luck = random.RandomAroundMean(statMean, statVariance);
 
             StatsModifier statsModifier = modifierPairs[character.Job];
             characterStats *= statsModifier;
