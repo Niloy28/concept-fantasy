@@ -1,10 +1,10 @@
-﻿using RPG2D.Enemy;
-using UnityEngine;
+﻿using UnityEngine;
 
 namespace RPG2D.Battle
 {
     public class CreateSelectionButtons : MonoBehaviour
     {
+        [SerializeField] private Canvas battleUI;
         [SerializeField] private GameObject selectionButtonTemplate;
         [SerializeField] private Vector2 characterOffset;
 
@@ -19,25 +19,27 @@ namespace RPG2D.Battle
 
         private void AssignPlayerSelectionButtons()
         {
-            foreach (var character in FindObjectsOfType<Character>())
+            foreach (var playerUnit in FindObjectsOfType<PlayerUnit>())
             {
-                GameObject buttonGO = Instantiate(selectionButtonTemplate, transform);
-                buttonGO.name = character.CharacterName;
+                GameObject buttonGO = Instantiate(selectionButtonTemplate, battleUI.transform);
+                buttonGO.name = playerUnit.UnitName;
 
-                Vector2 screenPoint = mainCamera.WorldToScreenPoint(character.transform.position) * mainCamera.aspect;
+                Vector2 screenPoint = mainCamera.WorldToScreenPoint(playerUnit.transform.position) * mainCamera.aspect;
                 screenPoint += characterOffset;
                 buttonGO.GetComponent<RectTransform>().anchoredPosition = screenPoint;
+                buttonGO.GetComponent<BattleSelectionButton>().BattleUnit = playerUnit;
             }
         }
 
         private void AssignEnemySelectionButtons()
         {
-            foreach (var enemy in FindObjectsOfType<EnemyStats>())
+            foreach (var enemyUnit in FindObjectsOfType<EnemyUnit>())
             {
                 GameObject buttonGO = Instantiate(selectionButtonTemplate, transform);
-                buttonGO.name = enemy.name;
+                buttonGO.name = enemyUnit.UnitName;
 
-                buttonGO.GetComponent<RectTransform>().anchoredPosition = mainCamera.WorldToScreenPoint(enemy.transform.position) * mainCamera.aspect;
+                buttonGO.GetComponent<RectTransform>().anchoredPosition = mainCamera.WorldToScreenPoint(enemyUnit.transform.position) * mainCamera.aspect;
+                buttonGO.GetComponent<BattleSelectionButton>().BattleUnit = enemyUnit;
             }
         }
     }
