@@ -7,14 +7,30 @@ namespace RPG2D.Battle
     public class ActionMenu : MonoBehaviour
     {
         [SerializeField] private TMP_Text nameText;
-        [SerializeField] private Button attackButton;
-        [SerializeField] private Button magicButton;
-        [SerializeField] private Button defendButton;
-        [SerializeField] private Button runButton;
+        [SerializeField] private GameObject buttonPrefab;
+        [SerializeField] private Transform actionSubMenu;
+
+        private Button attackButton;
+        private Button magicButton;
+        private Button defendButton;
+        private Button runButton;
 
         private void PopulateActionMenu(PlayerUnit playerUnit)
         {
             nameText.text = playerUnit.UnitName;
+            SetupMenuButtons();
+        }
+
+        private void SetupMenuButtons()
+        {
+            attackButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
+            attackButton.GetComponentInChildren<TMP_Text>().text = "Attack";
+            magicButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
+            magicButton.GetComponentInChildren<TMP_Text>().text = "Magic";
+            defendButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
+            defendButton.GetComponentInChildren<TMP_Text>().text = "Defend";
+            runButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
+            runButton.GetComponentInChildren<TMP_Text>().text = "Run";
         }
 
         public void SetupActionMenuButtons(PlayerUnit playerUnit)

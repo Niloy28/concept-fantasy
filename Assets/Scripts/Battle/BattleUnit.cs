@@ -27,9 +27,14 @@ namespace RPG2D.Battle
         public Stats Stats => stats;
         public string UnitName => unitName;
 
-        protected int Attack(BattleUnit target)
+        public void Attack(BattleUnit target)
         {
-            return Mathf.FloorToInt(stats.Attack * (100 / (100 + target.stats.Defense)));
+            int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + target.Stats.Defense)));
+
+            target.CurrentHP -= damage;
+
+            BattleEvent.FireBattleUnitDamagedEvent(target.transform, damage);
+            BattleSystem.Instance.GoToNextCharacterActions();
         }
 
         protected void Defend()

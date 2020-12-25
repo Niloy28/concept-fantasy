@@ -74,7 +74,7 @@ namespace RPG2D.UI
             {
                 Button button = buttonRef.Button;
 
-                eventSystem.SetSelectedGameObject(button.gameObject);
+                button.Select();
                 if (!selectedButtons.Contains(button))
                 {
                     selectedButtons.Push(button);
@@ -199,7 +199,7 @@ namespace RPG2D.UI
                             _ = selectedButtons.Pop();
                         }
 
-                        eventSystem.SetSelectedGameObject(selectedButtons.Peek().gameObject);
+                        selectedButtons.Peek().Select();
                     }
                     catch (Exception)
                     {

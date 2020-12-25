@@ -1,4 +1,6 @@
 ﻿using System;
+using System.Collections;
+using UnityEngine;
 
 namespace RPG2D.Battle
 {
@@ -8,6 +10,8 @@ namespace RPG2D.Battle
         public static event Action OnBattleLoopStarted;
 
         public static event Action<PlayerUnit> OnAttackButtonPressed;
+
+        public static event Action<Transform, int> OnBattleUnitDamaged;
 
         public static void FireBattleInitiatedEvent()
         {
@@ -21,6 +25,11 @@ namespace RPG2D.Battle
         public static void FireAttackButtonPressedEvent(PlayerUnit playerUnit)
         {
             OnAttackButtonPressed?.Invoke(playerUnit);
+        }
+
+        public static void FireBattleUnitDamagedEvent(Transform transform, int damage)
+        {
+            OnBattleUnitDamaged?.Invoke(transform, damage);
         }
     }
 }

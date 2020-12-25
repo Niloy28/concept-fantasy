@@ -28,7 +28,7 @@ namespace RPG2D.Battle
                 buttonGO.GetComponent<RectTransform>().anchoredPosition = mainCamera.WorldToScreenPoint(battleUnit.transform.position);
                 BattleSelectionButton battleSelectionButton = buttonGO.GetComponent<BattleSelectionButton>();
                 battleSelectionButton.BattleUnit = battleUnit;
-                battleSelectionButton.onClick.AddListener(() => BattleSystem.Instance.GoToNextCharacterActions());
+                battleSelectionButton.onClick.AddListener(() => actionInitiator.Attack(battleSelectionButton.BattleUnit));
 
                 if (isFirstUnit)
                 {

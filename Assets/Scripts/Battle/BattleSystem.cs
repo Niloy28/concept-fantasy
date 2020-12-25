@@ -92,7 +92,7 @@ namespace RPG2D.Battle
         {
             foreach (var enemyUnit in enemyUnits)
             {
-                Debug.Log(enemyUnit.UnitName);
+                
             }
 
             if (playerUnits.Length > 0)
