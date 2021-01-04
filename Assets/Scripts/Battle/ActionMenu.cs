@@ -41,10 +41,10 @@ namespace RPG2D.Battle
             attackButton.onClick.AddListener(() => SelectEnemyUnitToAttack(playerUnit));
         }
 
-        private void SelectEnemyUnitToAttack(PlayerUnit playerUnit)
+        private void SelectEnemyUnitToAttack(PlayerUnit attackInitiator)
         {
             gameObject.SetActive(false);
-            BattleEvent.FireAttackButtonPressedEvent(playerUnit);
+            BattleEvent.FireAttackButtonPressedEvent(attackInitiator);
         }
     }
 }

@@ -1,4 +1,5 @@
 ﻿using UnityEngine;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 
@@ -108,10 +109,10 @@ namespace RPG2D.Battle
 
         private void PlayerTurn()
         {
-            GoToNextCharacterActions();
+            StartCoroutine(GoToNextCharacterActions());
         }
 
-        public void GoToNextCharacterActions()
+        public IEnumerator GoToNextCharacterActions()
         {
             ClearOldButtons();
 
@@ -125,6 +126,8 @@ namespace RPG2D.Battle
             }
             else
             {
+                yield return StartCoroutine(PlayerCommandManager.Instance.ExecuteCommands());
+
                 if (enemyUnits.Length > 0)
                 {
                     BattleEventManager.Instance.BattleState = BattleState.EnemyTurn;

@@ -12,7 +12,6 @@ namespace RPG2D.Battle
         protected void Start()
         {
             mainCamera = Camera.main;
-            AssignBattleUnits();
         }
 
         protected abstract void AssignBattleUnits();
@@ -21,6 +20,7 @@ namespace RPG2D.Battle
         {
             bool isFirstUnit = true;
 
+            AssignBattleUnits();
             foreach (var battleUnit in battleUnits)
             {
                 GameObject buttonGO = Instantiate(battleSelectionButtonPrefab, transform);
@@ -28,7 +28,8 @@ namespace RPG2D.Battle
                 buttonGO.GetComponent<RectTransform>().anchoredPosition = mainCamera.WorldToScreenPoint(battleUnit.transform.position);
                 BattleSelectionButton battleSelectionButton = buttonGO.GetComponent<BattleSelectionButton>();
                 battleSelectionButton.BattleUnit = battleUnit;
-                battleSelectionButton.onClick.AddListener(() => actionInitiator.Attack(battleSelectionButton.BattleUnit));
+                battleSelectionButton.onClick.AddListener(() => PlayerCommandManager.Instance.PlayerCommands.Enqueue(new AttackCommand(actionInitiator, battleUnit)));
+                battleSelectionButton.onClick.AddListener(() => StartCoroutine(BattleSystem.Instance.GoToNextCharacterActions()));
 
                 if (isFirstUnit)
                 {

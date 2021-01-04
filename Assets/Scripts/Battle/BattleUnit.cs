@@ -5,6 +5,7 @@ namespace RPG2D.Battle
     public abstract class BattleUnit : MonoBehaviour
     {
         protected Stats stats;
+        private bool isDefending;
         protected string unitName;
         protected int currentHP;
         protected int currentMP;
@@ -34,12 +35,25 @@ namespace RPG2D.Battle
             target.CurrentHP -= damage;
 
             BattleEvent.FireBattleUnitDamagedEvent(target.transform, damage);
-            BattleSystem.Instance.GoToNextCharacterActions();
+            if (target.currentHP == 0)
+            {
+                Destroy(target.gameObject, 1f);
+            }
         }
 
         protected void Defend()
         {
-            stats.defense *= (int)1.5f;
+            isDefending = true;
+        }
+
+        private void OnEnable()
+        {
+            
+        }
+
+        private void OnDisable()
+        {
+            
         }
     }
 }
