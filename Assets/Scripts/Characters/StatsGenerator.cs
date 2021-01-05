@@ -1,5 +1,6 @@
 ﻿using Newtonsoft.Json;
 using UnityEngine;
+using RPG2D.RNG;
 
 namespace RPG2D
 {
@@ -50,14 +51,13 @@ namespace RPG2D
         {
             Stats characterStats = character.Stats;
 
-            Random random = new Random();
-            characterStats.hp = random.RandomAroundMean(hpMean, hpVariance);
-            characterStats.mp = random.RandomAroundMean(statMean, statVariance);
-            characterStats.attack = random.RandomAroundMean(statMean, statVariance);
-            characterStats.defense = random.RandomAroundMean(statMean, statVariance);
-            characterStats.magic = random.RandomAroundMean(statMean, statVariance);
-            characterStats.speed = random.RandomAroundMean(statMean, statVariance);
-            characterStats.luck = random.RandomAroundMean(statMean, statVariance);
+            characterStats.hp = RNGHelper.RandomAroundMean(hpMean, hpVariance);
+            characterStats.mp = RNGHelper.RandomAroundMean(statMean, statVariance);
+            characterStats.attack = RNGHelper.RandomAroundMean(statMean, statVariance);
+            characterStats.defense = RNGHelper.RandomAroundMean(statMean, statVariance);
+            characterStats.magic = RNGHelper.RandomAroundMean(statMean, statVariance);
+            characterStats.speed = RNGHelper.RandomAroundMean(statMean, statVariance);
+            characterStats.luck = RNGHelper.RandomAroundMean(statMean, statVariance);
 
             StatsModifier statsModifier = modifierPairs[character.Job];
             characterStats *= statsModifier;

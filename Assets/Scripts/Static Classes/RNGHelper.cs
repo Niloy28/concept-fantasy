@@ -1,6 +1,6 @@
 ﻿namespace RPG2D.RNG
 {
-    public static class Random
+    public static class RNGHelper
     {
         public static int RandomAroundMean(int mean, int variance)
         {
