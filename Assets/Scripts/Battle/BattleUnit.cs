@@ -5,7 +5,7 @@ namespace RPG2D.Battle
     public abstract class BattleUnit : MonoBehaviour
     {
         protected Stats stats;
-        private bool isDefending;
+        protected bool isDefending;
         protected string unitName;
         protected int currentHP;
         protected int currentMP;
@@ -31,29 +31,26 @@ namespace RPG2D.Battle
         public void Attack(BattleUnit target)
         {
             int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + target.Stats.Defense)));
-
-            target.CurrentHP -= damage;
-
-            BattleEvent.FireBattleUnitDamagedEvent(target.transform, damage);
-            if (target.currentHP == 0)
+            if (target != null)
             {
-                Destroy(target.gameObject, 1f);
+                if (target.CurrentHP != 0)
+                {
+                    BattleTooltipSpawner.Instance.ShowDamageNumber(target, damage);
+                    BattleDialogueSpawner.Instance.SpawnAttackDialogue(this, target);
+                }
+                
+                target.CurrentHP -= damage;
+                if (target.currentHP == 0)
+                {
+                    Destroy(target.gameObject, 1f);
+                }
             }
+            // todo: add auto enemy switching
         }
 
         protected void Defend()
         {
             isDefending = true;
-        }
-
-        private void OnEnable()
-        {
-            
-        }
-
-        private void OnDisable()
-        {
-            
         }
     }
 }

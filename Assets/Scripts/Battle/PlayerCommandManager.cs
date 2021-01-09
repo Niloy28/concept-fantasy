@@ -35,7 +35,9 @@ namespace RPG2D.Battle
                 if (currentPlayerCommand == null || currentPlayerCommand.IsFinished)
                 {
                     currentPlayerCommand = PlayerCommands.Dequeue();
-                    yield return StartCoroutine(currentPlayerCommand.Execute());
+                    currentPlayerCommand.Execute();
+                    yield return new WaitForSecondsRealtime(currentPlayerCommand.CommandDelay);
+                    currentPlayerCommand.MarkAsFinished();
                 }
             }
         }

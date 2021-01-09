@@ -1,5 +1,6 @@
 ﻿using RPG2D.Input;
 using RPG2D.Item;
+using RPG2D.NPC;
 using System;
 using System.Collections.Generic;
 using UnityEngine;

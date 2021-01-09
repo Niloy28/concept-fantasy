@@ -7,27 +7,43 @@ namespace RPG2D.Battle
     {
         [SerializeField] private GameObject canvasElement;
         [SerializeField] private GameObject damageTextPrefab;
+        [SerializeField] private float damageTextDuration = 1f;
         [SerializeField] private GameObject UIHolderPrefab;
 
-        private void ShowDamageNumber(Transform spawnPoint, int damage)
+        public static BattleTooltipSpawner Instance { get; private set; }
+
+        private void Awake()
         {
+            ImplementSingleton();
+        }
+
+        private void ImplementSingleton()
+        {
+            if (Instance == null)
+            {
+                Instance = this;
+            }
+            else
+            {
+                Destroy(gameObject);
+            }
+        }
+
+        public void ShowDamageNumber(BattleUnit battleUnit, int damage)
+        {
+            // check battle unit's HP to only spawn damage number on alive units
+            if (battleUnit.CurrentHP == 0)
+            {
+                return;
+            }
+
             var damageTextParent = Instantiate(UIHolderPrefab, canvasElement.transform);
             var damageText = Instantiate(damageTextPrefab, damageTextParent.transform);
-            damageTextParent.GetComponent<RectTransform>().anchoredPosition = Camera.main.WorldToScreenPoint(spawnPoint.position);
+            damageTextParent.GetComponent<RectTransform>().anchoredPosition = Camera.main.WorldToScreenPoint(battleUnit.transform.position);
 
             damageText.GetComponent<TMP_Text>().text = damage.ToString();
 
-            Destroy(damageTextParent, 1f);
-        }
-
-        private void OnEnable()
-        {
-            BattleEvent.OnBattleUnitDamaged += ShowDamageNumber;
-        }
-
-        private void OnDisable()
-        {
-            BattleEvent.OnBattleUnitDamaged -= ShowDamageNumber;
+            Destroy(damageTextParent, damageTextDuration);
         }
     }
 }

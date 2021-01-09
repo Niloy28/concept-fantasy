@@ -1,14 +1,13 @@
-﻿using System.Collections;
-using UnityEngine;
-
-namespace RPG2D.Battle
+﻿namespace RPG2D.Battle
 {
     public class AttackCommand : BattleCommand
     {
+        private readonly BattleUnit initiator;
+        private readonly BattleUnit target;
+
         private bool isFinished;
 
-        private BattleUnit initiator;
-        private BattleUnit target;
+        public override float CommandDelay { get; } = 1f;
 
         public AttackCommand(BattleUnit initiator, BattleUnit target)
         {
@@ -18,11 +17,15 @@ namespace RPG2D.Battle
 
         public override bool IsFinished => isFinished;
 
-        public override IEnumerator Execute()
+        public override void Execute()
         {
             initiator.Attack(target);
 
-            yield return new WaitForSecondsRealtime(1f);
+            isFinished = true;
+        }
+
+        public override void MarkAsFinished()
+        {
             isFinished = true;
         }
     }

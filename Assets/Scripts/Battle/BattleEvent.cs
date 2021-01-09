@@ -10,8 +10,6 @@ namespace RPG2D.Battle
 
         public static event Action<PlayerUnit> OnAttackButtonPressed;
 
-        public static event Action<Transform, int> OnBattleUnitDamaged;
-
         public static void FireBattleInitiatedEvent()
         {
             OnBattleInitiated?.Invoke();
@@ -24,11 +22,6 @@ namespace RPG2D.Battle
         public static void FireAttackButtonPressedEvent(PlayerUnit playerUnit)
         {
             OnAttackButtonPressed?.Invoke(playerUnit);
-        }
-
-        public static void FireBattleUnitDamagedEvent(Transform transform, int damage)
-        {
-            OnBattleUnitDamaged?.Invoke(transform, damage);
         }
     }
 }

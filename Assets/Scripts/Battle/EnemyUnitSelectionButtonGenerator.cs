@@ -2,7 +2,7 @@
 {
     public class EnemyUnitSelectionButtonGenerator : BattleUnitSelectionButtonGenerator
     {
-        protected override void AssignBattleUnits()
+        protected override void AssignAliveBattleUnits()
         {
             battleUnits = FindObjectsOfType<EnemyUnit>();
         }

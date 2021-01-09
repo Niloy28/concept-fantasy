@@ -1,33 +1,33 @@
-﻿using RPG2D.NPC;
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
-public class NPCMovementManager : MonoBehaviour
+namespace RPG2D.NPC
 {
-    private NPCMovement[] movements;
-    
-    public static NPCMovementManager Instance { get; private set; }
-
-    private void ImplementSingleton()
+    public class NPCMovementManager : MonoBehaviour
     {
-        if (Instance == null)
+        private NPCMovement[] movements;
+
+        public static NPCMovementManager Instance { get; private set; }
+
+        private void ImplementSingleton()
         {
-            Instance = this;
+            if (Instance == null)
+            {
+                Instance = this;
+            }
         }
-    }
 
-    private void Awake()
-    {
-        ImplementSingleton();
-        movements = FindObjectsOfType<NPCMovement>();
-    }
-
-    public void DisableAllNPCMovement()
-    {
-        foreach (NPCMovement movement in movements)
+        private void Awake()
         {
-            movement.DisableMovement();
+            ImplementSingleton();
+            movements = FindObjectsOfType<NPCMovement>();
+        }
+
+        public void DisableAllNPCMovement()
+        {
+            foreach (NPCMovement movement in movements)
+            {
+                movement.DisableMovement();
+            }
         }
     }
 }
