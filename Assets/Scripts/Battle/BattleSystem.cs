@@ -10,8 +10,9 @@ namespace RPG2D.Battle
         [SerializeField] private GameObject actionMenuPrefab;
         [SerializeField] private Canvas battleUI;
 
-        private EnemyUnit[] enemyUnits;
-        private PlayerUnit[] playerUnits;
+        private BattleState battleState;
+        private List<EnemyUnit> enemyUnits;
+        private List<PlayerUnit> playerUnits;
         private Queue<PlayerUnit> orderedPlayerUnits;
 
         public static BattleSystem Instance { get; private set; }
@@ -35,14 +36,16 @@ namespace RPG2D.Battle
 
         private void Start()
         {
-            playerUnits = FindObjectsOfType<PlayerUnit>();
-            enemyUnits = FindObjectsOfType<EnemyUnit>();
+            DetermineFirstTurn();
+            StartBattleLoop();
         }
 
         private void DetermineFirstTurn()
         {
             int enemySpeedTotal = 0;
             int playerSpeedTotal = 0;
+
+            GetAliveBattleUnits();
 
             foreach (var enemyUnit in enemyUnits)
             {
@@ -57,17 +60,25 @@ namespace RPG2D.Battle
             int randNum = Random.Range(playerSpeedAdvantage, playerSpeedTotal);
             if (randNum >= Random.Range(playerSpeedAdvantage, enemySpeedTotal))
             {
-                BattleEventManager.Instance.BattleState = BattleState.PlayerTurn;
+                battleState = BattleState.PlayerTurn;
             }
             else
             {
-                BattleEventManager.Instance.BattleState = BattleState.EnemyTurn;
+                battleState = BattleState.EnemyTurn;
             }
+        }
+
+        private void GetAliveBattleUnits()
+        {
+            playerUnits = FindObjectsOfType<PlayerUnit>().ToList();
+            enemyUnits = FindObjectsOfType<EnemyUnit>().ToList();
         }
 
         private void StartBattleLoop()
         {
-            BattleState startingState = BattleEventManager.Instance.BattleState;
+            BattleState startingState = battleState;
+
+            GetAliveBattleUnits();
             orderedPlayerUnits = new Queue<PlayerUnit>(playerUnits.Where(playerUnit => playerUnit.CurrentHP > 0).OrderBy(playerUnit => playerUnit.Stats.Speed));
 
             if (startingState == BattleState.PlayerTurn)
@@ -86,7 +97,14 @@ namespace RPG2D.Battle
 
         private void HandleBattleEnd()
         {
-            throw new System.NotImplementedException();
+            if (battleState == BattleState.Won)
+            {
+                Debug.Log("yippee the player won");
+            }
+            else if (battleState == BattleState.Lost)
+            {
+                Debug.Log("boohoo the player lost");
+            }
         }
 
         private void EnemyTurn()
@@ -96,13 +114,13 @@ namespace RPG2D.Battle
                 
             }
 
-            if (playerUnits.Length > 0)
+            if (playerUnits.Count > 0)
             {
-                BattleEventManager.Instance.BattleState = BattleState.PlayerTurn;
+                battleState = BattleState.PlayerTurn;
             }
             else
             {
-                BattleEventManager.Instance.BattleState = BattleState.Lost;
+                battleState = BattleState.Lost;
             }
             StartBattleLoop();
         }
@@ -128,13 +146,13 @@ namespace RPG2D.Battle
             {
                 yield return StartCoroutine(PlayerCommandManager.Instance.ExecuteCommands());
 
-                if (enemyUnits.Length > 0)
+                if (enemyUnits.Count > 0)
                 {
-                    BattleEventManager.Instance.BattleState = BattleState.EnemyTurn;
+                    battleState = BattleState.EnemyTurn;
                 }
                 else
                 {
-                    BattleEventManager.Instance.BattleState = BattleState.Won;
+                    battleState = BattleState.Won;
                 }
                 StartBattleLoop();
             }
@@ -152,16 +170,41 @@ namespace RPG2D.Battle
             }
         }
 
+        public void RemoveBattleUnit(BattleUnit battleUnit)
+        {
+            if (battleUnit is EnemyUnit)
+            {
+                enemyUnits.Remove(battleUnit as EnemyUnit);
+            }
+            else if (battleUnit is PlayerUnit)
+            {
+                playerUnits.Remove(battleUnit as PlayerUnit);
+            }
+
+            CheckBattleEnd();
+        }
+
+        private void CheckBattleEnd()
+        {
+            if (enemyUnits.Count == 0)
+            {
+                battleState = BattleState.Won;
+            }
+            else if (playerUnits.Count == 0)
+            {
+                battleState = BattleState.Lost;
+            }
+            HandleBattleEnd();
+        }
+
         private void OnEnable()
         {
-            BattleEvent.OnBattleInitiated += DetermineFirstTurn;
-            BattleEvent.OnBattleLoopStarted += StartBattleLoop;
+            BattleEvent.OnBattleUnitDown += RemoveBattleUnit;
         }
 
         private void OnDisable()
         {
-            BattleEvent.OnBattleInitiated -= DetermineFirstTurn;
-            BattleEvent.OnBattleLoopStarted -= StartBattleLoop;
+            BattleEvent.OnBattleUnitDown -= RemoveBattleUnit;
         }
     }
 }

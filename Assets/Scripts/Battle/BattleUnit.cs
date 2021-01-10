@@ -42,6 +42,7 @@ namespace RPG2D.Battle
                 target.CurrentHP -= damage;
                 if (target.currentHP == 0)
                 {
+                    BattleEvent.FireBattleUnitDownEvent(target);
                     Destroy(target.gameObject, 1f);
                 }
             }
