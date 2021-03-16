@@ -2,6 +2,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
+using RPG2D.AI;
 
 namespace RPG2D.Battle
 {
@@ -111,8 +112,16 @@ namespace RPG2D.Battle
         {
             foreach (var enemyUnit in enemyUnits)
             {
-                
+                enemyUnit.GetComponentInChildren<EnemyAgent>().RequestAction();
             }
+            StartCoroutine(ExecuteEnemyCommands());
+
+        }
+
+        private IEnumerator ExecuteEnemyCommands()
+        {
+            yield return new WaitForSecondsRealtime(2f);
+            yield return StartCoroutine(EnemyCommandManager.Instance.ExecuteCommands());
 
             if (playerUnits.Count > 0)
             {
@@ -179,6 +188,7 @@ namespace RPG2D.Battle
             else if (battleUnit is PlayerUnit)
             {
                 playerUnits.Remove(battleUnit as PlayerUnit);
+                battleUnit.GetComponent<SpriteRenderer>().color = Color.black;
             }
 
             CheckBattleEnd();

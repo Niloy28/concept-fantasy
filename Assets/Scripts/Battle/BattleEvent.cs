@@ -5,8 +5,14 @@ namespace RPG2D.Battle
 {
     public static class BattleEvent
     {
+        public static event Action<PlayerUnit> OnPlayerUnitDamaged;
         public static event Action<PlayerUnit> OnAttackButtonPressed;
         public static event Action<BattleUnit> OnBattleUnitDown;
+
+        public static void FirePlayerUnitDamagedEvent(PlayerUnit playerUnit)
+        {
+            OnPlayerUnitDamaged?.Invoke(playerUnit);
+        }
 
         public static void FireAttackButtonPressedEvent(PlayerUnit playerUnit)
         {

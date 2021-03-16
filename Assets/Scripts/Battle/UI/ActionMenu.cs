@@ -15,13 +15,21 @@ namespace RPG2D.Battle
         private Button defendButton;
         private Button runButton;
 
+        public void SetupActionMenuButtons(PlayerUnit playerUnit)
+        {
+            PopulateActionMenu(playerUnit);
+            attackButton.Select();
+
+            attackButton.onClick.AddListener(() => SelectEnemyUnitToAttack(playerUnit));
+        }
+
         private void PopulateActionMenu(PlayerUnit playerUnit)
         {
             nameText.text = playerUnit.UnitName;
-            SetupMenuButtons();
+            InstantiateMenuButtons();
         }
 
-        private void SetupMenuButtons()
+        private void InstantiateMenuButtons()
         {
             attackButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
             attackButton.GetComponentInChildren<TMP_Text>().text = "Attack";
@@ -31,14 +39,6 @@ namespace RPG2D.Battle
             defendButton.GetComponentInChildren<TMP_Text>().text = "Defend";
             runButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
             runButton.GetComponentInChildren<TMP_Text>().text = "Run";
-        }
-
-        public void SetupActionMenuButtons(PlayerUnit playerUnit)
-        {
-            PopulateActionMenu(playerUnit);
-            attackButton.Select();
-
-            attackButton.onClick.AddListener(() => SelectEnemyUnitToAttack(playerUnit));
         }
 
         private void SelectEnemyUnitToAttack(PlayerUnit attackInitiator)

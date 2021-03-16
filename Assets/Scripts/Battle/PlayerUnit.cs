@@ -1,4 +1,5 @@
-﻿using RPG2D.Item;
+﻿using UnityEngine;
+using RPG2D.Item;
 
 namespace RPG2D.Battle
 {
@@ -15,6 +16,17 @@ namespace RPG2D.Battle
             CurrentHP = characterData.CurrentHP;
             CurrentMP = characterData.CurrentMP;
             equips = characterData.Equips;
+        }
+
+        protected override void HandleBattleUnitDeath()
+        {
+            BattleSystem.Instance.RemoveBattleUnit(this);
+        }
+
+        protected override void SpawnDamageInfo(BattleUnit initiator, int damage)
+        {
+            base.SpawnDamageInfo(initiator, damage);
+            BattleEvent.FirePlayerUnitDamagedEvent(this);
         }
     }
 }

@@ -30,26 +30,35 @@ namespace RPG2D.Battle
 
         public void Attack(BattleUnit target)
         {
-            int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + target.Stats.Defense)));
+            isDefending = false;
+            int targetDefense = target.isDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
+            int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
+
             if (target != null)
             {
                 if (target.CurrentHP != 0)
                 {
-                    BattleTooltipSpawner.Instance.ShowDamageNumber(target, damage);
-                    BattleDialogueSpawner.Instance.SpawnAttackDialogue(this, target);
+                    target.SpawnDamageInfo(this, damage);
                 }
-                
+
                 target.CurrentHP -= damage;
-                if (target.currentHP == 0)
+                if (target.CurrentHP == 0)
                 {
-                    BattleEvent.FireBattleUnitDownEvent(target);
-                    Destroy(target.gameObject, 1f);
+                    target.HandleBattleUnitDeath();
                 }
             }
-            // todo: add auto enemy switching
+            // todo: add auto target switching
         }
 
-        protected void Defend()
+        protected virtual void SpawnDamageInfo(BattleUnit initiator, int damage)
+        {
+            BattleTooltipSpawner.Instance.ShowDamageNumber(this, damage);
+            BattleDialogueSpawner.Instance.SpawnAttackDialogue(initiator, this);
+        }
+
+        protected abstract void HandleBattleUnitDeath();
+
+        public void Defend()
         {
             isDefending = true;
         }

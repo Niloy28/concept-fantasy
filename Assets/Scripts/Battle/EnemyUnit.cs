@@ -1,4 +1,5 @@
-﻿using RPG2D.Enemy;
+﻿using UnityEngine;
+using RPG2D.Enemy;
 
 namespace RPG2D.Battle
 {
@@ -10,6 +11,12 @@ namespace RPG2D.Battle
             stats = enemyObject.Stats;
             CurrentHP = Stats.HP;
             CurrentMP = Stats.MP;
+        }
+
+        protected override void HandleBattleUnitDeath()
+        {
+            BattleSystem.Instance.RemoveBattleUnit(this);
+            Destroy(gameObject, 1f);
         }
     }
 }

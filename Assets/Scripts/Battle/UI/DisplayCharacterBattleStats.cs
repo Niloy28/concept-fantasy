@@ -11,7 +11,7 @@ namespace RPG2D.Battle
         [SerializeField] private float offset = 1.5f;
 
         private PlayerUnit[] playerUnits;
-        private List<GameObject> displays;
+        private Dictionary<PlayerUnit, GameObject> displays;
 
         private void Start()
         {
@@ -21,22 +21,33 @@ namespace RPG2D.Battle
         private void InstantiateBattleStatsDisplays()
         {
             playerUnits = playerArrangement.GetComponentsInChildren<PlayerUnit>();
-            displays = new List<GameObject>();
+            displays = new Dictionary<PlayerUnit, GameObject>();
 
             foreach (var playerUnit in playerUnits)
             {
                 GameObject display = Instantiate(template, transform);
                 display.transform.position = new Vector2(playerUnit.transform.parent.position.x + offset, playerUnit.transform.parent.position.y);
-                UpdateBattleStatsDisplay(playerUnit, display);
+                displays.Add(playerUnit, display);
 
-                displays.Add(display);
+                UpdateBattleStatsDisplay(playerUnit);
             }
         }
 
-        private void UpdateBattleStatsDisplay(PlayerUnit playerUnit, GameObject display)
+        private void UpdateBattleStatsDisplay(PlayerUnit playerUnit)
         {
+            GameObject display = displays[playerUnit];
             display.transform.GetChild(0).GetComponent<TMP_Text>().text = string.Format("HP: {0}/{1}", playerUnit.CurrentHP, playerUnit.Stats.HP);
             display.transform.GetChild(1).GetComponent<TMP_Text>().text = string.Format("MP: {0}/{1}", playerUnit.CurrentMP, playerUnit.Stats.MP);
+        }
+
+        private void OnEnable()
+        {
+            BattleEvent.OnPlayerUnitDamaged += UpdateBattleStatsDisplay;
+        }
+
+        private void OnDisable()
+        {
+            BattleEvent.OnPlayerUnitDamaged -= UpdateBattleStatsDisplay;
         }
     }
 }
