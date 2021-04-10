@@ -1,5 +1,4 @@
-﻿using UnityEngine;
-using RPG2D.Item;
+﻿using RPG2D.Item;
 
 namespace RPG2D.Battle
 {

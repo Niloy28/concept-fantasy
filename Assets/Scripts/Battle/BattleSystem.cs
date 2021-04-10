@@ -71,7 +71,7 @@ namespace RPG2D.Battle
 
         private void GetAliveBattleUnits()
         {
-            playerUnits = FindObjectsOfType<PlayerUnit>().ToList();
+            playerUnits = FindObjectsOfType<PlayerUnit>().Where(playerUnit => playerUnit.CurrentHP > 0).ToList();
             enemyUnits = FindObjectsOfType<EnemyUnit>().ToList();
         }
 
@@ -112,7 +112,8 @@ namespace RPG2D.Battle
         {
             foreach (var enemyUnit in enemyUnits)
             {
-                enemyUnit.GetComponentInChildren<EnemyAgent>().RequestAction();
+                EnemyAgent enemyAgent = enemyUnit.GetComponentInChildren<EnemyAgent>();
+                enemyAgent.RequestDecision();
             }
             StartCoroutine(ExecuteEnemyCommands());
 

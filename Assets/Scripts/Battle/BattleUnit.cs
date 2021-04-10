@@ -28,7 +28,7 @@ namespace RPG2D.Battle
         public Stats Stats => stats;
         public string UnitName => unitName;
 
-        public void Attack(BattleUnit target)
+        public virtual void Attack(BattleUnit target)
         {
             isDefending = false;
             int targetDefense = target.isDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
@@ -38,10 +38,10 @@ namespace RPG2D.Battle
             {
                 if (target.CurrentHP != 0)
                 {
+                    target.CurrentHP -= damage;
                     target.SpawnDamageInfo(this, damage);
                 }
 
-                target.CurrentHP -= damage;
                 if (target.CurrentHP == 0)
                 {
                     target.HandleBattleUnitDeath();

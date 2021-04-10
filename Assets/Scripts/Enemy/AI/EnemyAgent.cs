@@ -2,17 +2,24 @@ using RPG2D.Battle;
 using Unity.MLAgents;
 using Unity.MLAgents.Sensors;
 using UnityEngine;
+using System.Linq;
+using System.Collections.Generic;
 
 namespace RPG2D.AI
 {
     public class EnemyAgent : Agent
     {
-        private PlayerUnit[] playerUnits;
+        private List<PlayerUnit> playerUnits;
         private EnemyUnit enemyUnitComp;
 
         public override void Initialize()
         {
-            playerUnits = FindObjectsOfType<PlayerUnit>();
+            GetAlivePlayerUnits();
+        }
+
+        private void GetAlivePlayerUnits()
+        {
+            playerUnits = FindObjectsOfType<PlayerUnit>().Where(playerUnit => playerUnit.CurrentHP > 0).ToList();
         }
 
         public override void OnEpisodeBegin()
