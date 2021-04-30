@@ -30,6 +30,9 @@ namespace RPG2D.Battle
                 BattleSelectionButton battleSelectionButton = buttonGO.GetComponent<BattleSelectionButton>();
                 battleSelectionButton.BattleUnit = battleUnit;
 
+                // to-do:
+                // add switch case here to generate commands for other actions
+                // modify ActionMenu.cs to add the other actions
                 BattleCommand command = new AttackCommand(actionInitiator, battleUnit);
                 battleSelectionButton.onClick.AddListener(() => PlayerCommandManager.Instance.PlayerCommands.Enqueue(command));
                 battleSelectionButton.onClick.AddListener(() => StartCoroutine(BattleSystem.Instance.GoToNextCharacterActions()));

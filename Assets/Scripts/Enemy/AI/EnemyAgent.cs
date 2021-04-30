@@ -14,31 +14,27 @@ namespace RPG2D.AI
 
         public override void Initialize()
         {
-            GetAlivePlayerUnits();
-        }
-
-        private void GetAlivePlayerUnits()
-        {
-            playerUnits = FindObjectsOfType<PlayerUnit>().Where(playerUnit => playerUnit.CurrentHP > 0).ToList();
         }
 
         public override void OnEpisodeBegin()
         {
-            enemyUnitComp = GetComponentInParent<EnemyUnit>();
-            Reset();
+            base.OnEpisodeBegin();
         }
 
-        private void Reset()
+        private void GetPlayerUnits()
         {
-            Debug.Log("Agent Started.");
+            playerUnits = FindObjectsOfType<PlayerUnit>().ToList();
         }
 
         public override void CollectObservations(VectorSensor sensor)
         {
+            sensor.AddObservation(enemyUnitComp.CurrentHP);
+            sensor.AddObservation(enemyUnitComp.Stats.Attack);
+
+            GetPlayerUnits();
             foreach (var unit in playerUnits)
             {
                 sensor.AddObservation(unit.CurrentHP);
-                sensor.AddObservation(unit.CurrentMP);
                 sensor.AddObservation(unit.Stats.Attack);
                 sensor.AddObservation(unit.Stats.Defense);
             }
@@ -69,9 +65,9 @@ namespace RPG2D.AI
             EnemyCommandManager.Instance.EnemyCommands.Enqueue(battleCommand);
         }
 
-        public override void Heuristic(float[] actionsOut)
+        public void FeedEnemyUnitToBrain(EnemyUnit enemyUnit)
         {
-
+            enemyUnitComp = enemyUnit;
         }
     }
 }

@@ -8,13 +8,19 @@ namespace RPG2D.Battle
 {
     public class BattleSystem : MonoBehaviour
     {
+        [SerializeField] private bool isTraining = true;
         [SerializeField] private GameObject actionMenuPrefab;
         [SerializeField] private Canvas battleUI;
 
         private BattleState battleState;
+
+        // maintain all lists of units in the battle
         private List<EnemyUnit> enemyUnits;
         private List<PlayerUnit> playerUnits;
+        private List<PlayerUnit> deadPlayerUnits;
         private Queue<PlayerUnit> orderedPlayerUnits;
+
+        private EnemyAgent enemyBrain;
 
         public static BattleSystem Instance { get; private set; }
 
@@ -37,6 +43,9 @@ namespace RPG2D.Battle
 
         private void Start()
         {
+            deadPlayerUnits = new List<PlayerUnit>();
+            enemyBrain = FindObjectOfType<EnemyAgent>();
+
             DetermineFirstTurn();
             StartBattleLoop();
         }
@@ -72,7 +81,7 @@ namespace RPG2D.Battle
         private void GetAliveBattleUnits()
         {
             playerUnits = FindObjectsOfType<PlayerUnit>().Where(playerUnit => playerUnit.CurrentHP > 0).ToList();
-            enemyUnits = FindObjectsOfType<EnemyUnit>().ToList();
+            enemyUnits = FindObjectsOfType<EnemyUnit>().ToList();   // enemies will be alive at the start since they are spawned
         }
 
         private void StartBattleLoop()
@@ -88,7 +97,7 @@ namespace RPG2D.Battle
             }
             else if (startingState == BattleState.EnemyTurn)
             {
-                EnemyTurn();
+                StartCoroutine(EnemyTurn());
             }
             else
             {
@@ -106,23 +115,17 @@ namespace RPG2D.Battle
             {
                 Debug.Log("boohoo the player lost");
             }
+            FindObjectOfType<EnemyAgent>().EndEpisode();
         }
 
-        private void EnemyTurn()
+        private IEnumerator EnemyTurn()
         {
             foreach (var enemyUnit in enemyUnits)
             {
-                EnemyAgent enemyAgent = enemyUnit.GetComponentInChildren<EnemyAgent>();
-                enemyAgent.RequestDecision();
+                enemyBrain.FeedEnemyUnitToBrain(enemyUnit);
+                enemyBrain.RequestDecision();
+                yield return StartCoroutine(ExecuteEnemyCommands());
             }
-            StartCoroutine(ExecuteEnemyCommands());
-
-        }
-
-        private IEnumerator ExecuteEnemyCommands()
-        {
-            yield return new WaitForSecondsRealtime(2f);
-            yield return StartCoroutine(EnemyCommandManager.Instance.ExecuteCommands());
 
             if (playerUnits.Count > 0)
             {
@@ -133,6 +136,13 @@ namespace RPG2D.Battle
                 battleState = BattleState.Lost;
             }
             StartBattleLoop();
+        }
+
+        private IEnumerator ExecuteEnemyCommands()
+        {
+            yield return new WaitForSecondsRealtime(2f);
+            yield return StartCoroutine(EnemyCommandManager.Instance.ExecuteCommands());
+
         }
 
         private void PlayerTurn()
@@ -189,6 +199,7 @@ namespace RPG2D.Battle
             else if (battleUnit is PlayerUnit)
             {
                 playerUnits.Remove(battleUnit as PlayerUnit);
+                deadPlayerUnits.Add(battleUnit as PlayerUnit);
                 battleUnit.GetComponent<SpriteRenderer>().color = Color.black;
             }
 

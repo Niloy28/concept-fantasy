@@ -1,10 +1,29 @@
-﻿using UnityEngine;
-using RPG2D.Enemy;
+﻿using RPG2D.Enemy;
+using RPG2D.AI;
+using UnityEngine;
 
 namespace RPG2D.Battle
 {
     public class EnemyUnit : BattleUnit
     {
+        public override void Attack(BattleUnit target)
+        {
+            base.Attack(target);
+
+            EnemyAgent enemyAgent = FindObjectOfType<EnemyAgent>();
+            if (target.CurrentHP <= 0)
+            {
+                enemyAgent.AddReward(-1f);
+            }
+            else
+            {
+                int targetDefense = target.IsDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
+                int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
+
+                enemyAgent.AddReward(EnemyActionEvaluator.GetReward(target as PlayerUnit, damage));
+            }
+        }
+
         public void SetupEnemyUnit(EnemyObject enemyObject)
         {
             unitName = enemyObject.EnemyName;

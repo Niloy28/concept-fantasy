@@ -23,6 +23,8 @@ namespace RPG2D.Battle
             playerUnits = playerArrangement.GetComponentsInChildren<PlayerUnit>();
             displays = new Dictionary<PlayerUnit, GameObject>();
 
+            // generate display panel for each character
+            // save them in a dictionary to update stats display later
             foreach (var playerUnit in playerUnits)
             {
                 GameObject display = Instantiate(template, transform);

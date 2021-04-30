@@ -27,11 +27,12 @@ namespace RPG2D.Battle
         }
         public Stats Stats => stats;
         public string UnitName => unitName;
+        public bool IsDefending => isDefending;
 
         public virtual void Attack(BattleUnit target)
         {
             isDefending = false;
-            int targetDefense = target.isDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
+            int targetDefense = target.IsDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
             int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
 
             if (target != null)
