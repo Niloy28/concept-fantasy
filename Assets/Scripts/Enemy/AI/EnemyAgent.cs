@@ -19,6 +19,8 @@ namespace RPG2D.AI
         public override void OnEpisodeBegin()
         {
             base.OnEpisodeBegin();
+
+            TrainingHelper.ResetBattleScene();
         }
 
         private void GetPlayerUnits()

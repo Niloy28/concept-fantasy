@@ -59,7 +59,7 @@ namespace RPG2D.Battle
 
         protected abstract void HandleBattleUnitDeath();
 
-        public void Defend()
+        public virtual void Defend()
         {
             isDefending = true;
         }

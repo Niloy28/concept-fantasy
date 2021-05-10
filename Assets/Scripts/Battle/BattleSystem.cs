@@ -8,7 +8,9 @@ namespace RPG2D.Battle
 {
     public class BattleSystem : MonoBehaviour
     {
-        [SerializeField] private bool isTraining = true;
+        // for training only
+        [SerializeField] private bool isTraining;
+
         [SerializeField] private GameObject actionMenuPrefab;
         [SerializeField] private Canvas battleUI;
 
@@ -97,7 +99,7 @@ namespace RPG2D.Battle
             }
             else if (startingState == BattleState.EnemyTurn)
             {
-                StartCoroutine(EnemyTurn());
+                EnemyTurn();
             }
             else
             {
@@ -115,10 +117,15 @@ namespace RPG2D.Battle
             {
                 Debug.Log("boohoo the player lost");
             }
-            FindObjectOfType<EnemyAgent>().EndEpisode();
+            enemyBrain.EndEpisode();
         }
 
-        private IEnumerator EnemyTurn()
+        private void EnemyTurn()
+        {
+            StartCoroutine(GoToNextEnemyAction());
+        }
+
+        private IEnumerator GoToNextEnemyAction()
         {
             foreach (var enemyUnit in enemyUnits)
             {
@@ -140,14 +147,37 @@ namespace RPG2D.Battle
 
         private IEnumerator ExecuteEnemyCommands()
         {
-            yield return new WaitForSecondsRealtime(2f);
+            yield return new WaitForSecondsRealtime(1f);
             yield return StartCoroutine(EnemyCommandManager.Instance.ExecuteCommands());
 
         }
 
         private void PlayerTurn()
         {
-            StartCoroutine(GoToNextCharacterActions());
+            if (isTraining)
+            {
+                TrainingHelper.AutomatePlayerActions(playerUnits, enemyUnits, enemyUnits.Count);
+                StartCoroutine(ExecuteAutomatedPlayerActions());
+            }
+            else
+            {
+                StartCoroutine(GoToNextCharacterActions());
+            }
+        }
+
+        private IEnumerator ExecuteAutomatedPlayerActions()
+        {
+            yield return StartCoroutine(PlayerCommandManager.Instance.ExecuteCommands());
+
+            if (enemyUnits.Count > 0)
+            {
+                battleState = BattleState.EnemyTurn;
+            }
+            else
+            {
+                battleState = BattleState.Won;
+            }
+            StartBattleLoop();
         }
 
         public IEnumerator GoToNextCharacterActions()
@@ -195,12 +225,15 @@ namespace RPG2D.Battle
             if (battleUnit is EnemyUnit)
             {
                 enemyUnits.Remove(battleUnit as EnemyUnit);
+                enemyBrain.AddReward(-0.5f);
             }
             else if (battleUnit is PlayerUnit)
             {
                 playerUnits.Remove(battleUnit as PlayerUnit);
                 deadPlayerUnits.Add(battleUnit as PlayerUnit);
                 battleUnit.GetComponent<SpriteRenderer>().color = Color.black;
+
+                enemyBrain.AddReward(1f);
             }
 
             CheckBattleEnd();
@@ -211,12 +244,13 @@ namespace RPG2D.Battle
             if (enemyUnits.Count == 0)
             {
                 battleState = BattleState.Won;
+                StartBattleLoop();
             }
             else if (playerUnits.Count == 0)
             {
                 battleState = BattleState.Lost;
+                StartBattleLoop();
             }
-            HandleBattleEnd();
         }
 
         private void OnEnable()
@@ -227,6 +261,13 @@ namespace RPG2D.Battle
         private void OnDisable()
         {
             BattleEvent.OnBattleUnitDown -= RemoveBattleUnit;
+        }
+
+        public void RemoveAllCachedUnits()
+        {
+            deadPlayerUnits.Clear();
+            playerUnits.Clear();
+            enemyUnits.Clear();
         }
     }
 }

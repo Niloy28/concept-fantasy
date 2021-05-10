@@ -10,9 +10,11 @@ namespace RPG2D.Battle
         {
             base.Attack(target);
 
+            // training related stuff
             EnemyAgent enemyAgent = FindObjectOfType<EnemyAgent>();
-            if (target.CurrentHP <= 0)
+            if (target == null || target.CurrentHP <= 0)
             {
+                Debug.Log("Hello?");
                 enemyAgent.AddReward(-1f);
             }
             else
@@ -22,6 +24,13 @@ namespace RPG2D.Battle
 
                 enemyAgent.AddReward(EnemyActionEvaluator.GetReward(target as PlayerUnit, damage));
             }
+        }
+
+        public override void Defend()
+        {
+            base.Defend();
+
+            FindObjectOfType<EnemyAgent>().AddReward(-0.05f);
         }
 
         public void SetupEnemyUnit(EnemyObject enemyObject)
