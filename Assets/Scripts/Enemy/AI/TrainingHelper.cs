@@ -21,14 +21,15 @@ namespace RPG2D.AI
             isFirstRun = true; // agent calls OnEpisodeBegin twice so this is required
         }
 
-        internal static void AutomatePlayerActions(List<PlayerUnit> playerUnits, List<EnemyUnit> enemyUnits, int enemyCount)
+        public static void AutomatePlayerActions(List<PlayerUnit> playerUnits, List<EnemyUnit> enemyUnits, int enemyCount)
         {
             foreach (var playerUnit in playerUnits)
             {
-                int playerAction = Random.Range(0, 2);
+                // let's assume player will attack 7/8 times
+                int playerAction = Random.Range(0, 8);
 
                 BattleCommand battleCommand;
-                if (playerAction == 0)
+                if (playerAction < 7)
                 {
                     int target = Random.Range(0, enemyCount);
                     battleCommand = new AttackCommand(playerUnit, enemyUnits[target]);

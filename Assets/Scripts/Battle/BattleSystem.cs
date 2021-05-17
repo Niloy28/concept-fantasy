@@ -9,8 +9,11 @@ namespace RPG2D.Battle
     public class BattleSystem : MonoBehaviour
     {
         // for training only
+        [Header("Training")]
         [SerializeField] private bool isTraining;
+        [SerializeField] private GameDifficulty gameDifficulty;
 
+        [Header("Prefab")]
         [SerializeField] private GameObject actionMenuPrefab;
         [SerializeField] private Canvas battleUI;
 
@@ -25,6 +28,7 @@ namespace RPG2D.Battle
         private EnemyAgent enemyBrain;
 
         public static BattleSystem Instance { get; private set; }
+        public GameDifficulty GameDifficulty => gameDifficulty;
 
         private void Awake()
         {
@@ -112,10 +116,12 @@ namespace RPG2D.Battle
             if (battleState == BattleState.Won)
             {
                 Debug.Log("yippee the player won");
+                EnemyActionEvaluator.WriteNewData(hasPlayerWon: true);
             }
             else if (battleState == BattleState.Lost)
             {
                 Debug.Log("boohoo the player lost");
+                EnemyActionEvaluator.WriteNewData(hasPlayerWon: false);
             }
             enemyBrain.EndEpisode();
         }

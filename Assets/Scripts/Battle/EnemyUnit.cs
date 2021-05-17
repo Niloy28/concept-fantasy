@@ -30,7 +30,7 @@ namespace RPG2D.Battle
         {
             base.Defend();
 
-            FindObjectOfType<EnemyAgent>().AddReward(-0.05f);
+            FindObjectOfType<EnemyAgent>().AddReward(EnemyActionEvaluator.GetReward());
         }
 
         public void SetupEnemyUnit(EnemyObject enemyObject)
