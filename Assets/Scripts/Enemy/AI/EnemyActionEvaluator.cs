@@ -53,10 +53,18 @@ namespace RPG2D.AI
                 playerPerformance.Losses++;
             }
             playerPerformance.Total++;
+            playerPerformance.AvgMaxHealth = BattleDataRecorder.AvgMaxHealth;
+            playerPerformance.NormalizedDamageDealt = BattleDataRecorder.NormalizedDamageDealt;
+            playerPerformance.NormalizedDamageTaken = BattleDataRecorder.NormalizedDamageTaken;
 
             string newPerformance = JsonUtility.ToJson(playerPerformance);
             string performancePath = Path.Combine(Application.dataPath, @"game_data\performance.json");
             File.WriteAllText(performancePath, newPerformance);
+
+            if (playerPerformance.Total == 20)
+            {
+                UnityEditor.EditorApplication.isPlaying = false;
+            }
         }
 
         private static float Multiply(PlayerPerformanceWeights performanceWeights, PlayerPerformance playerPerformance)
@@ -66,6 +74,8 @@ namespace RPG2D.AI
             result += (playerPerformance.Wins / Mathf.Max(playerPerformance.Total, 1)) * performanceWeights.winW;
             result += (playerPerformance.Losses / Mathf.Max(playerPerformance.Total, 1)) * performanceWeights.lossW;
             result += playerPerformance.AvgMaxHealth * performanceWeights.maxHealthW;
+            result += playerPerformance.NormalizedDamageDealt * performanceWeights.normalizedDamageDealtW;
+            result += playerPerformance.NormalizedDamageTaken * performanceWeights.normalizedDamageTakenW;
 
             return result;
         }

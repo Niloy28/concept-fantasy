@@ -3,18 +3,24 @@
 	{
 		"winW" : 0.6,
 		"lossW" : -0.4,
-		"maxHealthW" : 0
+		"maxHealthW" : 0,
+		"normalizedDamageTakenW": 0,
+		"normalizedDamageDealtW": 0
 	},
 	"MEDIUM" : 
 	{
 		"winW" : 0.3,
 		"lossW" : -0.1,
-		"maxHealthW" : 0
+		"maxHealthW" : 0,
+		"normalizedDamageTakenW": 0,
+		"normalizedDamageDealtW": 0
 	},
 	"HARD" : 
 	{
 		"winW" : 0.1,
 		"lossW" : 0.2,
-		"maxHealthW" : 0
+		"maxHealthW" : 0,
+		"normalizedDamageTakenW": 0,
+		"normalizedDamageDealtW": 0
 	}
 }

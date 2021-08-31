@@ -23,6 +23,7 @@ namespace RPG2D.Battle
                 int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
 
                 enemyAgent.AddReward(EnemyActionEvaluator.GetReward(target as PlayerUnit, damage));
+                BattleDataRecorder.CumulativeDamageTaken += damage;
             }
         }
 

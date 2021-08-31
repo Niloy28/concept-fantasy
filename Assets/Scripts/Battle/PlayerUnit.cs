@@ -1,4 +1,5 @@
 ﻿using RPG2D.Item;
+using RPG2D.AI;
 using UnityEngine;
 
 namespace RPG2D.Battle
@@ -16,6 +17,15 @@ namespace RPG2D.Battle
             CurrentHP = characterData.CurrentHP;
             CurrentMP = characterData.CurrentMP;
             equips = characterData.Equips;
+        }
+
+        public override void Attack(BattleUnit target)
+        {
+            base.Attack(target);
+
+            int targetDefense = target.IsDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
+            int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
+            BattleDataRecorder.CumulativeDamageDealt += damage;
         }
 
         protected override void HandleBattleUnitDeath()
