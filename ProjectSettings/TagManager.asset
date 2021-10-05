@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 2
   tags:
   - Enemy
+  - Town
+  - Dungeon
+  - Start
   layers:
   - Default
   - TransparentFX

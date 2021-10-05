@@ -13,7 +13,6 @@ namespace RPG2D.UI
     {
         [SerializeField] private SerializableDictionary<MenuType, Canvas> menus;
 
-        private EventSystem eventSystem;
         private Stack<Canvas> menuStack;
         private Stack<Button> selectedButtons;
 
@@ -41,7 +40,6 @@ namespace RPG2D.UI
 
         private void CacheReferences()
         {
-            eventSystem = EventSystem.current;
             menuStack = new Stack<Canvas>();
             selectedButtons = new Stack<Button>();
         }

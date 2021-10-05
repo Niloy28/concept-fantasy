@@ -34,6 +34,8 @@ namespace RPG2D.NPC
         public void StartDialogue(Dialogue dialogue)
         {
             ShowDialoguePanel();
+
+            Input.InputManager.Instance.EnableNPCInteraction();
             nameText.text = dialogue.name;
             sentences = new Queue<string>(dialogue.dialogues);
 
@@ -43,6 +45,7 @@ namespace RPG2D.NPC
         public void EndDialogue()
         {
             HideDialoguePanel();
+            Input.InputManager.Instance.DisableNPCInteraction();
         }
 
         private void ShowDialoguePanel()
@@ -52,6 +55,9 @@ namespace RPG2D.NPC
 
         public void DisplayNextSentence()
         {
+            // don't trigger if no dialogue ongoing
+            if (!dialoguePanel.activeInHierarchy) return;
+
             if (sentences != null && sentences.Count != 0)
             {
                 dialogueText.text = sentences.Dequeue();

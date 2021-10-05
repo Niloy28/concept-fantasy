@@ -3,6 +3,8 @@ using UnityEngine.SceneManagement;
 
 public class LevelLoader : MonoBehaviour
 {
+    public static LevelLoader Instance { get; private set; }
+
     private void Awake()
     {
         ImplementSingleton();
@@ -17,6 +19,7 @@ public class LevelLoader : MonoBehaviour
         }
         else
         {
+            Instance = this;
             DontDestroyOnLoad(gameObject);
         }
     }

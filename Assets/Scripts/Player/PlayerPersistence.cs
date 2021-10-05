@@ -1,4 +1,5 @@
 ﻿using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace RPG2D
 {
@@ -7,6 +8,7 @@ namespace RPG2D
         private void Awake()
         {
             PersistPlayerParty();
+            SceneManager.sceneLoaded += SetupStartingPosition;
         }
 
         private void PersistPlayerParty()
@@ -19,6 +21,11 @@ namespace RPG2D
             {
                 Destroy(gameObject);
             }
+        }
+
+        private void SetupStartingPosition(Scene scene, LoadSceneMode mode)
+        {
+            transform.position = GameObject.FindGameObjectWithTag("Start").transform.position;
         }
     }
 }
