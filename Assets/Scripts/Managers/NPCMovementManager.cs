@@ -22,6 +22,14 @@ namespace RPG2D.NPC
             movements = FindObjectsOfType<NPCMovement>();
         }
 
+        public void EnableAllNPCMovement()
+        {
+            foreach (NPCMovement movement in movements)
+            {
+                movement.EnableMovement();
+            }
+        }
+
         public void DisableAllNPCMovement()
         {
             foreach (NPCMovement movement in movements)

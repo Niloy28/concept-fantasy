@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Kain Highwind Animator (Overworld)
+  m_Controller: {fileID: 9100000, guid: 9a1f29bc57b5123438a75ba5ee4c1214, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 193c76a9545f8d044bad69fa0cb11d40, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4fc71dce2a0eb174caa36cce8c3d15b5, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c708edcaf4c536744a8223aa6bd16b49, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: df2e828a687d5f644ab30ff3279eb3c1, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 583b18c4c09c91f4086333a5115116f1, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b696a51767968d34f8aa1a3dc1b33d78, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 30207ffa7db7b7b4fb4dc25e31fb10ed, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 757d0c32e3b810341a5aabf138743180, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c3e16a05681510248bf4047250228d33, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c9677459baeeaaf4a9b77aa653a5c758, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 625aa19f2122dac45a7ce91453a1c6da, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1e692725e3922454d921e6ec11d3ddcf, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c2d9315f791d76c47aba2b4fba67dfde, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b9434bcf5c743504dac1f947df0e86a4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 7673512019d9cf94f8b3ecb53629db58, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 49425cccce6c32d4c9b720cf703c88c5, type: 2}

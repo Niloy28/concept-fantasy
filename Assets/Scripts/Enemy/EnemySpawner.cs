@@ -8,24 +8,29 @@ namespace RPG2D.Enemy
     {
         [SerializeField] private int minEnemyCount = 3;
         [SerializeField] private GameObject enemyTemplate;
-        [SerializeField] private List<EnemyObject> enemies;
+        [SerializeField] private GameObject enemyArrangement;
         [SerializeField] private List<Transform> possibleLocations;
 
-        private void Start()
+        public List<EnemyObject> SpawnableEnemies { get; set; } = new List<EnemyObject>();
+
+        private void InitializeSpawning()
         {
+            GetSpawnableEnemyData();
             SpawnEnemies();
+
+            BattleEvent.FireEnemySpawningDoneEvent();
         }
 
-        private void SpawnEnemies()
+        private void GetSpawnableEnemyData()
         {
-            GameObject enemyArrangement = new GameObject
-            {
-                name = "Enemy Arrangement"
-            };
+            SpawnableEnemies = FindObjectOfType<BattleSpawnDataCarrier>().EnemySpawnData;
+        }
 
+        public void SpawnEnemies()
+        {
             foreach (Transform spawnLocation in SelectSpawnLocations())
             {
-                InstantiateEnemyFromTemplate(enemyArrangement, spawnLocation);
+                InstantiateEnemyFromTemplate(spawnLocation);
             }
         }
 
@@ -45,9 +50,9 @@ namespace RPG2D.Enemy
             return spawnLocations;
         }
 
-        private void InstantiateEnemyFromTemplate(GameObject enemyArrangement, Transform spawnLocation)
+        private void InstantiateEnemyFromTemplate(Transform spawnLocation)
         {
-            EnemyObject enemyData = enemies[Random.Range(0, enemies.Count)];
+            EnemyObject enemyData = SpawnableEnemies[Random.Range(0, SpawnableEnemies.Count)];
             GameObject enemyGO = Instantiate(enemyTemplate, enemyArrangement.transform);
 
             enemyGO.name = enemyData.EnemyName;
@@ -64,6 +69,16 @@ namespace RPG2D.Enemy
             spriteRenderer.sprite = enemyData.Sprite;
             enemyUnit.SetupEnemyUnit(enemyData);
             collider2D.size = spriteRenderer.sprite.rect.size / 64;
+        }
+
+        private void OnEnable()
+        {
+            BattleEvent.OnSpawnDataAvailable += InitializeSpawning;
+        }
+
+        private void OnDisable()
+        {
+            BattleEvent.OnSpawnDataAvailable -= InitializeSpawning;
         }
     }
 }

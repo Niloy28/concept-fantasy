@@ -166,7 +166,7 @@ PrefabInstance:
     - target: {fileID: 8559468763499621466, guid: f5930dbbaf55a6043a75bfa1e841d27a,
         type: 3}
       propertyPath: m_RootOrder
-      value: 8
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 8559468763499621466, guid: f5930dbbaf55a6043a75bfa1e841d27a,
         type: 3}
@@ -307,7 +307,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 12
+  m_RootOrder: 13
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &163233595
 PrefabInstance:
@@ -524,7 +524,7 @@ Transform:
   - {fileID: 1230119995}
   - {fileID: 1651550051}
   m_Father: {fileID: 0}
-  m_RootOrder: 6
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &616334203
 GameObject:
@@ -558,8 +558,7 @@ MonoBehaviour:
   minEnemyCount: 3
   enemyTemplate: {fileID: 4867239178927920070, guid: 1aa45c96ea8740f4482c200ca9a353f1,
     type: 3}
-  enemies:
-  - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
+  enemyArrangement: {fileID: 1860250211}
   possibleLocations:
   - {fileID: 350081729}
   - {fileID: 810558318}
@@ -580,7 +579,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!223 &644334186 stripped
 Canvas:
@@ -653,7 +652,7 @@ Transform:
   - {fileID: 1555954014}
   - {fileID: 363029642}
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1008463565
 GameObject:
@@ -702,7 +701,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 10
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1155303337
 GameObject:
@@ -850,7 +849,7 @@ PrefabInstance:
     - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
         type: 3}
       propertyPath: m_RootOrder
-      value: 14
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
         type: 3}
@@ -1051,7 +1050,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 9
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1555954013
 GameObject:
@@ -1287,7 +1286,37 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 13
+  m_RootOrder: 14
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1860250211
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1860250212}
+  m_Layer: 0
+  m_Name: Enemy Arrangement
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1860250212
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1860250211}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1941814982
 GameObject:
@@ -1360,7 +1389,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 11
+  m_RootOrder: 12
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2072541105
 PrefabInstance:
@@ -1372,7 +1401,7 @@ PrefabInstance:
     - target: {fileID: 529193451656497500, guid: 7c0327c1d1ab47b489dff187baf1119e,
         type: 3}
       propertyPath: m_RootOrder
-      value: 15
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 529193451656497500, guid: 7c0327c1d1ab47b489dff187baf1119e,
         type: 3}

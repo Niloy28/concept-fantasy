@@ -65,7 +65,11 @@ namespace RPG2D.UI
                 menuStack.Push(menu);
                 menu.gameObject.SetActive(true);
                 InputManager.Instance.DisablePlayerMovement();
-                NPCMovementManager.Instance.DisableAllNPCMovement();
+
+                if (NPCMovementManager.Instance != null)
+                {
+                    NPCMovementManager.Instance.DisableAllNPCMovement();
+                }
             }
 
             var buttonRef = menu.GetComponent<FirstSelectedButton>();
@@ -180,6 +184,10 @@ namespace RPG2D.UI
                 {
                     selectedButtons.Clear();
                     InputManager.Instance.EnablePlayerMovement();
+                    if (NPCMovementManager.Instance != null)
+                    {
+                        NPCMovementManager.Instance.EnableAllNPCMovement();
+                    }
                 }
                 else
                 {

@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System.Collections;
+using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class LevelLoader : MonoBehaviour
@@ -24,14 +25,28 @@ public class LevelLoader : MonoBehaviour
         }
     }
 
-    public void LoadLevel(string level)
+    public static IEnumerator LoadLevel(string level)
     {
-        SceneManager.LoadScene(level);
+        yield return SceneManager.UnloadSceneAsync(SceneManager.GetActiveScene());
+        if (!SceneManager.GetSceneByName("Essentials").isLoaded)
+        {
+            SceneManager.LoadScene("Essentials");
+        }
+        SceneManager.LoadScene(level, LoadSceneMode.Additive);
+
+        // wait till the new scene finishes loading
+        yield return new WaitUntil(() => SceneManager.GetSceneByName(level).isLoaded);
+        SceneManager.SetActiveScene(SceneManager.GetSceneByName(level));
     }
 
-    public void LoadLevel(int levelIndex)
+    public IEnumerator LoadLevel(int levelIndex)
     {
-        SceneManager.LoadScene(levelIndex);
+        yield return SceneManager.UnloadSceneAsync(SceneManager.GetActiveScene());
+        SceneManager.LoadScene(levelIndex, LoadSceneMode.Additive);
+
+        // wait till the new scene finishes loading
+        yield return new WaitUntil(() => SceneManager.GetActiveScene() == SceneManager.GetSceneByBuildIndex(levelIndex));
+        SceneManager.SetActiveScene(SceneManager.GetSceneByBuildIndex(levelIndex));
     }
 
     public void QuitGame()

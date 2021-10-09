@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Rosa Joanna Farrell Animator (Overworld)
+  m_Controller: {fileID: 9100000, guid: 9a1f29bc57b5123438a75ba5ee4c1214, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c708edcaf4c536744a8223aa6bd16b49, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6c5a8975299286a4caa0db0a5d7ed9b4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 193c76a9545f8d044bad69fa0cb11d40, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 89b498cdeb874c944909cac9a5b52e96, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 583b18c4c09c91f4086333a5115116f1, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 247c854753ce57b41b0e9328b479d819, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 30207ffa7db7b7b4fb4dc25e31fb10ed, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 95ea0435b666065409d37aecd32d6ecc, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c3e16a05681510248bf4047250228d33, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f1f1b8bffbe9fa744bb4cd0720a4efb3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c2d9315f791d76c47aba2b4fba67dfde, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 94df91615a77e4746a6fe6851a1878a4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 625aa19f2122dac45a7ce91453a1c6da, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 506bd948c7e66ab4a8594c55efd81cb3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 7673512019d9cf94f8b3ecb53629db58, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 33a0ffc4761c9f9409383acbfe8a09ec, type: 2}

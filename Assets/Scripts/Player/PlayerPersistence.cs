@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace RPG2D
@@ -8,7 +9,13 @@ namespace RPG2D
         private void Awake()
         {
             PersistPlayerParty();
-            SceneManager.sceneLoaded += SetupStartingPosition;
+            //SceneManager.sceneLoaded += SetupStartingPosition;
+            //SceneManager.sceneLoaded += SetupCameraTarget;
+        }
+
+        private void SetupCameraTarget(Scene scene, LoadSceneMode mode)
+        {
+            FindObjectOfType<Cinemachine.CinemachineVirtualCamera>().LookAt = transform;
         }
 
         private void PersistPlayerParty()

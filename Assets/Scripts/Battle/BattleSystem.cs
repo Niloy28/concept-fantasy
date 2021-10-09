@@ -47,7 +47,7 @@ namespace RPG2D.Battle
             }
         }
 
-        private void Start()
+        private void InitializeBattle()
         {
             deadPlayerUnits = new List<PlayerUnit>();
             enemyBrain = FindObjectOfType<EnemyAgent>();
@@ -113,6 +113,8 @@ namespace RPG2D.Battle
 
         private void HandleBattleEnd()
         {
+            enemyBrain.EndEpisode();
+
             if (battleState == BattleState.Won)
             {
                 Debug.Log("yippee the player won");
@@ -123,7 +125,6 @@ namespace RPG2D.Battle
                 Debug.Log("boohoo the player lost");
                 EnemyActionEvaluator.WriteNewData(hasPlayerWon: false);
             }
-            enemyBrain.EndEpisode();
         }
 
         private void EnemyTurn()
@@ -262,11 +263,13 @@ namespace RPG2D.Battle
         private void OnEnable()
         {
             BattleEvent.OnBattleUnitDown += RemoveBattleUnit;
+            BattleEvent.OnEnemySpawningDone += InitializeBattle;
         }
 
         private void OnDisable()
         {
             BattleEvent.OnBattleUnitDown -= RemoveBattleUnit;
+            BattleEvent.OnEnemySpawningDone -= InitializeBattle;
         }
 
         public void RemoveAllCachedUnits()
