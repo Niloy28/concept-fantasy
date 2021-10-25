@@ -1033,7 +1033,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02e905de072726b4f9e5e8adea223f52, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  isTraining: 1
+  isTraining: 0
   gameDifficulty: 0
   actionMenuPrefab: {fileID: 3120303433177664836, guid: c7e108492e77d69458e4c3890cf6372b,
     type: 3}
