@@ -5,14 +5,9 @@ namespace RPG2D.Battle
     public abstract class BattleUnitSelectionButtonGenerator : MonoBehaviour
     {
         [SerializeField] protected GameObject battleSelectionButtonPrefab;
+        [SerializeField] protected Camera battleCamera;
 
         protected BattleUnit[] battleUnits;
-        protected Camera mainCamera;
-
-        protected void Start()
-        {
-            mainCamera = Camera.main;
-        }
 
         protected abstract void AssignAliveBattleUnits();
 
@@ -25,7 +20,7 @@ namespace RPG2D.Battle
             {
                 GameObject buttonGO = Instantiate(battleSelectionButtonPrefab, transform);
                 buttonGO.name = battleUnit.UnitName;
-                buttonGO.GetComponent<RectTransform>().anchoredPosition = mainCamera.WorldToScreenPoint(battleUnit.transform.position);
+                buttonGO.GetComponent<RectTransform>().localPosition = battleCamera.WorldToScreenPoint(battleUnit.transform.position);
 
                 BattleSelectionButton battleSelectionButton = buttonGO.GetComponent<BattleSelectionButton>();
                 battleSelectionButton.BattleUnit = battleUnit;

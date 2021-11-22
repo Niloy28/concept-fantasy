@@ -26,6 +26,7 @@ namespace RPG2D.Battle
         private Queue<PlayerUnit> orderedPlayerUnits;
 
         private EnemyAgent enemyBrain;
+        private bool hasBattleStarted;
 
         public static BattleSystem Instance { get; private set; }
         public GameDifficulty GameDifficulty => gameDifficulty;
@@ -33,6 +34,14 @@ namespace RPG2D.Battle
         private void Awake()
         {
             ImplementSingleton();
+        }
+
+        private void Update()
+        {
+            if (Enemy.EnemySpawner.isEnemySpawningDone && PlayerCharacterBattleArrangement.isPlayerUnitSetupDone && !hasBattleStarted)
+            {
+                InitializeBattle();
+            }
         }
 
         private void ImplementSingleton()
@@ -49,6 +58,7 @@ namespace RPG2D.Battle
 
         private void InitializeBattle()
         {
+            hasBattleStarted = true;
             deadPlayerUnits = new List<PlayerUnit>();
             enemyBrain = FindObjectOfType<EnemyAgent>();
 
@@ -263,13 +273,13 @@ namespace RPG2D.Battle
         private void OnEnable()
         {
             BattleEvent.OnBattleUnitDown += RemoveBattleUnit;
-            BattleEvent.OnEnemySpawningDone += InitializeBattle;
+            //BattleEvent.OnEnemySpawningDone += InitializeBattle;
         }
 
         private void OnDisable()
         {
             BattleEvent.OnBattleUnitDown -= RemoveBattleUnit;
-            BattleEvent.OnEnemySpawningDone -= InitializeBattle;
+            //BattleEvent.OnEnemySpawningDone -= InitializeBattle;
         }
 
         public void RemoveAllCachedUnits()

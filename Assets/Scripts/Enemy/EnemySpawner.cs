@@ -6,6 +6,8 @@ namespace RPG2D.Enemy
 {
     public class EnemySpawner : MonoBehaviour
     {
+        public static bool isEnemySpawningDone;
+
         [SerializeField] private int minEnemyCount = 3;
         [SerializeField] private GameObject enemyTemplate;
         [SerializeField] private GameObject enemyArrangement;
@@ -18,7 +20,8 @@ namespace RPG2D.Enemy
             GetSpawnableEnemyData();
             SpawnEnemies();
 
-            BattleEvent.FireEnemySpawningDoneEvent();
+            isEnemySpawningDone = true;
+            //BattleEvent.FireEnemySpawningDoneEvent();
         }
 
         private void GetSpawnableEnemyData()

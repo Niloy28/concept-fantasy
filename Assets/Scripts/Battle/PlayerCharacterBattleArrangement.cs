@@ -4,6 +4,8 @@ namespace RPG2D.Battle
 {
     public class PlayerCharacterBattleArrangement : MonoBehaviour
     {
+        public static bool isPlayerUnitSetupDone;
+
         [SerializeField] private GameObject playerUnitTemplate;
         [SerializeField] private Transform[] locations;
 
@@ -13,6 +15,8 @@ namespace RPG2D.Battle
         {
             CachePlayerParty();
             SetupPartyBattleFormation();
+
+            isPlayerUnitSetupDone = true;
         }
 
         private void CachePlayerParty()

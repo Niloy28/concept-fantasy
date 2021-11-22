@@ -6,9 +6,16 @@ public class LevelLoader : MonoBehaviour
 {
     public static LevelLoader Instance { get; private set; }
 
+    private Animator fadeAnimator;
+
     private void Awake()
     {
         ImplementSingleton();
+    }
+
+    private void Start()
+    {
+        fadeAnimator = GetComponentInChildren<Animator>();
     }
 
     private void ImplementSingleton()
@@ -25,28 +32,22 @@ public class LevelLoader : MonoBehaviour
         }
     }
 
-    public static IEnumerator LoadLevel(string level)
+    public IEnumerator LoadLevel(string level)
     {
-        yield return SceneManager.UnloadSceneAsync(SceneManager.GetActiveScene());
+        var oldSceneIndex = SceneManager.GetActiveScene().buildIndex;
+        fadeAnimator.SetTrigger("fadeOut");
         if (!SceneManager.GetSceneByName("Essentials").isLoaded)
         {
             SceneManager.LoadScene("Essentials");
         }
-        SceneManager.LoadScene(level, LoadSceneMode.Additive);
+        yield return SceneManager.LoadSceneAsync(level, LoadSceneMode.Additive);
 
         // wait till the new scene finishes loading
-        yield return new WaitUntil(() => SceneManager.GetSceneByName(level).isLoaded);
+        //yield return new WaitUntil(() => SceneManager.GetSceneByName(level).isLoaded);
         SceneManager.SetActiveScene(SceneManager.GetSceneByName(level));
-    }
+        yield return SceneManager.UnloadSceneAsync(oldSceneIndex);
 
-    public IEnumerator LoadLevel(int levelIndex)
-    {
-        yield return SceneManager.UnloadSceneAsync(SceneManager.GetActiveScene());
-        SceneManager.LoadScene(levelIndex, LoadSceneMode.Additive);
-
-        // wait till the new scene finishes loading
-        yield return new WaitUntil(() => SceneManager.GetActiveScene() == SceneManager.GetSceneByBuildIndex(levelIndex));
-        SceneManager.SetActiveScene(SceneManager.GetSceneByBuildIndex(levelIndex));
+        fadeAnimator.SetTrigger("fadeIn");
     }
 
     public void QuitGame()

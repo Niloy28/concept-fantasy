@@ -5,6 +5,7 @@ namespace RPG2D.Battle
 {
     public class BattleTooltipSpawner : MonoBehaviour
     {
+        [SerializeField] private Camera battleCamera;
         [SerializeField] private GameObject canvasElement;
         [SerializeField] private GameObject damageTextPrefab;
         [SerializeField] private float damageTextDuration = 1f;
@@ -39,11 +40,11 @@ namespace RPG2D.Battle
 
             var damageTextParent = Instantiate(UIHolderPrefab, canvasElement.transform);
             var damageText = Instantiate(damageTextPrefab, damageTextParent.transform);
-            damageTextParent.GetComponent<RectTransform>().anchoredPosition = Camera.main.WorldToScreenPoint(battleUnit.transform.position);
+            damageTextParent.GetComponent<RectTransform>().localPosition = battleCamera.WorldToScreenPoint(battleUnit.transform.position);
 
             damageText.GetComponent<TMP_Text>().text = damage.ToString();
 
-            Destroy(damageTextParent, damageTextDuration);
+            Destroy(damageText, damageTextDuration);
         }
     }
 }

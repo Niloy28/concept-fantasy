@@ -13,7 +13,7 @@ public class LoadBattleScene : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            StartCoroutine(LevelLoader.LoadLevel("Battle"));
+            StartCoroutine(LevelLoader.Instance.LoadLevel("Battle"));
         }
     }
 }

@@ -54,7 +54,7 @@ namespace RPG2D.Input
 
         private void ToggleSceneChangeInteraction(InputAction.CallbackContext callbackContext, string newSceneIndex)
         {
-            StartCoroutine(LevelLoader.LoadLevel(newSceneIndex));
+            StartCoroutine(LevelLoader.Instance.LoadLevel(newSceneIndex));
         }
 
         public void EnableNPCInteraction()
