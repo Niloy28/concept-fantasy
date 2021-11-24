@@ -34,18 +34,17 @@ public class LevelLoader : MonoBehaviour
 
     public IEnumerator LoadLevel(string level)
     {
-        var oldSceneIndex = SceneManager.GetActiveScene().buildIndex;
         fadeAnimator.SetTrigger("fadeOut");
+
+        yield return SceneManager.UnloadSceneAsync(SceneManager.GetActiveScene());
         if (!SceneManager.GetSceneByName("Essentials").isLoaded)
         {
             SceneManager.LoadScene("Essentials");
         }
-        yield return SceneManager.LoadSceneAsync(level, LoadSceneMode.Additive);
 
-        // wait till the new scene finishes loading
-        //yield return new WaitUntil(() => SceneManager.GetSceneByName(level).isLoaded);
+        yield return SceneManager.LoadSceneAsync(level, LoadSceneMode.Additive);
+        RPG2D.Input.InputManager.Instance.DisableSceneChangeInteraction();
         SceneManager.SetActiveScene(SceneManager.GetSceneByName(level));
-        yield return SceneManager.UnloadSceneAsync(oldSceneIndex);
 
         fadeAnimator.SetTrigger("fadeIn");
     }

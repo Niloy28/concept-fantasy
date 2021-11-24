@@ -13039,6 +13039,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Interaction Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 4643118962180613326, guid: 222fdcb5b8c56454fba4444aeb914033,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4643118962180613362, guid: 222fdcb5b8c56454fba4444aeb914033,
         type: 3}
       propertyPath: m_Pivot.x
@@ -21419,8 +21424,14 @@ PolygonCollider2D:
     m_Paths:
     - - {x: 8.643443, y: 1.8014436}
       - {x: 4.0974684, y: 4.684546}
-      - {x: 2.479382, y: 2.6277392}
-      - {x: -5.8287325, y: 2.7802377}
+      - {x: 2.4135923, y: 2.4961607}
+      - {x: -3.0643995, y: 2.8976445}
+      - {x: -3.3893049, y: -3.5581942}
+      - {x: 1.6027219, y: -2.4634304}
+      - {x: 1.5484021, y: -0.31696594}
+      - {x: 3.8379424, y: -0.368868}
+      - {x: 3.9410038, y: -2.6144993}
+      - {x: 1.4942887, y: -2.5621648}
       - {x: -3.38263, y: -3.6677155}
       - {x: 10.003603, y: -3.8202138}
 --- !u!114 &2080680626
