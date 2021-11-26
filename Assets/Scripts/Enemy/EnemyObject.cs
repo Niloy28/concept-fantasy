@@ -3,6 +3,7 @@
 namespace RPG2D.Enemy
 {
     [CreateAssetMenu(fileName = "New Enemy", menuName = "Enemy")]
+    [System.Serializable]
     public class EnemyObject : ScriptableObject
     {
         [SerializeField] private Sprite sprite;

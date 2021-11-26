@@ -20,7 +20,6 @@ namespace RPG2D
         {
             MoveToScene(SceneManager.GetSceneByName("Essentials"));
             ExecuteAfterSceneChange();
-            Debug.Log(SceneManager.GetActiveScene().name);
         }
     }
 }

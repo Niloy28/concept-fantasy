@@ -13,7 +13,6 @@ MonoBehaviour:
   m_Name: Enemy Database
   m_EditorClassIdentifier: 
   enemies:
-    m_keys:
-    - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
-    - {fileID: 11400000, guid: e584d738b9abf274da672e80bd7a4d76, type: 2}
-    - {fileID: 11400000, guid: af3a7ae68d3a50341af79193755f38e0, type: 2}
+  - {fileID: 11400000, guid: e584d738b9abf274da672e80bd7a4d76, type: 2}
+  - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
+  - {fileID: 11400000, guid: af3a7ae68d3a50341af79193755f38e0, type: 2}

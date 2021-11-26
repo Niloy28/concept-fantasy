@@ -13214,7 +13214,8 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 3.3351488, y: 3.414012}
+    - - {x: 6.0859914, y: 2.7851782}
+      - {x: 3.3351488, y: 3.414012}
       - {x: 2.2697182, y: 4.6841745}
       - {x: -5.175579, y: 4.724118}
       - {x: -7.8441067, y: -0.5983335}
@@ -13235,7 +13236,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spawnableEnemies:
   - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
-  spawnDataCarrier: {fileID: 1569200763}
 --- !u!1 &1409520258
 GameObject:
   m_ObjectHideFlags: 0
@@ -20784,7 +20784,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spawnableEnemies:
   - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
-  spawnDataCarrier: {fileID: 1569200763}
 --- !u!1 &1569200762
 GameObject:
   m_ObjectHideFlags: 0
@@ -21295,7 +21294,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spawnableEnemies:
   - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
-  spawnDataCarrier: {fileID: 1569200763}
 --- !u!1001 &1895858530
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21448,4 +21446,3 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spawnableEnemies:
   - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
-  spawnDataCarrier: {fileID: 1569200763}

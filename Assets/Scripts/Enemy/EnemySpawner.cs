@@ -1,6 +1,10 @@
 ﻿using RPG2D.Battle;
 using System.Collections.Generic;
 using UnityEngine;
+using System;
+using System.IO;
+
+using Random = UnityEngine.Random;
 
 namespace RPG2D.Enemy
 {
@@ -15,18 +19,31 @@ namespace RPG2D.Enemy
 
         public List<EnemyObject> SpawnableEnemies { get; set; } = new List<EnemyObject>();
 
+        private void Start()
+        {
+            InitializeSpawning();
+        }
+
         private void InitializeSpawning()
         {
             GetSpawnableEnemyData();
             SpawnEnemies();
 
             isEnemySpawningDone = true;
-            //BattleEvent.FireEnemySpawningDoneEvent();
         }
 
         private void GetSpawnableEnemyData()
         {
-            SpawnableEnemies = FindObjectOfType<BattleSpawnDataCarrier>().EnemySpawnData;
+            var enemyDatabase = Resources.Load<EnemyDatabaseObject>("Database/Enemy Database");
+            string filePath = Path.Combine(Application.dataPath, @"game_data\battleSpawnData.txt");
+            string spawnDataString = File.ReadAllText(filePath);
+            char[] separators = new char[] { ' ' };
+            var indices = spawnDataString.Split(separators, options: StringSplitOptions.RemoveEmptyEntries);
+
+            for (int i = 0; i < indices.Length; i++)
+            {
+                SpawnableEnemies.Add(enemyDatabase.GetEnemyObject[int.Parse(indices[i])]);
+            }
         }
 
         public void SpawnEnemies()

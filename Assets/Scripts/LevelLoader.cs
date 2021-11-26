@@ -49,6 +49,11 @@ public class LevelLoader : MonoBehaviour
         fadeAnimator.SetTrigger("fadeIn");
     }
 
+    public void LoadBattleScene()
+    {
+        StartCoroutine(LoadLevel("Battle"));
+    }
+
     public void QuitGame()
     {
         Debug.Log("Application closed.");
