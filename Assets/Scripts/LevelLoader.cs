@@ -1,4 +1,5 @@
 ﻿using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -6,6 +7,7 @@ public class LevelLoader : MonoBehaviour
 {
     public static LevelLoader Instance { get; private set; }
 
+    private Stack<Scene> sceneHistory;
     private Animator fadeAnimator;
 
     private void Awake()
@@ -15,6 +17,7 @@ public class LevelLoader : MonoBehaviour
 
     private void Start()
     {
+        sceneHistory = new Stack<Scene>();
         fadeAnimator = GetComponentInChildren<Animator>();
     }
 
@@ -36,11 +39,8 @@ public class LevelLoader : MonoBehaviour
     {
         fadeAnimator.SetTrigger("fadeOut");
 
-        yield return SceneManager.UnloadSceneAsync(SceneManager.GetActiveScene());
-        if (!SceneManager.GetSceneByName("Essentials").isLoaded)
-        {
-            SceneManager.LoadScene("Essentials");
-        }
+        var activeScene = SceneManager.GetActiveScene();
+        SceneManager.UnloadSceneAsync(activeScene);
 
         yield return SceneManager.LoadSceneAsync(level, LoadSceneMode.Additive);
         RPG2D.Input.InputManager.Instance.DisableSceneChangeInteraction();
@@ -51,7 +51,21 @@ public class LevelLoader : MonoBehaviour
 
     public void LoadBattleScene()
     {
-        StartCoroutine(LoadLevel("Battle"));
+        fadeAnimator.SetTrigger("fadeOut");
+        SceneManager.LoadScene("battle", LoadSceneMode.Additive);
+        fadeAnimator.SetTrigger("fadeIn");
+    }
+
+    public void UnloadBattleScene()
+    {
+        fadeAnimator.SetTrigger("fadeOut");
+        SceneManager.UnloadSceneAsync("Battle");
+        fadeAnimator.SetTrigger("fadeIn");
+    }
+
+    public void LoadOverworldScene()
+    {
+        StartCoroutine(LoadLevel("Overworld"));
     }
 
     public void QuitGame()

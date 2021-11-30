@@ -1117,7 +1117,7 @@ PrefabInstance:
     - target: {fileID: 529193451656497500, guid: 7c0327c1d1ab47b489dff187baf1119e,
         type: 3}
       propertyPath: m_RootOrder
-      value: 19
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 529193451656497500, guid: 7c0327c1d1ab47b489dff187baf1119e,
         type: 3}
@@ -1300,6 +1300,75 @@ PrefabInstance:
         type: 2}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 180c0c2143e61c74dab8d72ee5dbca6a, type: 3}
+--- !u!1001 &2358867341518389671
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 19
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6349137520159800012, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: m_Name
+      value: Battle Manager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4, type: 3}
 --- !u!1001 &2359140043752947727
 PrefabInstance:
   m_ObjectHideFlags: 0

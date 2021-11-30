@@ -6,6 +6,9 @@ namespace RPG2D.Battle
 {
     public class EnemyUnit : BattleUnit
     {
+        public int EXP { get; private set; }
+        public int Gil { get; private set; }
+
         public override void Attack(BattleUnit target)
         {
             base.Attack(target);
@@ -14,7 +17,6 @@ namespace RPG2D.Battle
             EnemyAgent enemyAgent = FindObjectOfType<EnemyAgent>();
             if (target == null || target.CurrentHP <= 0)
             {
-                Debug.Log("Hello?");
                 enemyAgent.AddReward(-1f);
             }
             else
@@ -40,6 +42,8 @@ namespace RPG2D.Battle
             stats = enemyObject.Stats;
             CurrentHP = Stats.HP;
             CurrentMP = Stats.MP;
+            EXP = enemyObject.EXP;
+            Gil = enemyObject.Gil;
         }
 
         protected override void HandleBattleUnitDeath()

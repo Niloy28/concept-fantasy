@@ -1,16 +1,15 @@
-﻿using System;
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace RPG2D
 {
     public class PlayerPersistence : MonoBehaviour
     {
+        public int TotalPartyGil { get; set; }
+
         private void Awake()
         {
             PersistPlayerParty();
-            //SceneManager.sceneLoaded += SetupStartingPosition;
-            //SceneManager.sceneLoaded += SetupCameraTarget;
         }
 
         private void SetupCameraTarget(Scene scene, LoadSceneMode mode)

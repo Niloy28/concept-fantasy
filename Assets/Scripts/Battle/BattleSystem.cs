@@ -10,7 +10,6 @@ namespace RPG2D.Battle
     {
         // for training only
         [Header("Training")]
-        [SerializeField] private bool isTraining;
         [SerializeField] private GameDifficulty gameDifficulty;
 
         [Header("Prefab")]
@@ -27,6 +26,10 @@ namespace RPG2D.Battle
 
         private EnemyAgent enemyBrain;
         private bool hasBattleStarted;
+
+        // store exp and gil
+        private int accumulatedExp;
+        private int accumulatedGil;
 
         public static BattleSystem Instance { get; private set; }
         public GameDifficulty GameDifficulty => gameDifficulty;
@@ -107,6 +110,10 @@ namespace RPG2D.Battle
             GetAliveBattleUnits();
             orderedPlayerUnits = new Queue<PlayerUnit>(playerUnits.Where(playerUnit => playerUnit.CurrentHP > 0).OrderBy(playerUnit => playerUnit.Stats.Speed));
 
+            // contigency code: feed a random enemy to the brain, in the case player kills
+            // all enemies before enemy turn, otherwise ending brain training episode will 
+            // produce error
+            enemyBrain.FeedEnemyUnitToBrain(enemyUnits[Random.Range(0, enemyUnits.Count)]);
             if (startingState == BattleState.PlayerTurn)
             {
                 PlayerTurn();
@@ -129,6 +136,14 @@ namespace RPG2D.Battle
             {
                 Debug.Log("yippee the player won");
                 EnemyActionEvaluator.WriteNewData(hasPlayerWon: true);
+
+                foreach (var character in FindObjectsOfType<Character>())
+                {
+                    character.EXP += accumulatedExp;
+                }
+                BattleManager.Instance.PlayerParty.TotalPartyGil += accumulatedGil;
+
+                BattleEvent.FireBattleDoneEvent();
             }
             else if (battleState == BattleState.Lost)
             {
@@ -171,7 +186,7 @@ namespace RPG2D.Battle
 
         private void PlayerTurn()
         {
-            if (isTraining)
+            if (BattleManager.Instance.IsTraining)
             {
                 TrainingHelper.AutomatePlayerActions(playerUnits, enemyUnits, enemyUnits.Count);
                 StartCoroutine(ExecuteAutomatedPlayerActions());
@@ -243,6 +258,10 @@ namespace RPG2D.Battle
             {
                 enemyUnits.Remove(battleUnit as EnemyUnit);
                 enemyBrain.AddReward(-0.5f);
+
+                EnemyUnit enemy = (EnemyUnit)battleUnit;
+                accumulatedExp += enemy.EXP;
+                accumulatedGil += enemy.Gil;
             }
             else if (battleUnit is PlayerUnit)
             {
@@ -273,13 +292,11 @@ namespace RPG2D.Battle
         private void OnEnable()
         {
             BattleEvent.OnBattleUnitDown += RemoveBattleUnit;
-            //BattleEvent.OnEnemySpawningDone += InitializeBattle;
         }
 
         private void OnDisable()
         {
             BattleEvent.OnBattleUnitDown -= RemoveBattleUnit;
-            //BattleEvent.OnEnemySpawningDone -= InitializeBattle;
         }
 
         public void RemoveAllCachedUnits()

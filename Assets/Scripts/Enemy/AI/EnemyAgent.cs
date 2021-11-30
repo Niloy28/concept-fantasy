@@ -4,7 +4,6 @@ using Unity.MLAgents.Sensors;
 using UnityEngine;
 using System.Linq;
 using System.Collections.Generic;
-using Unity.Barracuda;
 
 namespace RPG2D.AI
 {
@@ -15,16 +14,10 @@ namespace RPG2D.AI
 
         public override void Initialize()
         {
-            string behaviorName = "EnemyAgent";
-            NNModel model = Resources.Load<NNModel>("model/EnemyAgent");
-            SetModel(behaviorName, model);
-        }
+            base.Initialize();
 
-        public override void OnEpisodeBegin()
-        {
-            base.OnEpisodeBegin();
-
-            TrainingHelper.ResetBattleScene();
+            // set game speed to normal
+            Time.timeScale = 1f;
         }
 
         private void GetPlayerUnits()

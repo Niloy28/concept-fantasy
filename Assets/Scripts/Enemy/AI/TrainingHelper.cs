@@ -17,7 +17,7 @@ namespace RPG2D.AI
                 return;
             }
 
-            SceneManager.LoadScene("Battle");
+            SceneManager.LoadScene("Battle", LoadSceneMode.Additive);
             isFirstRun = true; // agent calls OnEpisodeBegin twice so this is required
         }
 

@@ -33,16 +33,20 @@ namespace RPG2D.Input
             if (playerInputs == null)
             {
                 playerInputs = new PlayerInputs();
-
-                // Player movement
-                playerInputs.Player.Movement.performed += ctx => MoveData = ctx.ReadValue<Vector2>();
-                playerInputs.Player.Movement.canceled += _ => MoveData = Vector2.zero;
-                
-                // Menu handling
-                playerInputs.UI.OpenInGameMenu.performed += _ => MenuManager.Instance.OpenInGameMenu();
-                playerInputs.UI.OpenPauseMenu.performed += _ => MenuManager.Instance.OpenPauseMenu();
-                playerInputs.UI.Cancel.performed += _ => MenuManager.Instance.GoBackToPrevMenu();
+                EnableInputs();
             }
+        }
+
+        private void EnableInputs()
+        {
+            // Player movement
+            playerInputs.Player.Movement.performed += ctx => MoveData = ctx.ReadValue<Vector2>();
+            playerInputs.Player.Movement.canceled += _ => MoveData = Vector2.zero;
+
+            // Menu handling
+            playerInputs.UI.OpenInGameMenu.performed += _ => MenuManager.Instance.OpenInGameMenu();
+            playerInputs.UI.OpenPauseMenu.performed += _ => MenuManager.Instance.OpenPauseMenu();
+            playerInputs.UI.Cancel.performed += _ => MenuManager.Instance.GoBackToPrevMenu();
         }
 
         private void ToggleNPCInteraction(InputAction.CallbackContext callbackContext)

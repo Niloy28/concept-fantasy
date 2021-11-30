@@ -41,7 +41,7 @@ namespace RPG2D.Battle
             string filePath = Path.Combine(Application.dataPath, @"game_data\battleSpawnData.txt");
             File.WriteAllText(filePath, spawnDataString);
 
-            LevelLoader.Instance.LoadBattleScene();
+            BattleEvent.FireBattleTriggerEvent();
         }
 
         private void OnTriggerEnter2D(Collider2D collision)

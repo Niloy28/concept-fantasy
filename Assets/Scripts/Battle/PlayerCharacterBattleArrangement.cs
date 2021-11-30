@@ -21,7 +21,7 @@ namespace RPG2D.Battle
 
         private void CachePlayerParty()
         {
-            playerParty = FindObjectOfType<PlayerPersistence>().transform;
+            playerParty = BattleManager.Instance.PlayerParty.transform;
         }
 
         private void SetupPartyBattleFormation()
@@ -44,8 +44,6 @@ namespace RPG2D.Battle
                 battleReadyCharacterGO.transform.parent = parent.transform;
                 battleReadyCharacterGO.transform.position = locations[i].position;
             }
-
-            playerParty.gameObject.SetActive(false);
         }
 
         private GameObject GenerateBattleReadyCharacter(Character character)

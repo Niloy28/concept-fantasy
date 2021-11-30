@@ -11,6 +11,8 @@ namespace RPG2D.Battle
 
         public static event Action OnSpawnDataAvailable;
         public static event Action OnEnemySpawningDone;
+        public static event Action OnBattleTrigger;
+        public static event Action OnBattleDone;
 
         public static void FirePlayerUnitDamagedEvent(PlayerUnit playerUnit)
         {
@@ -35,6 +37,16 @@ namespace RPG2D.Battle
         public static void FireEnemySpawningDoneEvent()
         {
             OnEnemySpawningDone?.Invoke();
+        }
+
+        public static void FireBattleTriggerEvent()
+        {
+            OnBattleTrigger?.Invoke();
+        }
+
+        public static void FireBattleDoneEvent()
+        {
+            OnBattleDone?.Invoke();
         }
     }
 }

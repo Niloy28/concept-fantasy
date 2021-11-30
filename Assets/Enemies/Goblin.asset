@@ -21,3 +21,5 @@ MonoBehaviour:
     magic: 0
     speed: 2
     luck: 1
+  exp: 5
+  gil: 5

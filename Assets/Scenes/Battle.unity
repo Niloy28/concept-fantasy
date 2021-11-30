@@ -422,18 +422,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 689072a88ebf27e47b7bbf98baacaa3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  minEnemyCount: 3
+  minEnemyCount: 1
   enemyTemplate: {fileID: 4867239178927920070, guid: 1aa45c96ea8740f4482c200ca9a353f1,
     type: 3}
   enemyArrangement: {fileID: 1860250211}
   possibleLocations:
   - {fileID: 350081729}
-  - {fileID: 810558318}
-  - {fileID: 1305870155}
-  - {fileID: 1941814983}
-  - {fileID: 1489679955}
-  - {fileID: 1555954014}
-  - {fileID: 363029642}
 --- !u!4 &616334205
 Transform:
   m_ObjectHideFlags: 0
@@ -1942,6 +1936,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Audio Listener
+      objectReference: {fileID: 0}
+    - target: {fileID: 6367790988219275108, guid: 1500d50f4393fa140bfb5b4fb3094898,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1500d50f4393fa140bfb5b4fb3094898, type: 3}
