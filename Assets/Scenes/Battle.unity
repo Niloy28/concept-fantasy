@@ -422,12 +422,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 689072a88ebf27e47b7bbf98baacaa3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  minEnemyCount: 1
+  minEnemyCount: 2
   enemyTemplate: {fileID: 4867239178927920070, guid: 1aa45c96ea8740f4482c200ca9a353f1,
     type: 3}
   enemyArrangement: {fileID: 1860250211}
   possibleLocations:
   - {fileID: 350081729}
+  - {fileID: 810558318}
+  - {fileID: 1305870155}
+  - {fileID: 1941814983}
+  - {fileID: 1489679955}
+  - {fileID: 1555954014}
+  - {fileID: 363029642}
 --- !u!4 &616334205
 Transform:
   m_ObjectHideFlags: 0
@@ -813,6 +819,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy Brain
       objectReference: {fileID: 0}
+    - target: {fileID: 6590401764965130966, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9ebfb9017ce081c45bbca887c1a231ee, type: 3}
 --- !u!1 &1305870154
@@ -940,7 +951,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02e905de072726b4f9e5e8adea223f52, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  isTraining: 0
   gameDifficulty: 0
   actionMenuPrefab: {fileID: 3120303433177664836, guid: c7e108492e77d69458e4c3890cf6372b,
     type: 3}

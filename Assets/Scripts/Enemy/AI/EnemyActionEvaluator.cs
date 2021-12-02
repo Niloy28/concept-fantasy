@@ -26,7 +26,7 @@ namespace RPG2D.AI
             {
                 string weightJson = r.ReadToEnd();
                 var weightDict = JsonConvert.DeserializeObject<Dictionary<GameDifficulty, PlayerPerformanceWeights>>(weightJson);
-                performanceWeights = weightDict[BattleSystem.Instance.GameDifficulty];
+                performanceWeights = weightDict[BattleManager.Instance.GameDifficulty];
             }
         }
 

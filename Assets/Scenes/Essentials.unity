@@ -353,6 +353,36 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0b6acc4b9c7b2c6478f896e997d11576, type: 3}
+--- !u!1 &376908423
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 376908424}
+  m_Layer: 0
+  m_Name: ===AI===
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &376908424
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 376908423}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 21
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &401166021
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -488,6 +518,75 @@ Canvas:
     type: 3}
   m_PrefabInstance: {fileID: 2101253908}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &778424347
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 22
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 828558730706954140, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6590401764965130966, guid: 9ebfb9017ce081c45bbca887c1a231ee,
+        type: 3}
+      propertyPath: m_Name
+      value: Enemy Brain
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9ebfb9017ce081c45bbca887c1a231ee, type: 3}
 --- !u!223 &801137152 stripped
 Canvas:
   m_CorrespondingSourceObject: {fileID: 801137152, guid: b8508ce737e499d41bd75b06e3abb6af,
@@ -1307,6 +1406,11 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 913371001539188117, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: isTraining
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
         type: 3}
       propertyPath: m_RootOrder

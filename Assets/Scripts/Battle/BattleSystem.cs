@@ -8,10 +8,6 @@ namespace RPG2D.Battle
 {
     public class BattleSystem : MonoBehaviour
     {
-        // for training only
-        [Header("Training")]
-        [SerializeField] private GameDifficulty gameDifficulty;
-
         [Header("Prefab")]
         [SerializeField] private GameObject actionMenuPrefab;
         [SerializeField] private Canvas battleUI;
@@ -32,7 +28,6 @@ namespace RPG2D.Battle
         private int accumulatedGil;
 
         public static BattleSystem Instance { get; private set; }
-        public GameDifficulty GameDifficulty => gameDifficulty;
 
         private void Awake()
         {

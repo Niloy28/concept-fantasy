@@ -5,14 +5,18 @@ namespace RPG2D.Battle
 {
     public class BattleManager : MonoBehaviour
     {
+        [Header("Enemy AI Params")]
         [SerializeField] private bool isTraining;
+        [SerializeField] private GameDifficulty gameDifficulty;
 
         public static BattleManager Instance { get; private set; }
         public PlayerPersistence PlayerParty => party;
         public bool IsTraining => isTraining;
+        public GameDifficulty GameDifficulty => gameDifficulty;
 
         private Grid grid;
         private PlayerPersistence party;
+        private AudioSource audioSource;
 
         private void Awake()
         {
@@ -29,10 +33,10 @@ namespace RPG2D.Battle
 
         private void Start()
         {
-            CachePlayerPartyAndGrid();
+            CacheReferences();
         }
 
-        private void CachePlayerPartyAndGrid()
+        private void CacheReferences()
         {
             if (party == null)
             {
@@ -41,6 +45,10 @@ namespace RPG2D.Battle
             if (grid == null)
             {
                 grid = FindObjectOfType<Grid>();
+            }
+            if (audioSource == null)
+            {
+                audioSource = FindObjectOfType<AudioSource>();
             }
         }
 
@@ -63,6 +71,7 @@ namespace RPG2D.Battle
             {
                 grid.gameObject.SetActive(true);
                 party.gameObject.SetActive(true);
+                audioSource.Play();
 
                 Input.InputManager.Instance.enabled = true;
             }
@@ -77,14 +86,16 @@ namespace RPG2D.Battle
         {
             if (scene.name == "Overworld")
             {
-                // cache the new Grid
+                // cache the new Grid and AudioSource
                 grid = FindObjectOfType<Grid>();
+                audioSource = FindObjectOfType<AudioSource>();
             }
             if (scene.name == "Battle")
             {
-                // disable player and tilemaps
+                // disable player, tilemaps and non-battle music
                 grid.gameObject.SetActive(false);
                 party.gameObject.SetActive(false);
+                audioSource.Stop();
 
                 Input.InputManager.Instance.enabled = false;
             }

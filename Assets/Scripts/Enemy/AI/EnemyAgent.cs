@@ -16,8 +16,20 @@ namespace RPG2D.AI
         {
             base.Initialize();
 
-            // set game speed to normal
-            Time.timeScale = 1f;
+            // set game speed to normal if not in training
+            if (!BattleManager.Instance.IsTraining)
+            {
+                Time.timeScale = 1f;
+            }
+        }
+
+        public override void OnEpisodeBegin()
+        {
+            base.OnEpisodeBegin();
+            if (BattleManager.Instance.IsTraining)
+            {
+                TrainingHelper.ResetBattleScene();
+            }
         }
 
         private void GetPlayerUnits()
