@@ -1,5 +1,4 @@
 ﻿using System;
-using UnityEngine;
 
 namespace RPG2D.Battle
 {
@@ -7,10 +6,8 @@ namespace RPG2D.Battle
     {
         public static event Action<PlayerUnit> OnPlayerUnitDamaged;
         public static event Action<PlayerUnit> OnAttackButtonPressed;
-        public static event Action<BattleUnit> OnBattleUnitDown;
+        public static event Action<PlayerUnit> OnDefendButtonPressed;
 
-        public static event Action OnSpawnDataAvailable;
-        public static event Action OnEnemySpawningDone;
         public static event Action OnBattleTrigger;
         public static event Action OnBattleDone;
 
@@ -24,19 +21,9 @@ namespace RPG2D.Battle
             OnAttackButtonPressed?.Invoke(playerUnit);
         }
 
-        public static void FireBattleUnitDownEvent(BattleUnit battleUnit)
+        public static void FireDefendButtonPressedEvent(PlayerUnit playerUnit)
         {
-            OnBattleUnitDown?.Invoke(battleUnit);
-        }
-
-        public static void FireSpawnDataAvailableEvent()
-        {
-            OnSpawnDataAvailable?.Invoke();
-        }
-
-        public static void FireEnemySpawningDoneEvent()
-        {
-            OnEnemySpawningDone?.Invoke();
+            OnDefendButtonPressed?.Invoke(playerUnit);
         }
 
         public static void FireBattleTriggerEvent()

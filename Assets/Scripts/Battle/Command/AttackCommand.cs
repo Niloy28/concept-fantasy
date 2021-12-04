@@ -7,7 +7,7 @@
 
         private bool isFinished;
 
-        public override float CommandDelay { get; } = 1f;
+        public override float CommandDelay => 1f;
         public override bool IsFinished => isFinished;
 
         public AttackCommand(BattleUnit initiator, BattleUnit target)
@@ -19,8 +19,6 @@
         public override void Execute()
         {
             initiator.Attack(target);
-
-            isFinished = true;
         }
 
         public override void MarkAsFinished()

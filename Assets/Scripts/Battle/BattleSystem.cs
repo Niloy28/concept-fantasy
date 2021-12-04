@@ -284,16 +284,6 @@ namespace RPG2D.Battle
             }
         }
 
-        private void OnEnable()
-        {
-            BattleEvent.OnBattleUnitDown += RemoveBattleUnit;
-        }
-
-        private void OnDisable()
-        {
-            BattleEvent.OnBattleUnitDown -= RemoveBattleUnit;
-        }
-
         public void RemoveAllCachedUnits()
         {
             deadPlayerUnits.Clear();

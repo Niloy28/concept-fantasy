@@ -35,5 +35,13 @@ namespace RPG2D.Battle
 
             Destroy(dialogue, 1f);
         }
+
+        public void SpawnDefendDialogue(BattleUnit battleUnit)
+        {
+            var dialogue = Instantiate(dialoguePanel, dialoguePos);
+            dialogue.GetComponentInChildren<TMP_Text>().text = string.Format("{0} defended from future attacks!", battleUnit.UnitName);
+
+            Destroy(dialogue, 1f);
+        }
     }
 }

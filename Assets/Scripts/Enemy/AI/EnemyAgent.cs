@@ -28,7 +28,7 @@ namespace RPG2D.AI
             base.OnEpisodeBegin();
             if (BattleManager.Instance.IsTraining)
             {
-                TrainingHelper.ResetBattleScene();
+                //TrainingHelper.ResetBattleScene();
             }
         }
 

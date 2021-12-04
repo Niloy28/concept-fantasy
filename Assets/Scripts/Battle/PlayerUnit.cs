@@ -10,6 +10,14 @@ namespace RPG2D.Battle
 
         public SerializableDictionary<CharacterEquipmentType, EquipmentObject> Equips => equips;
 
+        public override int CurrentHP {
+            get => base.CurrentHP;
+            set {
+                base.CurrentHP = value;
+                BattleEvent.FirePlayerUnitDamagedEvent(this);
+            }
+        }
+
         public void SetupPlayerUnit(Character characterData)
         {
             unitName = characterData.CharacterName;
@@ -31,12 +39,6 @@ namespace RPG2D.Battle
         protected override void HandleBattleUnitDeath()
         {
             BattleSystem.Instance.RemoveBattleUnit(this);
-        }
-
-        protected override void SpawnDamageInfo(BattleUnit initiator, int damage)
-        {
-            base.SpawnDamageInfo(initiator, damage);
-            BattleEvent.FirePlayerUnitDamagedEvent(this);
         }
     }
 }

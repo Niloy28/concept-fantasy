@@ -36,10 +36,28 @@ namespace RPG2D.Battle
                 {
                     currentPlayerCommand = PlayerCommands.Dequeue();
                     currentPlayerCommand.Execute();
-                    yield return new WaitForSecondsRealtime(currentPlayerCommand.CommandDelay);
+                    yield return new WaitForSeconds(currentPlayerCommand.CommandDelay);
                     currentPlayerCommand.MarkAsFinished();
                 }
             }
+        }
+
+        private void AssignDefendingAction(PlayerUnit playerUnit)
+        {
+            DefendCommand defendCommand = new DefendCommand(playerUnit);
+
+            PlayerCommands.Enqueue(defendCommand);
+            StartCoroutine(BattleSystem.Instance.GoToNextCharacterActions());
+        }
+
+        private void OnEnable()
+        {
+            BattleEvent.OnDefendButtonPressed += AssignDefendingAction;
+        }
+
+        private void OnDisable()
+        {
+            BattleEvent.OnDefendButtonPressed -= AssignDefendingAction;
         }
     }
 }

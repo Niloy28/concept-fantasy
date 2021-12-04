@@ -10,7 +10,7 @@ namespace RPG2D.Battle
         protected int currentHP;
         protected int currentMP;
 
-        public int CurrentHP {
+        public virtual int CurrentHP {
             get => currentHP;
             set {
                 currentHP = value;
@@ -32,15 +32,15 @@ namespace RPG2D.Battle
         public virtual void Attack(BattleUnit target)
         {
             isDefending = false;
-            int targetDefense = target.IsDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
+            int targetDefense = target.IsDefending ? Mathf.FloorToInt(target.Stats.Defense * 2f) : target.Stats.Defense;
             int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
 
             if (target != null)
             {
                 if (target.CurrentHP != 0)
                 {
-                    target.CurrentHP -= damage;
                     target.SpawnDamageInfo(this, damage);
+                    target.CurrentHP -= damage;
                 }
 
                 if (target.CurrentHP == 0)
@@ -62,6 +62,7 @@ namespace RPG2D.Battle
         public virtual void Defend()
         {
             isDefending = true;
+            BattleDialogueSpawner.Instance.SpawnDefendDialogue(this);
         }
     }
 }

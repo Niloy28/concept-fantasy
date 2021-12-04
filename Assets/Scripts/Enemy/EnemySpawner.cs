@@ -90,15 +90,5 @@ namespace RPG2D.Enemy
             enemyUnit.SetupEnemyUnit(enemyData);
             collider2D.size = spriteRenderer.sprite.rect.size / 64;
         }
-
-        private void OnEnable()
-        {
-            BattleEvent.OnSpawnDataAvailable += InitializeSpawning;
-        }
-
-        private void OnDisable()
-        {
-            BattleEvent.OnSpawnDataAvailable -= InitializeSpawning;
-        }
     }
 }
