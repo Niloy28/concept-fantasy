@@ -64,5 +64,27 @@ namespace RPG2D.Battle
             isDefending = true;
             BattleDialogueSpawner.Instance.SpawnDefendDialogue(this);
         }
+
+        public virtual void Magic(BattleUnit target, MagicDataObject magicData)
+        {
+            int power = magicData.Power;
+            int targetDefense = target.IsDefending ? Mathf.FloorToInt(1.5f * target.Stats.Defense) : target.Stats.Defense;
+            var damage = Mathf.FloorToInt(Stats.Magic * power / 100 * (100f / (100 + targetDefense)));
+
+            // assign different actions based on magic type
+            if (target != null)
+            {
+                if (target.CurrentHP != 0)
+                {
+                    target.SpawnDamageInfo(this, damage);
+                    target.CurrentHP -= damage;
+                }
+
+                if (target.CurrentHP == 0)
+                {
+                    target.HandleBattleUnitDeath();
+                }
+            }
+        }
     }
 }
