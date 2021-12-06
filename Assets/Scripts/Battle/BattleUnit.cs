@@ -72,6 +72,7 @@ namespace RPG2D.Battle
             var damage = Mathf.FloorToInt(Stats.Magic * power / 100 * (100f / (100 + targetDefense)));
 
             // assign different actions based on magic type
+
             if (target != null)
             {
                 if (target.CurrentHP != 0)

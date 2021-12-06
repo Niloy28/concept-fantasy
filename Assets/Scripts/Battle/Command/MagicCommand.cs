@@ -11,7 +11,7 @@ namespace RPG2D.Battle
         private readonly BattleUnit target;
         private readonly MagicDataObject magicData;
 
-        MagicCommand(BattleUnit initiator, BattleUnit target, MagicDataObject magicData)
+        public MagicCommand(BattleUnit initiator, BattleUnit target, MagicDataObject magicData)
         {
             this.initiator = initiator;
             this.target = target;

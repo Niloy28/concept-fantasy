@@ -9,12 +9,14 @@
 
         private void OnEnable()
         {
-            BattleEvent.OnAttackButtonPressed += GenerateSelectionButtons;
+            BattleEvent.OnAttackButtonPressed += GenerateAttackSelectionButtons;
+            BattleEvent.OnMagicButtonPressed += GenerateMagicSelectionButtons;
         }
 
         private void OnDisable()
         {
-            BattleEvent.OnAttackButtonPressed -= GenerateSelectionButtons;
+            BattleEvent.OnAttackButtonPressed -= GenerateAttackSelectionButtons;
+            BattleEvent.OnMagicButtonPressed -= GenerateMagicSelectionButtons;
         }
     }
 }
