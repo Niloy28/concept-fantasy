@@ -7,8 +7,10 @@ namespace RPG2D.Battle
     public class PlayerUnit : BattleUnit
     {
         private SerializableDictionary<CharacterEquipmentType, EquipmentObject> equips;
+        private JobType job;
 
         public SerializableDictionary<CharacterEquipmentType, EquipmentObject> Equips => equips;
+        public JobType Job => job;
 
         public override int CurrentHP {
             get => base.CurrentHP;
@@ -25,6 +27,7 @@ namespace RPG2D.Battle
             CurrentHP = characterData.CurrentHP;
             CurrentMP = characterData.CurrentMP;
             equips = characterData.Equips;
+            job = characterData.Job;
         }
 
         public override void Attack(BattleUnit target)

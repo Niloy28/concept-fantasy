@@ -7,16 +7,24 @@
             battleUnits = FindObjectsOfType<EnemyUnit>();
         }
 
+        protected override void GenerateSkillTargetSelectionButtons(BattleUnit initiator, SkillDataObject skillData)
+        {
+            if (skillData.SkillType != SkillType.WhiteMagic)
+            {
+                base.GenerateSkillTargetSelectionButtons(initiator, skillData);
+            }
+        }
+
         private void OnEnable()
         {
-            BattleEvent.OnAttackButtonPressed += GenerateAttackSelectionButtons;
-            BattleEvent.OnMagicButtonPressed += GenerateMagicSelectionButtons;
+            BattleEvent.OnAttackButtonPressed += GenerateAttackTargetSelectionButtons;
+            BattleEvent.OnSkillTargetSelection += GenerateSkillTargetSelectionButtons;
         }
 
         private void OnDisable()
         {
-            BattleEvent.OnAttackButtonPressed -= GenerateAttackSelectionButtons;
-            BattleEvent.OnMagicButtonPressed -= GenerateMagicSelectionButtons;
+            BattleEvent.OnAttackButtonPressed -= GenerateAttackTargetSelectionButtons;
+            BattleEvent.OnSkillTargetSelection -= GenerateSkillTargetSelectionButtons;
         }
     }
 }

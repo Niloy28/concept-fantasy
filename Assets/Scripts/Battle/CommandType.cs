@@ -3,7 +3,7 @@ namespace RPG2D.Battle
     public enum CommandType
     {
         AttackCommand,
-        MagicCommand,
+        SkillCommand,
         ItemCommand
     }
 }

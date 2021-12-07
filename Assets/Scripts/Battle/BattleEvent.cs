@@ -7,7 +7,8 @@ namespace RPG2D.Battle
         public static event Action<PlayerUnit> OnPlayerUnitDamaged;
         public static event Action<PlayerUnit> OnAttackButtonPressed;
         public static event Action<PlayerUnit> OnDefendButtonPressed;
-        public static event Action<PlayerUnit, MagicDataObject> OnMagicButtonPressed;
+
+        public static event Action<PlayerUnit, SkillDataObject> OnSkillTargetSelection;
 
         public static event Action OnBattleTrigger;
         public static event Action OnBattleDone;
@@ -27,9 +28,9 @@ namespace RPG2D.Battle
             OnDefendButtonPressed?.Invoke(playerUnit);
         }
 
-        public static void FireMagicButtonPressedEvent(PlayerUnit playerUnit, MagicDataObject magicData)
+        public static void FireSkillTargetSelectionEvent(PlayerUnit playerUnit, SkillDataObject skillData)
         {
-            OnMagicButtonPressed?.Invoke(playerUnit, magicData);
+            OnSkillTargetSelection?.Invoke(playerUnit, skillData);
         }
 
         public static void FireBattleTriggerEvent()

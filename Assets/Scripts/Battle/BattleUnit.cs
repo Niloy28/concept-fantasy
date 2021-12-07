@@ -65,26 +65,64 @@ namespace RPG2D.Battle
             BattleDialogueSpawner.Instance.SpawnDefendDialogue(this);
         }
 
-        public virtual void Magic(BattleUnit target, MagicDataObject magicData)
+        public virtual void UseSkill(BattleUnit target, SkillDataObject skillData)
         {
-            int power = magicData.Power;
-            int targetDefense = target.IsDefending ? Mathf.FloorToInt(1.5f * target.Stats.Defense) : target.Stats.Defense;
-            var damage = Mathf.FloorToInt(Stats.Magic * power / 100 * (100f / (100 + targetDefense)));
-
-            // assign different actions based on magic type
-
-            if (target != null)
+            switch (skillData.SkillType)
             {
-                if (target.CurrentHP != 0)
-                {
-                    target.SpawnDamageInfo(this, damage);
-                    target.CurrentHP -= damage;
-                }
+                case SkillType.Physical:
+                    UsePhysicalSkill(target, skillData);
+                    break;
+                case SkillType.Aerial:
+                    UseAerialSkill(target, skillData);
+                    break;
+                case SkillType.BlackMagic:
+                    UseBlackMagic(target, skillData);
+                    break;
+                case SkillType.WhiteMagic:
+                    break;
+                default:
+                    break;
+            }
+            
+            if (target != null && target.CurrentHP == 0)
+            {
+                target.HandleBattleUnitDeath();
+            }
+        }
 
-                if (target.CurrentHP == 0)
-                {
-                    target.HandleBattleUnitDeath();
-                }
+        protected void UseAerialSkill(BattleUnit target, SkillDataObject skillData)
+        {
+            int damage = Mathf.FloorToInt(target.Stats.Attack * skillData.Power * (100f / (100f + target.Stats.Defense)));
+
+            if (target != null && target.CurrentHP != 0)
+            {
+                BattleTooltipSpawner.Instance.ShowDamageNumber(target, damage);
+                BattleDialogueSpawner.Instance.SpawnSkillDialogue(this, target, skillData.SkillName);
+                target.CurrentHP -= damage;
+            }
+        }
+
+        protected void UsePhysicalSkill(BattleUnit target, SkillDataObject skillData)
+        {
+            int damage = Mathf.FloorToInt((target.Stats.Attack + (target.Stats.Defense * 0.5f)) * skillData.Power * (100f / (100f + target.Stats.Defense)));
+
+            if (target != null && target.CurrentHP != 0)
+            {
+                BattleTooltipSpawner.Instance.ShowDamageNumber(target, damage);
+                BattleDialogueSpawner.Instance.SpawnSkillDialogue(this, target, skillData.SkillName);
+                target.CurrentHP -= damage;
+            }
+        }
+
+        protected void UseBlackMagic(BattleUnit target, SkillDataObject skillData)
+        {
+            int damage = Mathf.FloorToInt(target.Stats.Magic * skillData.Power * (100f / (100f + target.Stats.Defense)));
+
+            if (target != null && target.CurrentHP != 0)
+            {
+                BattleTooltipSpawner.Instance.ShowDamageNumber(target, damage);
+                BattleDialogueSpawner.Instance.SpawnSkillDialogue(this, target, skillData.SkillName);
+                target.CurrentHP -= damage;
             }
         }
     }

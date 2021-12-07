@@ -11,7 +11,7 @@ namespace RPG2D.Battle
 
         protected abstract void AssignAliveBattleUnits();
 
-        public void GenerateSelectionButtons(BattleUnit actionInitiator, CommandType commandType, MagicDataObject magicData = null)
+        protected void GenerateSelectionButtons(BattleUnit actionInitiator, CommandType commandType, SkillDataObject skillData = null)
         {
             bool isFirstUnit = true;
 
@@ -34,8 +34,8 @@ namespace RPG2D.Battle
                     case CommandType.AttackCommand:
                         command = new AttackCommand(actionInitiator, battleUnit);
                         break;
-                    case CommandType.MagicCommand:
-                        command = new MagicCommand(actionInitiator, battleUnit, magicData);
+                    case CommandType.SkillCommand:
+                        command = new SkillCommand(actionInitiator, battleUnit, skillData);
                         break;
                     case CommandType.ItemCommand:
                         break;
@@ -53,14 +53,14 @@ namespace RPG2D.Battle
             }
         }
 
-        public void GenerateAttackSelectionButtons(BattleUnit initiator)
+        protected void GenerateAttackTargetSelectionButtons(BattleUnit initiator)
         {
             GenerateSelectionButtons(initiator, CommandType.AttackCommand);
         }
 
-        public void GenerateMagicSelectionButtons(BattleUnit initiator, MagicDataObject magicData)
+        protected virtual void GenerateSkillTargetSelectionButtons(BattleUnit initiator, SkillDataObject skillData)
         {
-            GenerateSelectionButtons(initiator, CommandType.MagicCommand, magicData);
+            GenerateSelectionButtons(initiator, CommandType.SkillCommand, skillData);
         }
     }
 }

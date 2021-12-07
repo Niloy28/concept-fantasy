@@ -11,7 +11,7 @@ namespace RPG2D.Battle
         [SerializeField] private Transform actionSubMenu;
 
         private Button attackButton;
-        private Button magicButton;
+        private Button skillButton;
         private Button defendButton;
 
         public void SetupActionMenuButtons(PlayerUnit playerUnit)
@@ -21,6 +21,7 @@ namespace RPG2D.Battle
 
             attackButton.onClick.AddListener(() => SelectEnemyUnitToAttack(playerUnit));
             defendButton.onClick.AddListener(() => DefendAction(playerUnit));
+            skillButton.onClick.AddListener(() => SelectSkillToUse(playerUnit));
         }
 
         private void PopulateActionMenu(PlayerUnit playerUnit)
@@ -35,8 +36,8 @@ namespace RPG2D.Battle
             attackButton.GetComponentInChildren<TMP_Text>().text = "Attack";
             defendButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
             defendButton.GetComponentInChildren<TMP_Text>().text = "Defend";
-            magicButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
-            magicButton.GetComponentInChildren<TMP_Text>().text = "Magic";
+            skillButton = Instantiate(buttonPrefab, actionSubMenu).GetComponent<Button>();
+            skillButton.GetComponentInChildren<TMP_Text>().text = "Skill";
         }
 
         private void SelectEnemyUnitToAttack(PlayerUnit attackInitiator)
@@ -49,6 +50,15 @@ namespace RPG2D.Battle
         {
             gameObject.SetActive(false);
             BattleEvent.FireDefendButtonPressedEvent(playerUnit);
+        }
+
+        private void SelectSkillToUse(PlayerUnit initiator)
+        {
+            if (initiator.CurrentMP != 0)
+            {
+                gameObject.SetActive(false);
+                FindObjectOfType<SkillMenuPopulator>().GenerateSkillButtons(initiator);
+            }
         }
     }
 }

@@ -30,7 +30,6 @@ namespace RPG2D.Battle
         public void SpawnAttackDialogue(BattleUnit initiator, BattleUnit target)
         {
             var dialogue = Instantiate(dialoguePanel, dialoguePos);
-
             dialogue.GetComponentInChildren<TMP_Text>().text = string.Format("{0} attacked {1}!", initiator.UnitName, target.UnitName);
 
             Destroy(dialogue, 1f);
@@ -40,6 +39,14 @@ namespace RPG2D.Battle
         {
             var dialogue = Instantiate(dialoguePanel, dialoguePos);
             dialogue.GetComponentInChildren<TMP_Text>().text = string.Format("{0} defended from future attacks!", battleUnit.UnitName);
+
+            Destroy(dialogue, 1f);
+        }
+
+        public void SpawnSkillDialogue(BattleUnit initiator, BattleUnit target, string skillName)
+        {
+            var dialogue = Instantiate(dialoguePanel, dialoguePos);
+            dialogue.GetComponentInChildren<TMP_Text>().text = string.Format("{0} attacked {1} with {2}!", initiator.UnitName, target.UnitName, skillName);
 
             Destroy(dialogue, 1f);
         }
