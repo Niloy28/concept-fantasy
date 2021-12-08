@@ -1,9 +1,6 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using System;
 
 namespace RPG2D.Battle
 {
@@ -67,7 +64,7 @@ namespace RPG2D.Battle
         {
             if (playerUnit.CurrentMP >= skillData.MPCost)
             {
-                gameObject.SetActive(false);
+                menuPanel.gameObject.SetActive(false);
                 BattleEvent.FireSkillTargetSelectionEvent(playerUnit, skillData);
             }
         }
