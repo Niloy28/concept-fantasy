@@ -19,11 +19,16 @@ namespace RPG2D.Battle
             skillUserText.text = string.Format("Skills for {0}", playerUnit.UnitName);
             SkillDatabaseObject skillDatabase = LoadNewSkillDatabase(playerUnit.Job);
 
+            bool isFirstButton = true;
             foreach (var skill in skillDatabase.Skills)
             {
                 Button newButton = Instantiate(buttonPrefab, content);
-                newButton.GetComponentInChildren<TMP_Text>().text = skill.SkillName;
+                newButton.GetComponentInChildren<TMP_Text>().text = string.Format("{0}    {1}", skill.SkillName, skill.MPCost);
                 newButton.onClick.AddListener(() => SelectTargetOfSkill(playerUnit, skill));
+                if (isFirstButton)
+                {
+                    newButton.Select();
+                }
             }
         }
 

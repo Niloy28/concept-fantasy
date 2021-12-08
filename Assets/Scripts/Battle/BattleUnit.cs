@@ -18,7 +18,7 @@ namespace RPG2D.Battle
             }
         }
 
-        public int CurrentMP {
+        public virtual int CurrentMP {
             get => currentMP;
             set {
                 currentMP = value;
@@ -79,11 +79,13 @@ namespace RPG2D.Battle
                     UseBlackMagic(target, skillData);
                     break;
                 case SkillType.WhiteMagic:
+                    UseWhiteMagic(target, skillData);
                     break;
                 default:
                     break;
             }
-            
+
+            CurrentMP -= skillData.MPCost;
             if (target != null && target.CurrentHP == 0)
             {
                 target.HandleBattleUnitDeath();
@@ -92,7 +94,7 @@ namespace RPG2D.Battle
 
         protected void UseAerialSkill(BattleUnit target, SkillDataObject skillData)
         {
-            int damage = Mathf.FloorToInt(target.Stats.Attack * skillData.Power * (100f / (100f + target.Stats.Defense)));
+            int damage = Mathf.FloorToInt(Stats.Attack * 2f * skillData.Power * (100f / (100f + target.Stats.Defense)));
 
             if (target != null && target.CurrentHP != 0)
             {
@@ -104,7 +106,7 @@ namespace RPG2D.Battle
 
         protected void UsePhysicalSkill(BattleUnit target, SkillDataObject skillData)
         {
-            int damage = Mathf.FloorToInt((target.Stats.Attack + (target.Stats.Defense * 0.5f)) * skillData.Power * (100f / (100f + target.Stats.Defense)));
+            int damage = Mathf.FloorToInt((Stats.Attack + (target.Stats.Defense * 0.5f)) * skillData.Power * (100f / (100f + target.Stats.Defense)));
 
             if (target != null && target.CurrentHP != 0)
             {
@@ -116,7 +118,7 @@ namespace RPG2D.Battle
 
         protected void UseBlackMagic(BattleUnit target, SkillDataObject skillData)
         {
-            int damage = Mathf.FloorToInt(target.Stats.Magic * skillData.Power * (100f / (100f + target.Stats.Defense)));
+            int damage = Mathf.FloorToInt((Stats.Magic * skillData.Power));
 
             if (target != null && target.CurrentHP != 0)
             {
@@ -124,6 +126,13 @@ namespace RPG2D.Battle
                 BattleDialogueSpawner.Instance.SpawnSkillDialogue(this, target, skillData.SkillName);
                 target.CurrentHP -= damage;
             }
+        }
+
+        protected void UseWhiteMagic(BattleUnit target, SkillDataObject skillData)
+        {
+            int recoverAmount = Mathf.FloorToInt(Stats.Magic * skillData.Power / Random.Range(100, 151) / 100 - target.Stats.Defense);
+
+            target.CurrentHP += recoverAmount;
         }
     }
 }

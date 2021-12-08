@@ -20,6 +20,14 @@ namespace RPG2D.Battle
             }
         }
 
+        public override int CurrentMP { 
+            get => base.CurrentMP; 
+            set {
+                base.CurrentMP = value;
+                BattleEvent.FirePlayerUnitDamagedEvent(this);
+            }
+        }
+
         public void SetupPlayerUnit(Character characterData)
         {
             unitName = characterData.CharacterName;
