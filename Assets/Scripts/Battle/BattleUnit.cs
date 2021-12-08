@@ -118,7 +118,7 @@ namespace RPG2D.Battle
 
         protected void UseBlackMagic(BattleUnit target, SkillDataObject skillData)
         {
-            int damage = Mathf.FloorToInt((Stats.Magic * skillData.Power));
+            int damage = Mathf.FloorToInt((Stats.Magic * skillData.Power / 10) - target.Stats.Defense);
 
             if (target != null && target.CurrentHP != 0)
             {
@@ -130,8 +130,7 @@ namespace RPG2D.Battle
 
         protected void UseWhiteMagic(BattleUnit target, SkillDataObject skillData)
         {
-            int recoverAmount = Mathf.FloorToInt(Stats.Magic * skillData.Power / Random.Range(100, 151) / 100 - target.Stats.Defense);
-
+            int recoverAmount = Mathf.FloorToInt(Mathf.Max(target.currentHP / 5f, Stats.Magic * skillData.Power / 100));
             target.CurrentHP += recoverAmount;
         }
     }

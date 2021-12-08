@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 52b6abc1e8e4a9c4d878db6e4abefd0f, type: 3}
   m_Name: Cure
   m_EditorClassIdentifier: 
-  skillName: 
+  skillName: Cure
   skillType: 3
-  mpCost: 4
-  power: 25
+  mpCost: 3
+  power: 15
   isSingleTarget: 1

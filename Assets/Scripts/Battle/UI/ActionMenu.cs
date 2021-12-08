@@ -1,4 +1,5 @@
-﻿using TMPro;
+﻿using System.Linq;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -54,7 +55,31 @@ namespace RPG2D.Battle
 
         private void SelectSkillToUse(PlayerUnit initiator)
         {
-            if (initiator.CurrentMP != 0)
+            // inefficient method of checking if skills cost
+            // more MP than the character currently has
+            // refactor to prevent same method used twice
+            string skillDatabasePath = "Skills/";
+            switch (initiator.Job)
+            {
+                case JobType.Paladin:
+                    skillDatabasePath += "Physical Skill Database";
+                    break;
+                case JobType.WindKnight:
+                    skillDatabasePath += "Aerial Skill Database";
+                    break;
+                case JobType.WhiteMage:
+                    skillDatabasePath += "White Magic Skill Database";
+                    break;
+                case JobType.BlackMage:
+                    skillDatabasePath += "Black Magic Skill Database";
+                    break;
+                default:
+                    break;
+            }
+            var skillDatabase = Resources.Load<SkillDatabaseObject>(skillDatabasePath);
+
+            var skillCosts = skillDatabase.Skills.ConvertAll(skill => skill.MPCost);
+            if (initiator.CurrentMP >= skillCosts.Max())
             {
                 gameObject.SetActive(false);
                 FindObjectOfType<SkillMenuPopulator>().GenerateSkillButtons(initiator);
