@@ -10,6 +10,7 @@ namespace RPG2D.Battle
         [SerializeField] private GameDifficulty gameDifficulty;
 
         public static BattleManager Instance { get; private set; }
+        public int BattleTurn { get; set; }
         public PlayerPersistence PlayerParty => party;
         public bool IsTraining => isTraining;
         public GameDifficulty GameDifficulty => gameDifficulty;

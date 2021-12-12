@@ -121,6 +121,7 @@ namespace RPG2D.Battle
             {
                 HandleBattleEnd();
             }
+            BattleManager.Instance.BattleTurn++;
         }
 
         private void HandleBattleEnd()
@@ -132,9 +133,9 @@ namespace RPG2D.Battle
                 Debug.Log("yippee the player won");
                 EnemyActionEvaluator.WriteNewData(hasPlayerWon: true);
 
-                foreach (var character in FindObjectsOfType<Character>())
+                foreach (Transform character in BattleManager.Instance.PlayerParty.transform)
                 {
-                    character.EXP += accumulatedExp;
+                    character.GetComponent<Character>().EXP += accumulatedExp;
                 }
                 BattleManager.Instance.PlayerParty.TotalPartyGil += accumulatedGil;
 
@@ -252,7 +253,6 @@ namespace RPG2D.Battle
             if (battleUnit is EnemyUnit)
             {
                 enemyUnits.Remove(battleUnit as EnemyUnit);
-                enemyBrain.AddReward(-0.5f);
 
                 EnemyUnit enemy = (EnemyUnit)battleUnit;
                 accumulatedExp += enemy.EXP;
@@ -263,8 +263,6 @@ namespace RPG2D.Battle
                 playerUnits.Remove(battleUnit as PlayerUnit);
                 deadPlayerUnits.Add(battleUnit as PlayerUnit);
                 battleUnit.GetComponent<SpriteRenderer>().color = Color.black;
-
-                enemyBrain.AddReward(1f);
             }
 
             CheckBattleEnd();

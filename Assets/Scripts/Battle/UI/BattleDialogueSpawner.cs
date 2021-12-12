@@ -50,5 +50,13 @@ namespace RPG2D.Battle
 
             Destroy(dialogue, 1f);
         }
+
+        public void SpawnWhiteMagicDialogue(BattleUnit initiator, BattleUnit target)
+        {
+            var dialogue = Instantiate(dialoguePanel, dialoguePos);
+            dialogue.GetComponentInChildren<TMP_Text>().text = string.Format("{0} healed {1}", initiator.UnitName, target.UnitName);
+
+            Destroy(dialogue, 1f);
+        }
     }
 }

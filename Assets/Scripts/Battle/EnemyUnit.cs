@@ -9,22 +9,30 @@ namespace RPG2D.Battle
         public int EXP { get; private set; }
         public int Gil { get; private set; }
 
+        private EnemyAgent enemyAgent;
+
+        private void Awake()
+        {
+            enemyAgent = FindObjectOfType<EnemyAgent>();
+        }
+
         public override void Attack(BattleUnit target)
         {
             base.Attack(target);
 
             // training related stuff
-            EnemyAgent enemyAgent = FindObjectOfType<EnemyAgent>();
             if (target == null || target.CurrentHP <= 0)
             {
-                enemyAgent.AddReward(-1f);
+                // reward when a player unit is KO'd
+                enemyAgent.AddReward(EnemyActionEvaluator.GetRewardForPlayerKO());
             }
             else
             {
                 int targetDefense = target.IsDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
                 int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
 
-                enemyAgent.AddReward(EnemyActionEvaluator.GetReward(target as PlayerUnit, damage));
+                // reward when enemy damages a player unit
+                enemyAgent.AddReward(EnemyActionEvaluator.GetRewardForDamagingPlayer(this, damage));
                 BattleDataRecorder.CumulativeDamageTaken += damage;
             }
         }
@@ -33,7 +41,8 @@ namespace RPG2D.Battle
         {
             base.Defend();
 
-            FindObjectOfType<EnemyAgent>().AddReward(EnemyActionEvaluator.GetReward());
+            // reward when enemy defends
+            enemyAgent.AddReward(EnemyActionEvaluator.GetRewardForEnemyDefend());
         }
 
         public void SetupEnemyUnit(EnemyObject enemyObject)

@@ -12,6 +12,8 @@ namespace RPG2D.Battle
         public SerializableDictionary<CharacterEquipmentType, EquipmentObject> Equips => equips;
         public JobType Job => job;
 
+        private EnemyAgent enemyAgent;
+
         public override int CurrentHP {
             get => base.CurrentHP;
             set {
@@ -26,6 +28,11 @@ namespace RPG2D.Battle
                 base.CurrentMP = value;
                 BattleEvent.FirePlayerUnitDamagedEvent(this);
             }
+        }
+
+        private void Awake()
+        {
+            enemyAgent = FindObjectOfType<EnemyAgent>();
         }
 
         public void SetupPlayerUnit(Character characterData)
@@ -45,6 +52,15 @@ namespace RPG2D.Battle
             int targetDefense = target.IsDefending ? Mathf.FloorToInt(target.Stats.Defense * 1.5f) : target.Stats.Defense;
             int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
             BattleDataRecorder.CumulativeDamageDealt += damage;
+
+            if (target.CurrentHP <= 0)
+            {
+                enemyAgent.AddReward(EnemyActionEvaluator.GetRewardForEnemyKO());
+            }
+            else
+            {
+                enemyAgent.AddReward(EnemyActionEvaluator.GetRewardForEnemyDamaged(this, damage));
+            }
         }
 
         protected override void HandleBattleUnitDeath()

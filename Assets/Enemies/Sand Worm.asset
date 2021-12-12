@@ -14,10 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sprite: {fileID: 21300000, guid: c0bfc89b0c3070640b80bcee4b703596, type: 3}
   stats:
-    hp: 150
+    hp: 65
     mp: 20
     attack: 21
     defense: 16
     magic: 0
     speed: 18
     luck: 4
+  exp: 50
+  gil: 35

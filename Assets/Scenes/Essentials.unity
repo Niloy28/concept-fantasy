@@ -1998,6 +1998,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: StatsGen
       objectReference: {fileID: 0}
+    - target: {fileID: 529193451656497503, guid: 7c0327c1d1ab47b489dff187baf1119e,
+        type: 3}
+      propertyPath: statMean
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 529193451656497503, guid: 7c0327c1d1ab47b489dff187baf1119e,
+        type: 3}
+      propertyPath: mpVariance
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 529193451656497503, guid: 7c0327c1d1ab47b489dff187baf1119e,
+        type: 3}
+      propertyPath: statVariance
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7c0327c1d1ab47b489dff187baf1119e, type: 3}
 --- !u!1001 &535292053301545513

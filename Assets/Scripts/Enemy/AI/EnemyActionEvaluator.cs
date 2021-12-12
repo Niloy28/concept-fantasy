@@ -10,11 +10,13 @@ namespace RPG2D.AI
     {
         private static PlayerPerformance playerPerformance;
         private static PlayerPerformanceWeights performanceWeights;
+        private static readonly int meanTurnToKO;
 
         static EnemyActionEvaluator()
         {
             string performanceDataPath = Path.Combine(Application.dataPath, @"game_data\performance.json");
             string weightPath = Path.Combine(Application.dataPath, @"game_data\difficulty.json");
+            string turnPath = Path.Combine(Application.dataPath, @"game_data\meanTurn.json");
 
             using (StreamReader r = new StreamReader(performanceDataPath))
             {
@@ -28,18 +30,38 @@ namespace RPG2D.AI
                 var weightDict = JsonConvert.DeserializeObject<Dictionary<GameDifficulty, PlayerPerformanceWeights>>(weightJson);
                 performanceWeights = weightDict[BattleManager.Instance.GameDifficulty];
             }
+
+            using (StreamReader r = new StreamReader(turnPath))
+            {
+                string turnJson = r.ReadToEnd();
+                var meanTurnDict = JsonConvert.DeserializeObject<Dictionary<GameDifficulty, int>>(turnJson);
+                meanTurnToKO = meanTurnDict[BattleManager.Instance.GameDifficulty];
+            }
         }
 
-        public static float GetReward(PlayerUnit playerUnit, int damageByEnemy)
+        public static float GetRewardForDamagingPlayer(EnemyUnit enemy, int damageByEnemy)
         {
-            // reward for attacking
-            return ((float)damageByEnemy / Mathf.Max(playerUnit.CurrentHP, 1)) + Multiply(performanceWeights, playerPerformance);
+            return ((float)damageByEnemy / (enemy.Stats.HP)) + Multiply(performanceWeights, playerPerformance);
         }
 
-        public static float GetReward()
+        public static float GetRewardForEnemyDamaged(PlayerUnit player, int damageDealtToEnemy)
         {
-            // reward for defending
+            return -((float)damageDealtToEnemy / (player.Stats.HP)) + Multiply(performanceWeights, playerPerformance);
+        }
+
+        public static float GetRewardForEnemyDefend()
+        {
             return -0.05f - Multiply(performanceWeights, playerPerformance);
+        }
+
+        public static float GetRewardForEnemyKO()
+        {
+            return Multiply(performanceWeights, playerPerformance) + ((BattleManager.Instance.BattleTurn - meanTurnToKO) / meanTurnToKO);
+        }
+
+        public static float GetRewardForPlayerKO()
+        {
+            return Multiply(performanceWeights, playerPerformance) - ((BattleManager.Instance.BattleTurn - meanTurnToKO) / meanTurnToKO);
         }
 
         public static void WriteNewData(bool hasPlayerWon)

@@ -10,6 +10,10 @@ namespace RPG2D
         [SerializeField] private int hpMean = 40;
         [SerializeField] private int hpVariance = 5;
 
+        [Header("MP Only")]
+        [SerializeField] private int mpMean = 20;
+        [SerializeField] private int mpVariance = 2;
+
         [Header("Other Stats")]
         [SerializeField] private int statMean = 15;
         [SerializeField] private int statVariance = 1;
@@ -52,7 +56,7 @@ namespace RPG2D
             Stats characterStats = character.Stats;
 
             characterStats.hp = RNGHelper.RandomAroundMean(hpMean, hpVariance);
-            characterStats.mp = RNGHelper.RandomAroundMean(statMean, statVariance);
+            characterStats.mp = RNGHelper.RandomAroundMean(mpMean, mpVariance);
             characterStats.attack = RNGHelper.RandomAroundMean(statMean, statVariance);
             characterStats.defense = RNGHelper.RandomAroundMean(statMean, statVariance);
             characterStats.magic = RNGHelper.RandomAroundMean(statMean, statVariance);

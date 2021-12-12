@@ -13235,7 +13235,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   spawnableEnemies:
-  - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
+  - {fileID: 11400000, guid: e584d738b9abf274da672e80bd7a4d76, type: 2}
+  - {fileID: 11400000, guid: af3a7ae68d3a50341af79193755f38e0, type: 2}
 --- !u!1 &1409520258
 GameObject:
   m_ObjectHideFlags: 0
@@ -20783,7 +20784,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   spawnableEnemies:
-  - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
+  - {fileID: 11400000, guid: af3a7ae68d3a50341af79193755f38e0, type: 2}
 --- !u!1 &1588367183
 GameObject:
   m_ObjectHideFlags: 0
@@ -21251,6 +21252,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spawnableEnemies:
   - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
+  - {fileID: 11400000, guid: e584d738b9abf274da672e80bd7a4d76, type: 2}
 --- !u!1001 &1895858530
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21403,3 +21405,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spawnableEnemies:
   - {fileID: 11400000, guid: 10f8b887faa743940a7414bf2c09ed71, type: 2}
+  - {fileID: 11400000, guid: e584d738b9abf274da672e80bd7a4d76, type: 2}

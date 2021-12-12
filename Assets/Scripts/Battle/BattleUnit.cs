@@ -32,8 +32,9 @@ namespace RPG2D.Battle
         public virtual void Attack(BattleUnit target)
         {
             isDefending = false;
-            int targetDefense = target.IsDefending ? Mathf.FloorToInt(target.Stats.Defense * 2f) : target.Stats.Defense;
-            int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + targetDefense)));
+            
+            int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + target.Stats.Defense)));
+            if (target.IsDefending) damage /= 2;
 
             if (target != null)
             {
@@ -130,8 +131,9 @@ namespace RPG2D.Battle
 
         protected void UseWhiteMagic(BattleUnit target, SkillDataObject skillData)
         {
-            int recoverAmount = Mathf.FloorToInt(Mathf.Max(target.currentHP / 5f, Stats.Magic * skillData.Power / 100));
+            int recoverAmount = Mathf.FloorToInt(Mathf.Max(target.currentHP / 5f, Stats.Magic * skillData.Power * Random.Range(100, 201) / 100));
             target.CurrentHP += recoverAmount;
+            BattleDialogueSpawner.Instance.SpawnWhiteMagicDialogue(this, target);
         }
     }
 }

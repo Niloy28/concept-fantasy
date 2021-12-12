@@ -4,23 +4,23 @@
 		"winW" : 0.6,
 		"lossW" : -0.4,
 		"maxHealthW" : 0,
-		"normalizedDamageTakenW": 0,
-		"normalizedDamageDealtW": 0
+		"normalizedDamageTakenW": -0.002,
+		"normalizedDamageDealtW": 0.007
 	},
 	"MEDIUM" : 
 	{
 		"winW" : 0.3,
 		"lossW" : -0.1,
 		"maxHealthW" : 0,
-		"normalizedDamageTakenW": 0,
-		"normalizedDamageDealtW": 0
+		"normalizedDamageTakenW": -0.0007,
+		"normalizedDamageDealtW": 0.005
 	},
 	"HARD" : 
 	{
 		"winW" : 0.1,
 		"lossW" : 0.2,
 		"maxHealthW" : 0,
-		"normalizedDamageTakenW": 0,
-		"normalizedDamageDealtW": 0
+		"normalizedDamageTakenW": 0.001,
+		"normalizedDamageDealtW": 0.003
 	}
 }
