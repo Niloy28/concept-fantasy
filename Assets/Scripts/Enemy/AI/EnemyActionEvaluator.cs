@@ -51,7 +51,7 @@ namespace RPG2D.AI
 
         public static float GetRewardForEnemyDefend()
         {
-            return -0.05f - Multiply(performanceWeights, playerPerformance);
+            return -0.5f - Multiply(performanceWeights, playerPerformance);
         }
 
         public static float GetRewardForEnemyKO()

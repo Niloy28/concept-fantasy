@@ -1,24 +1,24 @@
 {
 	"EASY" : 
 	{
-		"winW" : 0.6,
-		"lossW" : -0.4,
+		"winW" : 0.06,
+		"lossW" : -0.04,
 		"maxHealthW" : 0,
 		"normalizedDamageTakenW": -0.002,
 		"normalizedDamageDealtW": 0.007
 	},
 	"MEDIUM" : 
 	{
-		"winW" : 0.3,
-		"lossW" : -0.1,
+		"winW" : 0.03,
+		"lossW" : -0.01,
 		"maxHealthW" : 0,
 		"normalizedDamageTakenW": -0.0007,
 		"normalizedDamageDealtW": 0.005
 	},
 	"HARD" : 
 	{
-		"winW" : 0.1,
-		"lossW" : 0.2,
+		"winW" : 0.01,
+		"lossW" : 0.02,
 		"maxHealthW" : 0,
 		"normalizedDamageTakenW": 0.001,
 		"normalizedDamageDealtW": 0.003
