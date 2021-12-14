@@ -14,3 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   skills:
   - {fileID: 11400000, guid: 90fc12c0c15220642ad797621b7d8fa1, type: 2}
+  - {fileID: 11400000, guid: d2ecc54a79ae9a740a80e728bc152b78, type: 2}
+  - {fileID: 11400000, guid: 8e82c7d41e22e6948a38324035f1cc3d, type: 2}
