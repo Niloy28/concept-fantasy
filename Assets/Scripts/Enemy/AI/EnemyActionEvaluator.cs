@@ -83,7 +83,7 @@ namespace RPG2D.AI
             string performancePath = Path.Combine(Application.dataPath, @"game_data\performance.json");
             File.WriteAllText(performancePath, newPerformance);
 
-            if (playerPerformance.Total == 20)
+            if (BattleManager.Instance.IsTraining && playerPerformance.Total == 20)
             {
                 UnityEditor.EditorApplication.isPlaying = false;
             }

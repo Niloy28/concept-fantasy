@@ -1,7 +1,6 @@
 using RPG2D.Battle;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 namespace RPG2D.AI
 {

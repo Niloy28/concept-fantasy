@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sprite: {fileID: 21300000, guid: d275f74a0fe3bda4786c770cbb8eb7c2, type: 3}
   stats:
-    hp: 30
+    hp: 25
     mp: 0
-    attack: 9
+    attack: 7
     defense: 4
     magic: 0
     speed: 4

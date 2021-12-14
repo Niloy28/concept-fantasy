@@ -131,7 +131,7 @@ namespace RPG2D.Battle
 
         protected void UseWhiteMagic(BattleUnit target, SkillDataObject skillData)
         {
-            int recoverAmount = Mathf.FloorToInt(Mathf.Max(target.currentHP / 5f, Stats.Magic * skillData.Power * Random.Range(100, 201) / 100));
+            int recoverAmount = Mathf.FloorToInt(Mathf.Max(target.currentHP / 5f, Stats.Magic * skillData.Power * Random.Range(1f, 1.5f) / 50));
             target.CurrentHP += recoverAmount;
             BattleDialogueSpawner.Instance.SpawnWhiteMagicDialogue(this, target);
         }
