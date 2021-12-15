@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 
@@ -8,9 +9,10 @@ namespace RPG2D.Battle
     {
         [SerializeField] private GameObject template;
         [SerializeField] private Transform playerArrangement;
+        [SerializeField] private Transform[] statDisplayLocations;
         [SerializeField] private float offset = 1.5f;
 
-        private PlayerUnit[] playerUnits;
+        private List<PlayerUnit> playerUnits;
         private Dictionary<PlayerUnit, GameObject> displays;
 
         private void Start()
@@ -20,7 +22,7 @@ namespace RPG2D.Battle
 
         private void InstantiateBattleStatsDisplays()
         {
-            playerUnits = playerArrangement.GetComponentsInChildren<PlayerUnit>();
+            playerUnits = playerArrangement.GetComponentsInChildren<PlayerUnit>().ToList();
             displays = new Dictionary<PlayerUnit, GameObject>();
 
             // generate display panel for each character
@@ -28,7 +30,14 @@ namespace RPG2D.Battle
             foreach (var playerUnit in playerUnits)
             {
                 GameObject display = Instantiate(template, transform);
-                display.transform.position = new Vector2(playerUnit.transform.parent.position.x + offset, playerUnit.transform.parent.position.y);
+                if (statDisplayLocations.Length == 0)
+                {
+                    display.transform.position = new Vector2(playerUnit.transform.parent.position.x + offset, playerUnit.transform.parent.position.y);
+                }
+                else
+                {
+                    display.transform.position = statDisplayLocations[playerUnits.IndexOf(playerUnit)].position;
+                }
                 displays.Add(playerUnit, display);
 
                 UpdateBattleStatsDisplay(playerUnit);

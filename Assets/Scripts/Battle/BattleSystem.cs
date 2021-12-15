@@ -12,6 +12,9 @@ namespace RPG2D.Battle
         [SerializeField] private GameObject actionMenuPrefab;
         [SerializeField] private Canvas battleUI;
 
+        [Header("Action Menu Position")]
+        [SerializeField] private Transform actionMenuLocation;
+
         private BattleState battleState;
 
         // maintain all lists of units in the battle
@@ -218,6 +221,10 @@ namespace RPG2D.Battle
                 var actionMenuGO = Instantiate(actionMenuPrefab, battleUI.transform);
 
                 ActionMenu actionMenu = actionMenuGO.GetComponent<ActionMenu>();
+                if (actionMenuLocation != null)
+                {
+                    actionMenuGO.transform.position = actionMenuLocation.position;
+                }
                 actionMenu.SetupActionMenuButtons(playerUnit);
             }
             else
