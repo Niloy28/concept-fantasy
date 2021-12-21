@@ -85,13 +85,13 @@ namespace RPG2D.Battle
 
         private void OnNewSceneLoaded(Scene scene, LoadSceneMode loadSceneMode)
         {
-            if (scene.name == "Overworld")
+            if (scene.name.Contains("Overworld"))
             {
                 // cache the new Grid and AudioSource
                 grid = FindObjectOfType<Grid>();
                 audioSource = FindObjectOfType<AudioSource>();
             }
-            if (scene.name == "Battle")
+            if (scene.name.Contains("Battle"))
             {
                 // disable player, tilemaps and non-battle music
                 grid.gameObject.SetActive(false);

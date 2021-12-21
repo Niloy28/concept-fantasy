@@ -3,75 +3,92 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class LevelLoader : MonoBehaviour
+namespace RPG2D
 {
-    public static LevelLoader Instance { get; private set; }
-
-    private Stack<Scene> sceneHistory;
-    private Animator fadeAnimator;
-
-    private void Awake()
+    public class LevelLoader : MonoBehaviour
     {
-        ImplementSingleton();
-    }
+        public static LevelLoader Instance { get; private set; }
 
-    private void Start()
-    {
-        sceneHistory = new Stack<Scene>();
-        fadeAnimator = GetComponentInChildren<Animator>();
-    }
+        private Animator fadeAnimator;
 
-    private void ImplementSingleton()
-    {
-        if (FindObjectsOfType<LevelLoader>().Length > 1)
+        private void Awake()
         {
-            gameObject.SetActive(false);
-            Destroy(gameObject);
+            ImplementSingleton();
         }
-        else
+
+        private void Start()
         {
-            Instance = this;
-            DontDestroyOnLoad(gameObject);
+            fadeAnimator = GetComponentInChildren<Animator>();
         }
-    }
 
-    public IEnumerator LoadLevel(string level)
-    {
-        fadeAnimator.SetTrigger("fadeOut");
+        private void ImplementSingleton()
+        {
+            if (FindObjectsOfType<LevelLoader>().Length > 1)
+            {
+                gameObject.SetActive(false);
+                Destroy(gameObject);
+            }
+            else
+            {
+                Instance = this;
+                DontDestroyOnLoad(gameObject);
+            }
+        }
 
-        var activeScene = SceneManager.GetActiveScene();
-        SceneManager.UnloadSceneAsync(activeScene);
+        public IEnumerator LoadLevel(string level)
+        {
+            fadeAnimator.SetTrigger("fadeOut");
 
-        yield return SceneManager.LoadSceneAsync(level, LoadSceneMode.Additive);
-        RPG2D.Input.InputManager.Instance.DisableSceneChangeInteraction();
-        SceneManager.SetActiveScene(SceneManager.GetSceneByName(level));
+            var activeScene = SceneManager.GetActiveScene();
+            SceneManager.UnloadSceneAsync(activeScene);
 
-        fadeAnimator.SetTrigger("fadeIn");
-    }
+            if (!GameManager.Instance.IsFirstLayout)
+            {
+                level += "_alternate";
+            }
+            yield return SceneManager.LoadSceneAsync(level, LoadSceneMode.Additive);
+            Input.InputManager.Instance.DisableSceneChangeInteraction();
+            SceneManager.SetActiveScene(SceneManager.GetSceneByName(level));
 
-    public void LoadBattleScene()
-    {
-        fadeAnimator.SetTrigger("fadeOut");
-        SceneManager.LoadScene("battle", LoadSceneMode.Additive);
-        fadeAnimator.SetTrigger("fadeIn");
-    }
+            fadeAnimator.SetTrigger("fadeIn");
+        }
 
-    public void UnloadBattleScene()
-    {
-        fadeAnimator.SetTrigger("fadeOut");
-        SceneManager.UnloadSceneAsync("Battle");
-        fadeAnimator.SetTrigger("fadeIn");
-    }
+        public void LoadBattleScene()
+        {
+            fadeAnimator.SetTrigger("fadeOut");
 
-    public void LoadOverworldScene()
-    {
-        StartCoroutine(LoadLevel("Overworld"));
-    }
+            string levelToLoad = "Battle";
+            if (!GameManager.Instance.IsFirstLayout)
+            {
+                levelToLoad += "_alternate";
+            }
+            SceneManager.LoadScene(levelToLoad, LoadSceneMode.Additive);
+            fadeAnimator.SetTrigger("fadeIn");
+        }
 
-    public void QuitGame()
-    {
-        Debug.Log("Application closed.");
+        public void UnloadBattleScene()
+        {
+            fadeAnimator.SetTrigger("fadeOut");
 
-        Application.Quit();
+            string levelToLoad = "Battle";
+            if (!GameManager.Instance.IsFirstLayout)
+            {
+                levelToLoad += "_alternate";
+            }
+            SceneManager.UnloadSceneAsync(levelToLoad);
+            fadeAnimator.SetTrigger("fadeIn");
+        }
+
+        public void RefreshNewLayout()
+        {
+
+        }
+
+        public void QuitGame()
+        {
+            Debug.Log("Application closed.");
+
+            Application.Quit();
+        }
     }
 }
