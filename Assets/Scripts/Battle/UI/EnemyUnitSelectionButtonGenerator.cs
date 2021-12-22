@@ -1,10 +1,13 @@
-﻿namespace RPG2D.Battle
+﻿using System.Collections.Generic;
+
+namespace RPG2D.Battle
 {
     public class EnemyUnitSelectionButtonGenerator : BattleUnitSelectionButtonGenerator
     {
         protected override void AssignAliveBattleUnits()
         {
-            battleUnits = FindObjectsOfType<EnemyUnit>();
+            battleUnits = new List<BattleUnit>(FindObjectsOfType<EnemyUnit>());
+            battleUnits.Reverse();
         }
 
         protected override void GenerateSkillTargetSelectionButtons(BattleUnit initiator, SkillDataObject skillData)

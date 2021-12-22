@@ -68,7 +68,7 @@ namespace RPG2D.Battle
 
         private void OnBattleSceneUnloaded(Scene scene)
         {
-            if (scene.name == "Battle")
+            if (scene.name.Contains("Battle"))
             {
                 grid.gameObject.SetActive(true);
                 party.gameObject.SetActive(true);

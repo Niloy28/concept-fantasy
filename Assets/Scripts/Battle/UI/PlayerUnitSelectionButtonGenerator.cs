@@ -6,7 +6,8 @@ namespace RPG2D.Battle
     {
         protected override void AssignAliveBattleUnits()
         {
-            battleUnits = FindObjectsOfType<PlayerUnit>().Where(playerUnit => playerUnit.CurrentHP > 0).ToArray();
+            battleUnits = FindObjectsOfType<PlayerUnit>().Where(playerUnit => playerUnit.CurrentHP > 0).ToList<BattleUnit>();
+            battleUnits.Reverse();
         }
 
         protected override void GenerateSkillTargetSelectionButtons(BattleUnit initiator, SkillDataObject skillData)

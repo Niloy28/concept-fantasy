@@ -45,5 +45,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hpMean: 40
   hpVariance: 5
-  statMean: 5
+  mpMean: 20
+  mpVariance: 2
+  statMean: 15
   statVariance: 1

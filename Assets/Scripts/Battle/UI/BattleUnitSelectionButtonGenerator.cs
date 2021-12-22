@@ -1,13 +1,15 @@
 ﻿using UnityEngine;
+using System.Collections.Generic;
 
 namespace RPG2D.Battle
 {
     public abstract class BattleUnitSelectionButtonGenerator : MonoBehaviour
     {
         [SerializeField] protected GameObject battleSelectionButtonPrefab;
+        [SerializeField] protected List<Transform> selectionButtonPositions;
         [SerializeField] protected Camera battleCamera;
 
-        protected BattleUnit[] battleUnits;
+        protected List<BattleUnit> battleUnits;
 
         protected abstract void AssignAliveBattleUnits();
 
@@ -20,14 +22,19 @@ namespace RPG2D.Battle
             {
                 GameObject buttonGO = Instantiate(battleSelectionButtonPrefab, transform);
                 buttonGO.name = battleUnit.UnitName;
-                buttonGO.GetComponent<RectTransform>().localPosition = battleCamera.WorldToScreenPoint(battleUnit.transform.position);
+
+                if (selectionButtonPositions.Count == 0)
+                {
+                    buttonGO.GetComponent<RectTransform>().localPosition = battleCamera.WorldToScreenPoint(battleUnit.transform.position);
+                }
+                else
+                {
+                    buttonGO.GetComponent<RectTransform>().localPosition = battleCamera.WorldToScreenPoint(selectionButtonPositions[battleUnits.IndexOf(battleUnit)].position);
+                }
 
                 BattleSelectionButton battleSelectionButton = buttonGO.GetComponent<BattleSelectionButton>();
                 battleSelectionButton.BattleUnit = battleUnit;
 
-                // to-do:
-                // add switch case here to generate commands for other actions
-                // modify ActionMenu.cs to add the other actions
                 BattleCommand command = null;
                 switch (commandType)
                 {
