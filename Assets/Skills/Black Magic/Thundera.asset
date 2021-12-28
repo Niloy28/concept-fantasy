@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   skillName: Thundera
   skillType: 2
-  mpCost: 7
-  power: 24
+  mpCost: 9
+  power: 20
   isSingleTarget: 1

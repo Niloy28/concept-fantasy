@@ -3222,6 +3222,11 @@ PrefabInstance:
       propertyPath: isTraining
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 913371001539188117, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
+        type: 3}
+      propertyPath: gameDifficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6082696321538096400, guid: 9886a8d1d3c114a4a9f9bbe0110e02c4,
         type: 3}
       propertyPath: m_RootOrder

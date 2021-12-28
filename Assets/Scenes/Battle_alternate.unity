@@ -552,7 +552,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 689072a88ebf27e47b7bbf98baacaa3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  minEnemyCount: 2
+  minEnemyCount: 4
   enemyTemplate: {fileID: 4867239178927920070, guid: 1aa45c96ea8740f4482c200ca9a353f1,
     type: 3}
   enemyArrangement: {fileID: 1860250211}

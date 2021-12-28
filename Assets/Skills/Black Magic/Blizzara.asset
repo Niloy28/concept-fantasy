@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 52b6abc1e8e4a9c4d878db6e4abefd0f, type: 3}
   m_Name: Blizzara
   m_EditorClassIdentifier: 
-  skillName: Blizzard
+  skillName: Blizzara
   skillType: 2
-  mpCost: 7
-  power: 24
+  mpCost: 9
+  power: 20
   isSingleTarget: 1

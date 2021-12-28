@@ -10,17 +10,21 @@ namespace RPG2D.Battle
         protected int currentHP;
         protected int currentMP;
 
-        public virtual int CurrentHP {
+        public virtual int CurrentHP
+        {
             get => currentHP;
-            set {
+            set
+            {
                 currentHP = value;
                 currentHP = Mathf.Clamp(currentHP, 0, Stats.HP);
             }
         }
 
-        public virtual int CurrentMP {
+        public virtual int CurrentMP
+        {
             get => currentMP;
-            set {
+            set
+            {
                 currentMP = value;
                 currentMP = Mathf.Clamp(currentMP, 0, Stats.MP);
             }
@@ -32,8 +36,8 @@ namespace RPG2D.Battle
         public virtual void Attack(BattleUnit target)
         {
             isDefending = false;
-            
-            int damage = Mathf.FloorToInt(Stats.Attack * (100f / (100 + target.Stats.Defense)));
+
+            int damage = Mathf.FloorToInt(Stats.Attack * (100f / (120 + target.Stats.Defense)));
             if (target.IsDefending) damage /= 2;
 
             if (target != null)
@@ -119,7 +123,7 @@ namespace RPG2D.Battle
 
         protected void UseBlackMagic(BattleUnit target, SkillDataObject skillData)
         {
-            int damage = Mathf.FloorToInt((Stats.Magic * skillData.Power / 10) - target.Stats.Defense);
+            int damage = Mathf.FloorToInt((Stats.Magic * skillData.Power / 20) - target.Stats.Defense);
 
             if (target != null && target.CurrentHP != 0)
             {

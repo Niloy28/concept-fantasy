@@ -79,7 +79,7 @@ namespace RPG2D.Battle
             var skillDatabase = Resources.Load<SkillDatabaseObject>(skillDatabasePath);
 
             var skillCosts = skillDatabase.Skills.ConvertAll(skill => skill.MPCost);
-            if (initiator.CurrentMP >= skillCosts.Max())
+            if (initiator.CurrentMP >= skillCosts.Min())
             {
                 gameObject.SetActive(false);
                 FindObjectOfType<SkillMenuPopulator>().GenerateSkillButtons(initiator);
