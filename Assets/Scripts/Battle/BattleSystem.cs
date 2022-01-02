@@ -133,7 +133,6 @@ namespace RPG2D.Battle
 
             if (battleState == BattleState.Won)
             {
-                Debug.Log("yippee the player won");
                 EnemyActionEvaluator.WriteNewData(hasPlayerWon: true);
 
                 foreach (Transform character in BattleManager.Instance.PlayerParty.transform)
@@ -146,9 +145,9 @@ namespace RPG2D.Battle
             }
             else if (battleState == BattleState.Lost)
             {
-                Debug.Log("boohoo the player lost");
                 EnemyActionEvaluator.WriteNewData(hasPlayerWon: false);
             }
+            BattleDataRecorder.ResetValues();
         }
 
         private void EnemyTurn()

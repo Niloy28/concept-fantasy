@@ -31,5 +31,12 @@ namespace RPG2D.AI
         }
 
         public static float AvgMaxHealth => CumulativeHealth / 4;
+
+        public static void ResetValues()
+        {
+            CumulativeDamageDealt = 0;
+            CumulativeDamageTaken = 0;
+            CumulativeHealth = 0;
+        }
     }
 }
